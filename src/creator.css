@@ -98,12 +98,39 @@ textarea::placeholder{color:var(--muted-ink)}
 .workbench-ui .sprue-dialog :is(.sprue-unit,.sprue-stock-heading h3 span){color:var(--muted-ink)}
 .workbench-ui .sprue-dialog :is(input,select),.plugins input{color:var(--ink);background:var(--control);border-color:var(--line)}
 .workbench-ui .sprue-dialog .sprue-primary:enabled,.tutorial-video-shell .button.gallery-primary{color:white;background:var(--accent-fill)}
-.plugins form{margin:16px 0 8px}
+.plugins form,.plugins form:focus-within{margin:18px 0 10px;padding:0;background:none;border:0;box-shadow:none}
+.plugins .repo-field{
+ display:flex;align-items:center;gap:8px;flex:1;min-width:0;height:38px;padding:0 11px;
+ border:1px solid var(--line);border-radius:10px;background:var(--control);color:var(--muted-ink);cursor:text
+}
+.plugins .repo-field svg{flex:none}
+.plugins .repo-field:hover{border-color:var(--muted-ink)}
+.plugins .repo-field:focus-within{
+ color:var(--accent-ink);border-color:currentColor;
+ box-shadow:0 0 0 3px color-mix(in srgb,currentColor 14%,transparent)
+}
+.plugins .repo-field input{min-width:0;width:100%;border:0;outline:none;padding:0;background:none;caret-color:var(--accent-ink);font-size:14px}
+.plugins form button{height:38px;border-radius:10px}
+.plugins [role=status],.plugins [role=alert]{display:inline-flex;align-items:center;gap:5px;font-size:12px}
+.plugins [role=status]{margin-left:8px;color:var(--success);white-space:nowrap}
+.plugins [role=alert]{display:flex;margin:10px 0 0}
+.plugins [role=alert] svg{flex:none}
+@media (forced-colors:active){.plugins .repo-field:focus-within{outline:2px solid Highlight}}
+@media (prefers-reduced-motion:no-preference){
+ .plugins{animation:plugin-in .2s ease-out}
+ .plugins .repo-field,.plugins button{transition:color .18s,border-color .18s,box-shadow .18s,background-color .18s,opacity .18s,transform .15s}
+ .plugins button:enabled:hover{transform:translateY(-1px)}
+ .plugins button:enabled:active{transform:scale(.96)}
+ .plugins .repo-field:focus-within svg,.plugins form button:not(.primary):enabled:hover svg{animation:plugin-nod .34s ease-out}
+ .plugins button.primary:disabled svg{animation:turn .85s linear infinite}
+ .plugins [role=status],.plugins [role=alert]{animation:plugin-in .22s ease-out}
+}
+@keyframes plugin-in{from{opacity:0;transform:translateY(5px)}}
+@keyframes plugin-nod{40%{transform:translateY(-2px) rotate(-10deg)}70%{transform:rotate(4deg)}}
 .plugins .actions button,.plugin-row label{flex:none}
 .plugins form button.primary{min-width:66px}
 .plugins .actions button svg{flex:none}
 .plugins form input::placeholder{color:var(--muted-ink);opacity:1}
-.plugins form input:first-child{min-width:0;width:0;flex:1;border:0;padding:0 4px;font-size:14px}
 .plugin-row{border-top:1px solid var(--line);padding:12px 0;margin-top:12px}
 .plugin-row>div{flex:1;min-width:0;overflow-wrap:anywhere}
 .plugin-row label{font-size:12px}
