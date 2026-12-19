@@ -1,0 +1,5946 @@
+{
+  "format": "toycreator-assembly",
+  "version": 2,
+  "id": "tcx-f1r-self-commercial",
+  "name": "TCX F1-R",
+  "instances": [
+    {
+      "id": "lower-main-L",
+      "partId": "tcx-std-bm-15",
+      "position": [
+        -24,
+        16,
+        -8
+      ],
+      "rotation": [
+        90,
+        90,
+        0
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "front-keel-L",
+      "partId": "tcx-std-bm-07",
+      "position": [
+        64,
+        16,
+        -8
+      ],
+      "rotation": [
+        90,
+        90,
+        0
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "lower-nose-L",
+      "partId": "tcx-std-bm-11",
+      "position": [
+        56,
+        16,
+        -16
+      ],
+      "rotation": [
+        90,
+        90,
+        0
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "upper-tub-L",
+      "partId": "tcx-std-bm-15",
+      "position": [
+        -8,
+        32,
+        -8
+      ],
+      "rotation": [
+        90,
+        90,
+        0
+      ],
+      "color": "#c82428",
+      "visible": true
+    },
+    {
+      "id": "rear-carrier-L",
+      "partId": "tcx-std-bm-05",
+      "position": [
+        -64,
+        24,
+        -8
+      ],
+      "rotation": [
+        90,
+        90,
+        0
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "front-carrier-L",
+      "partId": "tcx-std-bm-05",
+      "position": [
+        72,
+        24,
+        -8
+      ],
+      "rotation": [
+        90,
+        90,
+        0
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "engine-spine-L",
+      "partId": "tcx-std-bm-05",
+      "position": [
+        -32,
+        48,
+        -8
+      ],
+      "rotation": [
+        90,
+        90,
+        0
+      ],
+      "color": "#c82428",
+      "visible": true
+    },
+    {
+      "id": "tail-pylon-L",
+      "partId": "tcx-std-bm-05",
+      "position": [
+        -80,
+        32,
+        -16
+      ],
+      "rotation": [
+        -90,
+        0,
+        -180
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "rear-wall-L",
+      "partId": "tcx-std-bm-05",
+      "position": [
+        -48,
+        32,
+        -16
+      ],
+      "rotation": [
+        -90,
+        0,
+        -180
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "roll-post-L",
+      "partId": "tcx-std-bm-05",
+      "position": [
+        -16,
+        32,
+        -16
+      ],
+      "rotation": [
+        -90,
+        0,
+        -180
+      ],
+      "color": "#c82428",
+      "visible": true
+    },
+    {
+      "id": "sidepod-low-L",
+      "partId": "tcx-std-bm-11",
+      "position": [
+        -8,
+        16,
+        -24
+      ],
+      "rotation": [
+        90,
+        90,
+        0
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "sidepod-top-L",
+      "partId": "tcx-std-bm-07",
+      "position": [
+        -24,
+        32,
+        -24
+      ],
+      "rotation": [
+        90,
+        90,
+        0
+      ],
+      "color": "#c82428",
+      "visible": true
+    },
+    {
+      "id": "sidepod-inlet-L",
+      "partId": "tcx-std-bm-03",
+      "position": [
+        0,
+        24,
+        -32
+      ],
+      "rotation": [
+        -90,
+        0,
+        -180
+      ],
+      "color": "#c8a044",
+      "visible": true
+    },
+    {
+      "id": "sidepod-rear-L",
+      "partId": "tcx-std-bm-03",
+      "position": [
+        -40,
+        24,
+        -32
+      ],
+      "rotation": [
+        -90,
+        0,
+        -180
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "sp-inlet-pin-L-16",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        0,
+        16,
+        -28
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "sp-rear-pin-L-16",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        -40,
+        16,
+        -28
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "sp-inlet-pin-L-32",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        0,
+        32,
+        -28
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "sp-rear-pin-L-32",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        -40,
+        32,
+        -28
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "tail-pin-L-0",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        -80,
+        16,
+        -12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "tail-pin-L-1",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        -80,
+        24,
+        -12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "rwall-pin-L-0",
+      "partId": "tcx-std-pn-3l",
+      "position": [
+        -48,
+        16,
+        -16
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#2f4d70",
+      "visible": true
+    },
+    {
+      "id": "rwall-pin-L-1",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        -48,
+        24,
+        -12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "rwall-pin-L-2",
+      "partId": "tcx-std-pn-3l",
+      "position": [
+        -48,
+        32,
+        -16
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#2f4d70",
+      "visible": true
+    },
+    {
+      "id": "rwall-pin-L-3",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        -48,
+        48,
+        -12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "roll-pin-L-0",
+      "partId": "tcx-std-pn-3l",
+      "position": [
+        -16,
+        16,
+        -16
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#2f4d70",
+      "visible": true
+    },
+    {
+      "id": "roll-pin-L-1",
+      "partId": "tcx-std-pn-3l",
+      "position": [
+        -16,
+        32,
+        -16
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#2f4d70",
+      "visible": true
+    },
+    {
+      "id": "roll-pin-L-2",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        -16,
+        48,
+        -12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "lap-pin-L-16",
+      "partId": "tcx-std-pn-3l",
+      "position": [
+        16,
+        16,
+        -16
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#2f4d70",
+      "visible": true
+    },
+    {
+      "id": "fkeel-nose-pin-L-40",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        40,
+        16,
+        -12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "fkeel-nose-pin-L-56",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        56,
+        16,
+        -12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "fkeel-nose-pin-L-88",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        88,
+        16,
+        -12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "lower-main-R",
+      "partId": "tcx-std-bm-15",
+      "position": [
+        -24,
+        16,
+        8
+      ],
+      "rotation": [
+        90,
+        90,
+        0
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "front-keel-R",
+      "partId": "tcx-std-bm-07",
+      "position": [
+        64,
+        16,
+        8
+      ],
+      "rotation": [
+        90,
+        90,
+        0
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "lower-nose-R",
+      "partId": "tcx-std-bm-11",
+      "position": [
+        56,
+        16,
+        16
+      ],
+      "rotation": [
+        90,
+        90,
+        0
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "upper-tub-R",
+      "partId": "tcx-std-bm-15",
+      "position": [
+        -8,
+        32,
+        8
+      ],
+      "rotation": [
+        90,
+        90,
+        0
+      ],
+      "color": "#c82428",
+      "visible": true
+    },
+    {
+      "id": "rear-carrier-R",
+      "partId": "tcx-std-bm-05",
+      "position": [
+        -64,
+        24,
+        8
+      ],
+      "rotation": [
+        90,
+        90,
+        0
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "front-carrier-R",
+      "partId": "tcx-std-bm-05",
+      "position": [
+        72,
+        24,
+        8
+      ],
+      "rotation": [
+        90,
+        90,
+        0
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "engine-spine-R",
+      "partId": "tcx-std-bm-05",
+      "position": [
+        -32,
+        48,
+        8
+      ],
+      "rotation": [
+        90,
+        90,
+        0
+      ],
+      "color": "#c82428",
+      "visible": true
+    },
+    {
+      "id": "tail-pylon-R",
+      "partId": "tcx-std-bm-05",
+      "position": [
+        -80,
+        32,
+        16
+      ],
+      "rotation": [
+        -90,
+        0,
+        -180
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "rear-wall-R",
+      "partId": "tcx-std-bm-05",
+      "position": [
+        -48,
+        32,
+        16
+      ],
+      "rotation": [
+        -90,
+        0,
+        -180
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "roll-post-R",
+      "partId": "tcx-std-bm-05",
+      "position": [
+        -16,
+        32,
+        16
+      ],
+      "rotation": [
+        -90,
+        0,
+        -180
+      ],
+      "color": "#c82428",
+      "visible": true
+    },
+    {
+      "id": "sidepod-low-R",
+      "partId": "tcx-std-bm-11",
+      "position": [
+        -8,
+        16,
+        24
+      ],
+      "rotation": [
+        90,
+        90,
+        0
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "sidepod-top-R",
+      "partId": "tcx-std-bm-07",
+      "position": [
+        -24,
+        32,
+        24
+      ],
+      "rotation": [
+        90,
+        90,
+        0
+      ],
+      "color": "#c82428",
+      "visible": true
+    },
+    {
+      "id": "sidepod-inlet-R",
+      "partId": "tcx-std-bm-03",
+      "position": [
+        0,
+        24,
+        32
+      ],
+      "rotation": [
+        -90,
+        0,
+        -180
+      ],
+      "color": "#c8a044",
+      "visible": true
+    },
+    {
+      "id": "sidepod-rear-R",
+      "partId": "tcx-std-bm-03",
+      "position": [
+        -40,
+        24,
+        32
+      ],
+      "rotation": [
+        -90,
+        0,
+        -180
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "sp-inlet-pin-R-16",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        0,
+        16,
+        28
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "sp-rear-pin-R-16",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        -40,
+        16,
+        28
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "sp-inlet-pin-R-32",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        0,
+        32,
+        28
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "sp-rear-pin-R-32",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        -40,
+        32,
+        28
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "tail-pin-R-0",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        -80,
+        16,
+        12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "tail-pin-R-1",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        -80,
+        24,
+        12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "rwall-pin-R-0",
+      "partId": "tcx-std-pn-3l",
+      "position": [
+        -48,
+        16,
+        16
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#2f4d70",
+      "visible": true
+    },
+    {
+      "id": "rwall-pin-R-1",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        -48,
+        24,
+        12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "rwall-pin-R-2",
+      "partId": "tcx-std-pn-3l",
+      "position": [
+        -48,
+        32,
+        16
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#2f4d70",
+      "visible": true
+    },
+    {
+      "id": "rwall-pin-R-3",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        -48,
+        48,
+        12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "roll-pin-R-0",
+      "partId": "tcx-std-pn-3l",
+      "position": [
+        -16,
+        16,
+        16
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#2f4d70",
+      "visible": true
+    },
+    {
+      "id": "roll-pin-R-1",
+      "partId": "tcx-std-pn-3l",
+      "position": [
+        -16,
+        32,
+        16
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#2f4d70",
+      "visible": true
+    },
+    {
+      "id": "roll-pin-R-2",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        -16,
+        48,
+        12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "lap-pin-R-16",
+      "partId": "tcx-std-pn-3l",
+      "position": [
+        16,
+        16,
+        16
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#2f4d70",
+      "visible": true
+    },
+    {
+      "id": "fkeel-nose-pin-R-40",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        40,
+        16,
+        12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "fkeel-nose-pin-R-56",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        56,
+        16,
+        12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "fkeel-nose-pin-R-88",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        88,
+        16,
+        12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "cockpit-wall-L",
+      "partId": "tcx-std-bm-03",
+      "position": [
+        8,
+        24,
+        -16
+      ],
+      "rotation": [
+        -90,
+        0,
+        -180
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "cwall-pin-L-0",
+      "partId": "tcx-std-pn-3l",
+      "position": [
+        8,
+        16,
+        -16
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#2f4d70",
+      "visible": true
+    },
+    {
+      "id": "cwall-pin-L-1",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        8,
+        32,
+        -12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "cockpit-wall-R",
+      "partId": "tcx-std-bm-03",
+      "position": [
+        8,
+        24,
+        16
+      ],
+      "rotation": [
+        -90,
+        0,
+        -180
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "cwall-pin-R-0",
+      "partId": "tcx-std-pn-3l",
+      "position": [
+        8,
+        16,
+        16
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#2f4d70",
+      "visible": true
+    },
+    {
+      "id": "cwall-pin-R-1",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        8,
+        32,
+        12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "center-eng-web",
+      "partId": "tcx-std-bm-05",
+      "position": [
+        -32,
+        32,
+        0
+      ],
+      "rotation": [
+        -90,
+        0,
+        -180
+      ],
+      "color": "#c82428",
+      "visible": true
+    },
+    {
+      "id": "center-eng-pin-16",
+      "partId": "tcx-std-pn-3l",
+      "position": [
+        -32,
+        16,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#2f4d70",
+      "visible": true
+    },
+    {
+      "id": "center-eng-pin-32",
+      "partId": "tcx-std-pn-3l",
+      "position": [
+        -32,
+        32,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#2f4d70",
+      "visible": true
+    },
+    {
+      "id": "center-eng-pin-48",
+      "partId": "tcx-std-pn-3l",
+      "position": [
+        -32,
+        48,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#2f4d70",
+      "visible": true
+    },
+    {
+      "id": "center-mid-web",
+      "partId": "tcx-std-bm-03",
+      "position": [
+        0,
+        24,
+        0
+      ],
+      "rotation": [
+        -90,
+        0,
+        -180
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "center-mid-pin-16",
+      "partId": "tcx-std-pn-3l",
+      "position": [
+        0,
+        16,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#2f4d70",
+      "visible": true
+    },
+    {
+      "id": "center-mid-pin-32",
+      "partId": "tcx-std-pn-3l",
+      "position": [
+        0,
+        32,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#2f4d70",
+      "visible": true
+    },
+    {
+      "id": "center-fwd-web",
+      "partId": "tcx-std-bm-03",
+      "position": [
+        24,
+        24,
+        0
+      ],
+      "rotation": [
+        -90,
+        0,
+        -180
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "center-fwd-pin-16",
+      "partId": "tcx-std-pn-3l",
+      "position": [
+        24,
+        16,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#2f4d70",
+      "visible": true
+    },
+    {
+      "id": "center-fwd-pin-32",
+      "partId": "tcx-std-pn-3l",
+      "position": [
+        24,
+        32,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#2f4d70",
+      "visible": true
+    },
+    {
+      "id": "center-f48-web",
+      "partId": "tcx-std-bm-03",
+      "position": [
+        48,
+        24,
+        0
+      ],
+      "rotation": [
+        -90,
+        0,
+        -180
+      ],
+      "color": "#c82428",
+      "visible": true
+    },
+    {
+      "id": "center-f48-pin-16",
+      "partId": "tcx-std-pn-3l",
+      "position": [
+        48,
+        16,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#2f4d70",
+      "visible": true
+    },
+    {
+      "id": "center-f48-pin-32",
+      "partId": "tcx-std-pn-3l",
+      "position": [
+        48,
+        32,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#2f4d70",
+      "visible": true
+    },
+    {
+      "id": "center-f64-web",
+      "partId": "tcx-std-bm-02",
+      "position": [
+        64,
+        20,
+        0
+      ],
+      "rotation": [
+        -90,
+        0,
+        -180
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "center-f64-pin-16",
+      "partId": "tcx-std-pn-3l",
+      "position": [
+        64,
+        16,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#2f4d70",
+      "visible": true
+    },
+    {
+      "id": "center-f64-pin-24",
+      "partId": "tcx-std-pn-3l",
+      "position": [
+        64,
+        24,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#2f4d70",
+      "visible": true
+    },
+    {
+      "id": "center-f80-web",
+      "partId": "tcx-std-bm-02",
+      "position": [
+        80,
+        20,
+        0
+      ],
+      "rotation": [
+        -90,
+        0,
+        -180
+      ],
+      "color": "#c82428",
+      "visible": true
+    },
+    {
+      "id": "center-f80-pin-16",
+      "partId": "tcx-std-pn-3l",
+      "position": [
+        80,
+        16,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#2f4d70",
+      "visible": true
+    },
+    {
+      "id": "center-f80-pin-24",
+      "partId": "tcx-std-pn-3l",
+      "position": [
+        80,
+        24,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#2f4d70",
+      "visible": true
+    },
+    {
+      "id": "rear-axle",
+      "partId": "tcx-std-ax-14l",
+      "position": [
+        -72,
+        24,
+        0
+      ],
+      "rotation": [
+        180,
+        90,
+        0
+      ],
+      "color": "#a7adb5",
+      "visible": true
+    },
+    {
+      "id": "rear-gear-24t",
+      "partId": "tcx-std-gr-24t",
+      "position": [
+        -72,
+        24,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#a7adb5",
+      "visible": true
+    },
+    {
+      "id": "input-axle",
+      "partId": "tcx-std-ax-6l",
+      "position": [
+        -56,
+        24,
+        0
+      ],
+      "rotation": [
+        -90,
+        67.5,
+        -90
+      ],
+      "color": "#a7adb5",
+      "visible": true
+    },
+    {
+      "id": "input-gear-8t",
+      "partId": "tcx-std-gr-8t",
+      "position": [
+        -56,
+        24,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        22.5
+      ],
+      "color": "#c8a044",
+      "visible": true
+    },
+    {
+      "id": "input-bush-L",
+      "partId": "tcx-std-bs-1l",
+      "position": [
+        -56,
+        24,
+        -16
+      ],
+      "rotation": [
+        0,
+        0,
+        -157.5
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "rear-bush-in-L",
+      "partId": "tcx-std-bs-1l",
+      "position": [
+        -72,
+        24,
+        -16
+      ],
+      "rotation": [
+        0,
+        0,
+        -180
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "rear-bush-out-L",
+      "partId": "tcx-std-bs-1l",
+      "position": [
+        -72,
+        24,
+        -24
+      ],
+      "rotation": [
+        0,
+        0,
+        -180
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "rear-rim-L",
+      "partId": "tcx-std-wh-f1",
+      "position": [
+        -72,
+        24,
+        -44
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#c8a044",
+      "visible": true
+    },
+    {
+      "id": "rear-tyre-L",
+      "partId": "tcx-std-tr-f1",
+      "position": [
+        -72,
+        24,
+        -44
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#171a1f",
+      "visible": true,
+      "bodyScale": [
+        1.12,
+        1.12,
+        1
+      ]
+    },
+    {
+      "id": "rear-stop-L",
+      "partId": "tcx-std-bs-half",
+      "position": [
+        -72,
+        24,
+        -50
+      ],
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "color": "#a7adb5",
+      "visible": true
+    },
+    {
+      "id": "input-bush-R",
+      "partId": "tcx-std-bs-1l",
+      "position": [
+        -56,
+        24,
+        16
+      ],
+      "rotation": [
+        180,
+        0,
+        -22.5
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "rear-bush-in-R",
+      "partId": "tcx-std-bs-1l",
+      "position": [
+        -72,
+        24,
+        16
+      ],
+      "rotation": [
+        180,
+        0,
+        0
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "rear-bush-out-R",
+      "partId": "tcx-std-bs-1l",
+      "position": [
+        -72,
+        24,
+        24
+      ],
+      "rotation": [
+        180,
+        0,
+        0
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "rear-rim-R",
+      "partId": "tcx-std-wh-f1",
+      "position": [
+        -72,
+        24,
+        44
+      ],
+      "rotation": [
+        180,
+        0,
+        0
+      ],
+      "color": "#c8a044",
+      "visible": true
+    },
+    {
+      "id": "rear-tyre-R",
+      "partId": "tcx-std-tr-f1",
+      "position": [
+        -72,
+        24,
+        44
+      ],
+      "rotation": [
+        180,
+        0,
+        0
+      ],
+      "color": "#171a1f",
+      "visible": true,
+      "bodyScale": [
+        1.12,
+        1.12,
+        1
+      ]
+    },
+    {
+      "id": "rear-stop-R",
+      "partId": "tcx-std-bs-half",
+      "position": [
+        -72,
+        24,
+        50
+      ],
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "color": "#a7adb5",
+      "visible": true
+    },
+    {
+      "id": "front-axle",
+      "partId": "tcx-std-ax-14l",
+      "position": [
+        72,
+        24,
+        0
+      ],
+      "rotation": [
+        180,
+        90,
+        0
+      ],
+      "color": "#a7adb5",
+      "visible": true
+    },
+    {
+      "id": "front-bush-in-L",
+      "partId": "tcx-std-bs-1l",
+      "position": [
+        72,
+        24,
+        -16
+      ],
+      "rotation": [
+        0,
+        0,
+        -180
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "front-bush-out-L",
+      "partId": "tcx-std-bs-1l",
+      "position": [
+        72,
+        24,
+        -24
+      ],
+      "rotation": [
+        0,
+        0,
+        -180
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "front-rim-L",
+      "partId": "tcx-std-wh-f1",
+      "position": [
+        72,
+        24,
+        -44
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#c8a044",
+      "visible": true
+    },
+    {
+      "id": "front-tyre-L",
+      "partId": "tcx-std-tr-f1",
+      "position": [
+        72,
+        24,
+        -44
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#171a1f",
+      "visible": true,
+      "bodyScale": [
+        1.12,
+        1.12,
+        1
+      ]
+    },
+    {
+      "id": "front-stop-L",
+      "partId": "tcx-std-bs-half",
+      "position": [
+        72,
+        24,
+        -50
+      ],
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "color": "#a7adb5",
+      "visible": true
+    },
+    {
+      "id": "front-bush-in-R",
+      "partId": "tcx-std-bs-1l",
+      "position": [
+        72,
+        24,
+        16
+      ],
+      "rotation": [
+        180,
+        0,
+        0
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "front-bush-out-R",
+      "partId": "tcx-std-bs-1l",
+      "position": [
+        72,
+        24,
+        24
+      ],
+      "rotation": [
+        180,
+        0,
+        0
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "front-rim-R",
+      "partId": "tcx-std-wh-f1",
+      "position": [
+        72,
+        24,
+        44
+      ],
+      "rotation": [
+        180,
+        0,
+        0
+      ],
+      "color": "#c8a044",
+      "visible": true
+    },
+    {
+      "id": "front-tyre-R",
+      "partId": "tcx-std-tr-f1",
+      "position": [
+        72,
+        24,
+        44
+      ],
+      "rotation": [
+        180,
+        0,
+        0
+      ],
+      "color": "#171a1f",
+      "visible": true,
+      "bodyScale": [
+        1.12,
+        1.12,
+        1
+      ]
+    },
+    {
+      "id": "front-stop-R",
+      "partId": "tcx-std-bs-half",
+      "position": [
+        72,
+        24,
+        50
+      ],
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "color": "#a7adb5",
+      "visible": true
+    },
+    {
+      "id": "fw-mount-L",
+      "partId": "tcx-std-pn-perp",
+      "position": [
+        96,
+        16,
+        -8
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "fw-vpin-L",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        96,
+        12,
+        -8
+      ],
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "fw-mount-R",
+      "partId": "tcx-std-pn-perp",
+      "position": [
+        96,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "fw-vpin-R",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        96,
+        12,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "rw-mount-L",
+      "partId": "tcx-std-pn-perp",
+      "position": [
+        -80,
+        48,
+        -8
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "rw-vpin-L",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        -80,
+        52,
+        -8
+      ],
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "rw-mount-R",
+      "partId": "tcx-std-pn-perp",
+      "position": [
+        -80,
+        48,
+        8
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "rw-vpin-R",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        -80,
+        52,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "roll-hoop-top",
+      "partId": "tcx-std-bm-05",
+      "position": [
+        -24,
+        56,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#c8a044",
+      "visible": true
+    },
+    {
+      "id": "rh-mount-L",
+      "partId": "tcx-std-pn-perp",
+      "position": [
+        -24,
+        48,
+        -16
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "rh-vpin-L",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        -24,
+        52,
+        -16
+      ],
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "rh-mount-R",
+      "partId": "tcx-std-pn-perp",
+      "position": [
+        -24,
+        48,
+        16
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "rh-vpin-R",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        -24,
+        52,
+        16
+      ],
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "rear-diffuser",
+      "partId": "tcx-std-bm-05",
+      "position": [
+        -64,
+        8,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "diff-mount-L",
+      "partId": "tcx-std-pn-perp",
+      "position": [
+        -64,
+        16,
+        -16
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "diff-vpin-L",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        -64,
+        12,
+        -16
+      ],
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "diff-mount-R",
+      "partId": "tcx-std-pn-perp",
+      "position": [
+        -64,
+        16,
+        16
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "diff-vpin-R",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        -64,
+        12,
+        16
+      ],
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "ap1-front-wing",
+      "partId": "ap1-f1-front-wing",
+      "position": [
+        96,
+        8,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#c82428",
+      "visible": true
+    },
+    {
+      "id": "ap1-nose-cone",
+      "partId": "ap1-f1-nose-cone",
+      "position": [
+        36,
+        32,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#c82428",
+      "visible": true
+    },
+    {
+      "id": "ap1-nose-pin-L-32",
+      "partId": "tcx-std-ax-2l",
+      "position": [
+        32,
+        32,
+        -12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "ap1-nose-pin-L-40",
+      "partId": "tcx-std-ax-2l",
+      "position": [
+        40,
+        32,
+        -12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "ap1-nose-pin-R-32",
+      "partId": "tcx-std-ax-2l",
+      "position": [
+        32,
+        32,
+        12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "ap1-nose-pin-R-40",
+      "partId": "tcx-std-ax-2l",
+      "position": [
+        40,
+        32,
+        12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "ap1-sidepod-l",
+      "partId": "ap1-f1-sidepod-l",
+      "position": [
+        -20,
+        24,
+        -32
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#c82428",
+      "visible": true
+    },
+    {
+      "id": "ap1-sidepod-r",
+      "partId": "ap1-f1-sidepod-r",
+      "position": [
+        -20,
+        24,
+        32
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#c82428",
+      "visible": true
+    },
+    {
+      "id": "ap1-sp-pin-L--32-16",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        -32,
+        16,
+        -28
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "ap1-sp-pin-L--32-32",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        -32,
+        32,
+        -28
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "ap1-sp-pin-L--8-16",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        -8,
+        16,
+        -28
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "ap1-sp-pin-L--8-32",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        -8,
+        32,
+        -28
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "ap1-sp-pin-R--32-16",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        -32,
+        16,
+        28
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "ap1-sp-pin-R--32-32",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        -32,
+        32,
+        28
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "ap1-sp-pin-R--8-16",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        -8,
+        16,
+        28
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "ap1-sp-pin-R--8-32",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        -8,
+        32,
+        28
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "ap1-bargeboard-l",
+      "partId": "ap1-f1-bargeboard-l",
+      "position": [
+        28,
+        16,
+        -32
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "ap1-bargeboard-r",
+      "partId": "ap1-f1-bargeboard-r",
+      "position": [
+        28,
+        16,
+        32
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "ap1-bb-pin-L-24",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        24,
+        16,
+        -28
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "ap1-bb-pin-L-32",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        32,
+        16,
+        -28
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "ap1-bb-pin-R-24",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        24,
+        16,
+        28
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "ap1-bb-pin-R-32",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        32,
+        16,
+        28
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "ap1-cockpit-halo",
+      "partId": "ap1-f1-cockpit-halo",
+      "position": [
+        4,
+        32,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "ap1-ck-pin-L-m8",
+      "partId": "tcx-std-ax-2l",
+      "position": [
+        -8,
+        32,
+        -12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "ap1-ck-pin-L-16",
+      "partId": "tcx-std-ax-2l",
+      "position": [
+        16,
+        32,
+        -12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "ap1-ck-pin-R-m8",
+      "partId": "tcx-std-ax-2l",
+      "position": [
+        -8,
+        32,
+        12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "ap1-ck-pin-R-16",
+      "partId": "tcx-std-ax-2l",
+      "position": [
+        16,
+        32,
+        12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "ap1-engine-cover",
+      "partId": "ap1-f1-engine-cover",
+      "position": [
+        -32,
+        32,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#c82428",
+      "visible": true
+    },
+    {
+      "id": "ap1-ec-pin-L-m40",
+      "partId": "tcx-std-ax-2l",
+      "position": [
+        -40,
+        32,
+        -12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "ap1-ec-pin-L-m24",
+      "partId": "tcx-std-ax-2l",
+      "position": [
+        -24,
+        32,
+        -12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "ap1-ec-pin-R-m40",
+      "partId": "tcx-std-ax-2l",
+      "position": [
+        -40,
+        32,
+        12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "ap1-ec-pin-R-m24",
+      "partId": "tcx-std-ax-2l",
+      "position": [
+        -24,
+        32,
+        12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "ap1-rear-wing",
+      "partId": "ap1-f1-rear-wing",
+      "position": [
+        -80,
+        56,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "ap1-rear-diffuser",
+      "partId": "ap1-f1-rear-diffuser",
+      "position": [
+        -64,
+        16,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#242930",
+      "visible": true
+    },
+    {
+      "id": "ap1-df-pin-L-m72",
+      "partId": "tcx-std-ax-2l",
+      "position": [
+        -72,
+        16,
+        -12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "ap1-df-pin-L-m56",
+      "partId": "tcx-std-ax-2l",
+      "position": [
+        -56,
+        16,
+        -12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "ap1-df-pin-R-m72",
+      "partId": "tcx-std-ax-2l",
+      "position": [
+        -72,
+        16,
+        12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "ap1-df-pin-R-m56",
+      "partId": "tcx-std-ax-2l",
+      "position": [
+        -56,
+        16,
+        12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "ap1-wc-fl",
+      "partId": "ap1-f1-wheel-cover",
+      "position": [
+        72,
+        24,
+        -54
+      ],
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "color": "#c8a044",
+      "visible": true
+    },
+    {
+      "id": "ap1-wc-fr",
+      "partId": "ap1-f1-wheel-cover",
+      "position": [
+        72,
+        24,
+        54
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#c8a044",
+      "visible": true
+    },
+    {
+      "id": "ap1-wc-rl",
+      "partId": "ap1-f1-wheel-cover",
+      "position": [
+        -72,
+        24,
+        -54
+      ],
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "color": "#c8a044",
+      "visible": true
+    },
+    {
+      "id": "ap1-wc-rr",
+      "partId": "ap1-f1-wheel-cover",
+      "position": [
+        -72,
+        24,
+        54
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#c8a044",
+      "visible": true
+    },
+    {
+      "id": "ap1-winglet-l",
+      "partId": "ap1-f1-aero-winglet",
+      "position": [
+        -80,
+        36,
+        -8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#c8a044",
+      "visible": true
+    },
+    {
+      "id": "ap1-winglet-r",
+      "partId": "ap1-f1-aero-winglet",
+      "position": [
+        -80,
+        36,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#c8a044",
+      "visible": true
+    },
+    {
+      "id": "ap1-wl-pin-L-32",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        -80,
+        32,
+        -12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "ap1-wl-pin-L-40",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        -80,
+        40,
+        -12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "ap1-wl-pin-R-32",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        -80,
+        32,
+        12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    },
+    {
+      "id": "ap1-wl-pin-R-40",
+      "partId": "tcx-std-pn-2l",
+      "position": [
+        -80,
+        40,
+        12
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "color": "#1f242a",
+      "visible": true
+    }
+  ],
+  "connections": [
+    {
+      "id": "mate-1",
+      "name": "下层主纵梁 ↔ 尾框下销",
+      "a": {
+        "instanceId": "lower-main-L",
+        "portId": "hole-14-bottom"
+      },
+      "b": {
+        "instanceId": "tail-pin-L-0",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-2",
+      "name": "下层主纵梁 ↔ 后防火墙与侧箱下贯穿销",
+      "a": {
+        "instanceId": "lower-main-L",
+        "portId": "hole-10-bottom"
+      },
+      "b": {
+        "instanceId": "rwall-pin-L-0",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-3",
+      "name": "下层主纵梁 ↔ 防滚架与侧箱下贯穿销",
+      "a": {
+        "instanceId": "lower-main-L",
+        "portId": "hole-6-bottom"
+      },
+      "b": {
+        "instanceId": "roll-pin-L-0",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-4",
+      "name": "下层主纵梁 ↔ 鼻锥与侧箱三层搭接销",
+      "a": {
+        "instanceId": "lower-main-L",
+        "portId": "hole-2-bottom"
+      },
+      "b": {
+        "instanceId": "lap-pin-L-16",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-5",
+      "name": "下层主纵梁 ↔ 座舱前隔板与侧箱下贯穿销",
+      "a": {
+        "instanceId": "lower-main-L",
+        "portId": "hole-3-bottom"
+      },
+      "b": {
+        "instanceId": "cwall-pin-L-0",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-6",
+      "name": "下层主纵梁 ↔ 引擎舱中央贯穿销",
+      "a": {
+        "instanceId": "lower-main-L",
+        "portId": "hole-8-top"
+      },
+      "b": {
+        "instanceId": "center-eng-pin-16",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-7",
+      "name": "下层主纵梁 ↔ 座舱中部贯穿销",
+      "a": {
+        "instanceId": "lower-main-L",
+        "portId": "hole-4-top"
+      },
+      "b": {
+        "instanceId": "center-mid-pin-16",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-8",
+      "name": "下层主纵梁 ↔ 座舱前部贯穿销",
+      "a": {
+        "instanceId": "lower-main-L",
+        "portId": "hole-1-top"
+      },
+      "b": {
+        "instanceId": "center-fwd-pin-16",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-9",
+      "name": "下层主纵梁 ↔ 后扩散器转接销",
+      "a": {
+        "instanceId": "lower-main-L",
+        "portId": "hole-12-bottom"
+      },
+      "b": {
+        "instanceId": "diff-mount-L",
+        "portId": "pin-end"
+      }
+    },
+    {
+      "id": "mate-10",
+      "name": "前底盘龙骨纵梁 ↔ 前龙骨与鼻锥销",
+      "a": {
+        "instanceId": "front-keel-L",
+        "portId": "hole-6-bottom"
+      },
+      "b": {
+        "instanceId": "fkeel-nose-pin-L-40",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-11",
+      "name": "前底盘龙骨纵梁 ↔ 前桥龙骨与鼻锥销",
+      "a": {
+        "instanceId": "front-keel-L",
+        "portId": "hole-4-bottom"
+      },
+      "b": {
+        "instanceId": "fkeel-nose-pin-L-56",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-12",
+      "name": "前底盘龙骨纵梁 ↔ 鼻锥前龙骨销",
+      "a": {
+        "instanceId": "front-keel-L",
+        "portId": "hole-0-bottom"
+      },
+      "b": {
+        "instanceId": "fkeel-nose-pin-L-88",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-13",
+      "name": "前底盘龙骨纵梁 ↔ 鼻锥根部贯穿销",
+      "a": {
+        "instanceId": "front-keel-L",
+        "portId": "hole-5-top"
+      },
+      "b": {
+        "instanceId": "center-f48-pin-16",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-14",
+      "name": "前底盘龙骨纵梁 ↔ 前桥后贯穿销",
+      "a": {
+        "instanceId": "front-keel-L",
+        "portId": "hole-3-top"
+      },
+      "b": {
+        "instanceId": "center-f64-pin-16",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-15",
+      "name": "前底盘龙骨纵梁 ↔ 前桥前贯穿销",
+      "a": {
+        "instanceId": "front-keel-L",
+        "portId": "hole-1-top"
+      },
+      "b": {
+        "instanceId": "center-f80-pin-16",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-16",
+      "name": "前鼻锥延伸纵梁 ↔ 鼻锥与侧箱三层搭接销",
+      "a": {
+        "instanceId": "lower-nose-L",
+        "portId": "hole-10-top"
+      },
+      "b": {
+        "instanceId": "lap-pin-L-16",
+        "portId": "pin-middle"
+      }
+    },
+    {
+      "id": "mate-17",
+      "name": "前鼻锥延伸纵梁 ↔ 前龙骨与鼻锥销",
+      "a": {
+        "instanceId": "lower-nose-L",
+        "portId": "hole-7-top"
+      },
+      "b": {
+        "instanceId": "fkeel-nose-pin-L-40",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-18",
+      "name": "前鼻锥延伸纵梁 ↔ 前桥龙骨与鼻锥销",
+      "a": {
+        "instanceId": "lower-nose-L",
+        "portId": "hole-5-top"
+      },
+      "b": {
+        "instanceId": "fkeel-nose-pin-L-56",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-19",
+      "name": "前鼻锥延伸纵梁 ↔ 鼻锥前龙骨销",
+      "a": {
+        "instanceId": "lower-nose-L",
+        "portId": "hole-1-top"
+      },
+      "b": {
+        "instanceId": "fkeel-nose-pin-L-88",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-20",
+      "name": "前鼻锥延伸纵梁 ↔ 前翼垂直转接销",
+      "a": {
+        "instanceId": "lower-nose-L",
+        "portId": "hole-0-top"
+      },
+      "b": {
+        "instanceId": "fw-mount-L",
+        "portId": "pin-end"
+      }
+    },
+    {
+      "id": "mate-21",
+      "name": "上层单体壳纵梁 ↔ 后防火墙与侧箱上贯穿销",
+      "a": {
+        "instanceId": "upper-tub-L",
+        "portId": "hole-12-bottom"
+      },
+      "b": {
+        "instanceId": "rwall-pin-L-2",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-22",
+      "name": "上层单体壳纵梁 ↔ 防滚架与侧箱上贯穿销",
+      "a": {
+        "instanceId": "upper-tub-L",
+        "portId": "hole-8-bottom"
+      },
+      "b": {
+        "instanceId": "roll-pin-L-1",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-23",
+      "name": "上层单体壳纵梁 ↔ 座舱前隔板上销",
+      "a": {
+        "instanceId": "upper-tub-L",
+        "portId": "hole-5-bottom"
+      },
+      "b": {
+        "instanceId": "cwall-pin-L-1",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-24",
+      "name": "上层单体壳纵梁 ↔ 引擎舱中央贯穿销",
+      "a": {
+        "instanceId": "upper-tub-L",
+        "portId": "hole-10-top"
+      },
+      "b": {
+        "instanceId": "center-eng-pin-32",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-25",
+      "name": "上层单体壳纵梁 ↔ 座舱中部贯穿销",
+      "a": {
+        "instanceId": "upper-tub-L",
+        "portId": "hole-6-top"
+      },
+      "b": {
+        "instanceId": "center-mid-pin-32",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-26",
+      "name": "上层单体壳纵梁 ↔ 座舱前部贯穿销",
+      "a": {
+        "instanceId": "upper-tub-L",
+        "portId": "hole-3-top"
+      },
+      "b": {
+        "instanceId": "center-fwd-pin-32",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-27",
+      "name": "上层单体壳纵梁 ↔ 鼻锥根部贯穿销",
+      "a": {
+        "instanceId": "upper-tub-L",
+        "portId": "hole-0-top"
+      },
+      "b": {
+        "instanceId": "center-f48-pin-32",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-28",
+      "name": "后桥齿轮箱轴承梁 ↔ 尾框后桥销",
+      "a": {
+        "instanceId": "rear-carrier-L",
+        "portId": "hole-4-bottom"
+      },
+      "b": {
+        "instanceId": "tail-pin-L-1",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-29",
+      "name": "后桥齿轮箱轴承梁 ↔ 后防火墙齿轮箱销",
+      "a": {
+        "instanceId": "rear-carrier-L",
+        "portId": "hole-0-bottom"
+      },
+      "b": {
+        "instanceId": "rwall-pin-L-1",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-30",
+      "name": "后桥齿轮箱轴承梁 ↔ 后驱输出主轴",
+      "a": {
+        "instanceId": "rear-carrier-L",
+        "portId": "hole-3-top"
+      },
+      "b": {
+        "instanceId": "rear-axle",
+        "portId": "axle-0"
+      },
+      "slide": -44
+    },
+    {
+      "id": "mate-31",
+      "name": "后桥齿轮箱轴承梁 ↔ 动力输入主动轴",
+      "a": {
+        "instanceId": "rear-carrier-L",
+        "portId": "hole-1-top"
+      },
+      "b": {
+        "instanceId": "input-axle",
+        "portId": "axle-0"
+      },
+      "slide": -12.000000000000007
+    },
+    {
+      "id": "mate-32",
+      "name": "前桥轴承承载梁 ↔ 前桥后贯穿销",
+      "a": {
+        "instanceId": "front-carrier-L",
+        "portId": "hole-3-top"
+      },
+      "b": {
+        "instanceId": "center-f64-pin-24",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-33",
+      "name": "前桥轴承承载梁 ↔ 前桥前贯穿销",
+      "a": {
+        "instanceId": "front-carrier-L",
+        "portId": "hole-1-top"
+      },
+      "b": {
+        "instanceId": "center-f80-pin-24",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-34",
+      "name": "前桥轴承承载梁 ↔ 前轮贯穿轴承轴",
+      "a": {
+        "instanceId": "front-carrier-L",
+        "portId": "hole-2-top"
+      },
+      "b": {
+        "instanceId": "front-axle",
+        "portId": "axle-0"
+      },
+      "slide": -44
+    },
+    {
+      "id": "mate-35",
+      "name": "引擎盖上脊梁 ↔ 后防火墙引擎脊销",
+      "a": {
+        "instanceId": "engine-spine-L",
+        "portId": "hole-4-bottom"
+      },
+      "b": {
+        "instanceId": "rwall-pin-L-3",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-36",
+      "name": "引擎盖上脊梁 ↔ 防滚架上脊销",
+      "a": {
+        "instanceId": "engine-spine-L",
+        "portId": "hole-0-bottom"
+      },
+      "b": {
+        "instanceId": "roll-pin-L-2",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-37",
+      "name": "引擎盖上脊梁 ↔ 引擎舱中央贯穿销",
+      "a": {
+        "instanceId": "engine-spine-L",
+        "portId": "hole-2-top"
+      },
+      "b": {
+        "instanceId": "center-eng-pin-48",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-38",
+      "name": "引擎盖上脊梁 ↔ 防滚架横梁转接销",
+      "a": {
+        "instanceId": "engine-spine-L",
+        "portId": "hole-1-bottom"
+      },
+      "b": {
+        "instanceId": "rh-mount-L",
+        "portId": "pin-end"
+      }
+    },
+    {
+      "id": "mate-39",
+      "name": "尾翼双立柱与尾框 ↔ 尾框下销",
+      "a": {
+        "instanceId": "tail-pylon-L",
+        "portId": "hole-4-top"
+      },
+      "b": {
+        "instanceId": "tail-pin-L-0",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-40",
+      "name": "尾翼双立柱与尾框 ↔ 尾框后桥销",
+      "a": {
+        "instanceId": "tail-pylon-L",
+        "portId": "hole-3-top"
+      },
+      "b": {
+        "instanceId": "tail-pin-L-1",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-41",
+      "name": "尾翼双立柱与尾框 ↔ 尾翼转接销",
+      "a": {
+        "instanceId": "tail-pylon-L",
+        "portId": "hole-0-top"
+      },
+      "b": {
+        "instanceId": "rw-mount-L",
+        "portId": "pin-end"
+      }
+    },
+    {
+      "id": "mate-42",
+      "name": "后防火墙立柱 ↔ 后防火墙与侧箱下贯穿销",
+      "a": {
+        "instanceId": "rear-wall-L",
+        "portId": "hole-4-top"
+      },
+      "b": {
+        "instanceId": "rwall-pin-L-0",
+        "portId": "pin-middle"
+      }
+    },
+    {
+      "id": "mate-43",
+      "name": "后防火墙立柱 ↔ 后防火墙齿轮箱销",
+      "a": {
+        "instanceId": "rear-wall-L",
+        "portId": "hole-3-top"
+      },
+      "b": {
+        "instanceId": "rwall-pin-L-1",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-44",
+      "name": "后防火墙立柱 ↔ 后防火墙与侧箱上贯穿销",
+      "a": {
+        "instanceId": "rear-wall-L",
+        "portId": "hole-2-top"
+      },
+      "b": {
+        "instanceId": "rwall-pin-L-2",
+        "portId": "pin-middle"
+      }
+    },
+    {
+      "id": "mate-45",
+      "name": "后防火墙立柱 ↔ 后防火墙引擎脊销",
+      "a": {
+        "instanceId": "rear-wall-L",
+        "portId": "hole-0-top"
+      },
+      "b": {
+        "instanceId": "rwall-pin-L-3",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-46",
+      "name": "防滚架主立柱 ↔ 防滚架与侧箱下贯穿销",
+      "a": {
+        "instanceId": "roll-post-L",
+        "portId": "hole-4-top"
+      },
+      "b": {
+        "instanceId": "roll-pin-L-0",
+        "portId": "pin-middle"
+      }
+    },
+    {
+      "id": "mate-47",
+      "name": "防滚架主立柱 ↔ 防滚架与侧箱上贯穿销",
+      "a": {
+        "instanceId": "roll-post-L",
+        "portId": "hole-2-top"
+      },
+      "b": {
+        "instanceId": "roll-pin-L-1",
+        "portId": "pin-middle"
+      }
+    },
+    {
+      "id": "mate-48",
+      "name": "防滚架主立柱 ↔ 防滚架上脊销",
+      "a": {
+        "instanceId": "roll-post-L",
+        "portId": "hole-0-top"
+      },
+      "b": {
+        "instanceId": "roll-pin-L-2",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-49",
+      "name": "侧箱底板纵梁 ↔ 侧箱进气框固定销",
+      "a": {
+        "instanceId": "sidepod-low-L",
+        "portId": "hole-4-bottom"
+      },
+      "b": {
+        "instanceId": "sp-inlet-pin-L-16",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-50",
+      "name": "侧箱底板纵梁 ↔ 侧箱尾框固定销",
+      "a": {
+        "instanceId": "sidepod-low-L",
+        "portId": "hole-9-bottom"
+      },
+      "b": {
+        "instanceId": "sp-rear-pin-L-16",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-51",
+      "name": "侧箱底板纵梁 ↔ 后防火墙与侧箱下贯穿销",
+      "a": {
+        "instanceId": "sidepod-low-L",
+        "portId": "hole-10-top"
+      },
+      "b": {
+        "instanceId": "rwall-pin-L-0",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-52",
+      "name": "侧箱底板纵梁 ↔ 防滚架与侧箱下贯穿销",
+      "a": {
+        "instanceId": "sidepod-low-L",
+        "portId": "hole-6-top"
+      },
+      "b": {
+        "instanceId": "roll-pin-L-0",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-53",
+      "name": "侧箱底板纵梁 ↔ 鼻锥与侧箱三层搭接销",
+      "a": {
+        "instanceId": "sidepod-low-L",
+        "portId": "hole-2-top"
+      },
+      "b": {
+        "instanceId": "lap-pin-L-16",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-54",
+      "name": "侧箱底板纵梁 ↔ 座舱前隔板与侧箱下贯穿销",
+      "a": {
+        "instanceId": "sidepod-low-L",
+        "portId": "hole-3-top"
+      },
+      "b": {
+        "instanceId": "cwall-pin-L-0",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-55",
+      "name": "侧箱肩部导流梁 ↔ 侧箱进气框固定销",
+      "a": {
+        "instanceId": "sidepod-top-L",
+        "portId": "hole-0-bottom"
+      },
+      "b": {
+        "instanceId": "sp-inlet-pin-L-32",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-56",
+      "name": "侧箱肩部导流梁 ↔ 侧箱尾框固定销",
+      "a": {
+        "instanceId": "sidepod-top-L",
+        "portId": "hole-5-bottom"
+      },
+      "b": {
+        "instanceId": "sp-rear-pin-L-32",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-57",
+      "name": "侧箱肩部导流梁 ↔ 后防火墙与侧箱上贯穿销",
+      "a": {
+        "instanceId": "sidepod-top-L",
+        "portId": "hole-6-top"
+      },
+      "b": {
+        "instanceId": "rwall-pin-L-2",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-58",
+      "name": "侧箱肩部导流梁 ↔ 防滚架与侧箱上贯穿销",
+      "a": {
+        "instanceId": "sidepod-top-L",
+        "portId": "hole-2-top"
+      },
+      "b": {
+        "instanceId": "roll-pin-L-1",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-59",
+      "name": "侧箱散热进气框 ↔ 侧箱进气框固定销",
+      "a": {
+        "instanceId": "sidepod-inlet-L",
+        "portId": "hole-2-top"
+      },
+      "b": {
+        "instanceId": "sp-inlet-pin-L-16",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-60",
+      "name": "侧箱散热进气框 ↔ 侧箱进气框固定销",
+      "a": {
+        "instanceId": "sidepod-inlet-L",
+        "portId": "hole-0-top"
+      },
+      "b": {
+        "instanceId": "sp-inlet-pin-L-32",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-61",
+      "name": "侧箱尾部收口框 ↔ 侧箱尾框固定销",
+      "a": {
+        "instanceId": "sidepod-rear-L",
+        "portId": "hole-2-top"
+      },
+      "b": {
+        "instanceId": "sp-rear-pin-L-16",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-62",
+      "name": "侧箱尾部收口框 ↔ 侧箱尾框固定销",
+      "a": {
+        "instanceId": "sidepod-rear-L",
+        "portId": "hole-0-top"
+      },
+      "b": {
+        "instanceId": "sp-rear-pin-L-32",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-63",
+      "name": "下层主纵梁 ↔ 尾框下销",
+      "a": {
+        "instanceId": "lower-main-R",
+        "portId": "hole-14-top"
+      },
+      "b": {
+        "instanceId": "tail-pin-R-0",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-64",
+      "name": "下层主纵梁 ↔ 后防火墙与侧箱下贯穿销",
+      "a": {
+        "instanceId": "lower-main-R",
+        "portId": "hole-10-top"
+      },
+      "b": {
+        "instanceId": "rwall-pin-R-0",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-65",
+      "name": "下层主纵梁 ↔ 防滚架与侧箱下贯穿销",
+      "a": {
+        "instanceId": "lower-main-R",
+        "portId": "hole-6-top"
+      },
+      "b": {
+        "instanceId": "roll-pin-R-0",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-66",
+      "name": "下层主纵梁 ↔ 鼻锥与侧箱三层搭接销",
+      "a": {
+        "instanceId": "lower-main-R",
+        "portId": "hole-2-top"
+      },
+      "b": {
+        "instanceId": "lap-pin-R-16",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-67",
+      "name": "下层主纵梁 ↔ 座舱前隔板与侧箱下贯穿销",
+      "a": {
+        "instanceId": "lower-main-R",
+        "portId": "hole-3-top"
+      },
+      "b": {
+        "instanceId": "cwall-pin-R-0",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-68",
+      "name": "下层主纵梁 ↔ 引擎舱中央贯穿销",
+      "a": {
+        "instanceId": "lower-main-R",
+        "portId": "hole-8-bottom"
+      },
+      "b": {
+        "instanceId": "center-eng-pin-16",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-69",
+      "name": "下层主纵梁 ↔ 座舱中部贯穿销",
+      "a": {
+        "instanceId": "lower-main-R",
+        "portId": "hole-4-bottom"
+      },
+      "b": {
+        "instanceId": "center-mid-pin-16",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-70",
+      "name": "下层主纵梁 ↔ 座舱前部贯穿销",
+      "a": {
+        "instanceId": "lower-main-R",
+        "portId": "hole-1-bottom"
+      },
+      "b": {
+        "instanceId": "center-fwd-pin-16",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-71",
+      "name": "下层主纵梁 ↔ 后扩散器转接销",
+      "a": {
+        "instanceId": "lower-main-R",
+        "portId": "hole-12-top"
+      },
+      "b": {
+        "instanceId": "diff-mount-R",
+        "portId": "pin-end"
+      }
+    },
+    {
+      "id": "mate-72",
+      "name": "前底盘龙骨纵梁 ↔ 前龙骨与鼻锥销",
+      "a": {
+        "instanceId": "front-keel-R",
+        "portId": "hole-6-top"
+      },
+      "b": {
+        "instanceId": "fkeel-nose-pin-R-40",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-73",
+      "name": "前底盘龙骨纵梁 ↔ 前桥龙骨与鼻锥销",
+      "a": {
+        "instanceId": "front-keel-R",
+        "portId": "hole-4-top"
+      },
+      "b": {
+        "instanceId": "fkeel-nose-pin-R-56",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-74",
+      "name": "前底盘龙骨纵梁 ↔ 鼻锥前龙骨销",
+      "a": {
+        "instanceId": "front-keel-R",
+        "portId": "hole-0-top"
+      },
+      "b": {
+        "instanceId": "fkeel-nose-pin-R-88",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-75",
+      "name": "前底盘龙骨纵梁 ↔ 鼻锥根部贯穿销",
+      "a": {
+        "instanceId": "front-keel-R",
+        "portId": "hole-5-bottom"
+      },
+      "b": {
+        "instanceId": "center-f48-pin-16",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-76",
+      "name": "前底盘龙骨纵梁 ↔ 前桥后贯穿销",
+      "a": {
+        "instanceId": "front-keel-R",
+        "portId": "hole-3-bottom"
+      },
+      "b": {
+        "instanceId": "center-f64-pin-16",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-77",
+      "name": "前底盘龙骨纵梁 ↔ 前桥前贯穿销",
+      "a": {
+        "instanceId": "front-keel-R",
+        "portId": "hole-1-bottom"
+      },
+      "b": {
+        "instanceId": "center-f80-pin-16",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-78",
+      "name": "前鼻锥延伸纵梁 ↔ 鼻锥与侧箱三层搭接销",
+      "a": {
+        "instanceId": "lower-nose-R",
+        "portId": "hole-10-top"
+      },
+      "b": {
+        "instanceId": "lap-pin-R-16",
+        "portId": "pin-middle"
+      }
+    },
+    {
+      "id": "mate-79",
+      "name": "前鼻锥延伸纵梁 ↔ 前龙骨与鼻锥销",
+      "a": {
+        "instanceId": "lower-nose-R",
+        "portId": "hole-7-bottom"
+      },
+      "b": {
+        "instanceId": "fkeel-nose-pin-R-40",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-80",
+      "name": "前鼻锥延伸纵梁 ↔ 前桥龙骨与鼻锥销",
+      "a": {
+        "instanceId": "lower-nose-R",
+        "portId": "hole-5-bottom"
+      },
+      "b": {
+        "instanceId": "fkeel-nose-pin-R-56",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-81",
+      "name": "前鼻锥延伸纵梁 ↔ 鼻锥前龙骨销",
+      "a": {
+        "instanceId": "lower-nose-R",
+        "portId": "hole-1-bottom"
+      },
+      "b": {
+        "instanceId": "fkeel-nose-pin-R-88",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-82",
+      "name": "前鼻锥延伸纵梁 ↔ 前翼垂直转接销",
+      "a": {
+        "instanceId": "lower-nose-R",
+        "portId": "hole-0-bottom"
+      },
+      "b": {
+        "instanceId": "fw-mount-R",
+        "portId": "pin-end"
+      }
+    },
+    {
+      "id": "mate-83",
+      "name": "上层单体壳纵梁 ↔ 后防火墙与侧箱上贯穿销",
+      "a": {
+        "instanceId": "upper-tub-R",
+        "portId": "hole-12-top"
+      },
+      "b": {
+        "instanceId": "rwall-pin-R-2",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-84",
+      "name": "上层单体壳纵梁 ↔ 防滚架与侧箱上贯穿销",
+      "a": {
+        "instanceId": "upper-tub-R",
+        "portId": "hole-8-top"
+      },
+      "b": {
+        "instanceId": "roll-pin-R-1",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-85",
+      "name": "上层单体壳纵梁 ↔ 座舱前隔板上销",
+      "a": {
+        "instanceId": "upper-tub-R",
+        "portId": "hole-5-top"
+      },
+      "b": {
+        "instanceId": "cwall-pin-R-1",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-86",
+      "name": "上层单体壳纵梁 ↔ 引擎舱中央贯穿销",
+      "a": {
+        "instanceId": "upper-tub-R",
+        "portId": "hole-10-bottom"
+      },
+      "b": {
+        "instanceId": "center-eng-pin-32",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-87",
+      "name": "上层单体壳纵梁 ↔ 座舱中部贯穿销",
+      "a": {
+        "instanceId": "upper-tub-R",
+        "portId": "hole-6-bottom"
+      },
+      "b": {
+        "instanceId": "center-mid-pin-32",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-88",
+      "name": "上层单体壳纵梁 ↔ 座舱前部贯穿销",
+      "a": {
+        "instanceId": "upper-tub-R",
+        "portId": "hole-3-bottom"
+      },
+      "b": {
+        "instanceId": "center-fwd-pin-32",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-89",
+      "name": "上层单体壳纵梁 ↔ 鼻锥根部贯穿销",
+      "a": {
+        "instanceId": "upper-tub-R",
+        "portId": "hole-0-bottom"
+      },
+      "b": {
+        "instanceId": "center-f48-pin-32",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-90",
+      "name": "后桥齿轮箱轴承梁 ↔ 尾框后桥销",
+      "a": {
+        "instanceId": "rear-carrier-R",
+        "portId": "hole-4-top"
+      },
+      "b": {
+        "instanceId": "tail-pin-R-1",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-91",
+      "name": "后桥齿轮箱轴承梁 ↔ 后防火墙齿轮箱销",
+      "a": {
+        "instanceId": "rear-carrier-R",
+        "portId": "hole-0-top"
+      },
+      "b": {
+        "instanceId": "rwall-pin-R-1",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-92",
+      "name": "后桥齿轮箱轴承梁 ↔ 后驱输出主轴",
+      "a": {
+        "instanceId": "rear-carrier-R",
+        "portId": "hole-3-top"
+      },
+      "b": {
+        "instanceId": "rear-axle",
+        "portId": "axle-0"
+      },
+      "slide": -60
+    },
+    {
+      "id": "mate-93",
+      "name": "后桥齿轮箱轴承梁 ↔ 动力输入主动轴",
+      "a": {
+        "instanceId": "rear-carrier-R",
+        "portId": "hole-1-top"
+      },
+      "b": {
+        "instanceId": "input-axle",
+        "portId": "axle-0"
+      },
+      "slide": -28.00000000000001
+    },
+    {
+      "id": "mate-94",
+      "name": "前桥轴承承载梁 ↔ 前桥后贯穿销",
+      "a": {
+        "instanceId": "front-carrier-R",
+        "portId": "hole-3-bottom"
+      },
+      "b": {
+        "instanceId": "center-f64-pin-24",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-95",
+      "name": "前桥轴承承载梁 ↔ 前桥前贯穿销",
+      "a": {
+        "instanceId": "front-carrier-R",
+        "portId": "hole-1-bottom"
+      },
+      "b": {
+        "instanceId": "center-f80-pin-24",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-96",
+      "name": "前桥轴承承载梁 ↔ 前轮贯穿轴承轴",
+      "a": {
+        "instanceId": "front-carrier-R",
+        "portId": "hole-2-top"
+      },
+      "b": {
+        "instanceId": "front-axle",
+        "portId": "axle-0"
+      },
+      "slide": -60
+    },
+    {
+      "id": "mate-97",
+      "name": "引擎盖上脊梁 ↔ 后防火墙引擎脊销",
+      "a": {
+        "instanceId": "engine-spine-R",
+        "portId": "hole-4-top"
+      },
+      "b": {
+        "instanceId": "rwall-pin-R-3",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-98",
+      "name": "引擎盖上脊梁 ↔ 防滚架上脊销",
+      "a": {
+        "instanceId": "engine-spine-R",
+        "portId": "hole-0-top"
+      },
+      "b": {
+        "instanceId": "roll-pin-R-2",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-99",
+      "name": "引擎盖上脊梁 ↔ 引擎舱中央贯穿销",
+      "a": {
+        "instanceId": "engine-spine-R",
+        "portId": "hole-2-bottom"
+      },
+      "b": {
+        "instanceId": "center-eng-pin-48",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-100",
+      "name": "引擎盖上脊梁 ↔ 防滚架横梁转接销",
+      "a": {
+        "instanceId": "engine-spine-R",
+        "portId": "hole-1-top"
+      },
+      "b": {
+        "instanceId": "rh-mount-R",
+        "portId": "pin-end"
+      }
+    },
+    {
+      "id": "mate-101",
+      "name": "尾翼双立柱与尾框 ↔ 尾框下销",
+      "a": {
+        "instanceId": "tail-pylon-R",
+        "portId": "hole-4-bottom"
+      },
+      "b": {
+        "instanceId": "tail-pin-R-0",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-102",
+      "name": "尾翼双立柱与尾框 ↔ 尾框后桥销",
+      "a": {
+        "instanceId": "tail-pylon-R",
+        "portId": "hole-3-bottom"
+      },
+      "b": {
+        "instanceId": "tail-pin-R-1",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-103",
+      "name": "尾翼双立柱与尾框 ↔ 尾翼转接销",
+      "a": {
+        "instanceId": "tail-pylon-R",
+        "portId": "hole-0-bottom"
+      },
+      "b": {
+        "instanceId": "rw-mount-R",
+        "portId": "pin-end"
+      }
+    },
+    {
+      "id": "mate-104",
+      "name": "后防火墙立柱 ↔ 后防火墙与侧箱下贯穿销",
+      "a": {
+        "instanceId": "rear-wall-R",
+        "portId": "hole-4-top"
+      },
+      "b": {
+        "instanceId": "rwall-pin-R-0",
+        "portId": "pin-middle"
+      }
+    },
+    {
+      "id": "mate-105",
+      "name": "后防火墙立柱 ↔ 后防火墙齿轮箱销",
+      "a": {
+        "instanceId": "rear-wall-R",
+        "portId": "hole-3-bottom"
+      },
+      "b": {
+        "instanceId": "rwall-pin-R-1",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-106",
+      "name": "后防火墙立柱 ↔ 后防火墙与侧箱上贯穿销",
+      "a": {
+        "instanceId": "rear-wall-R",
+        "portId": "hole-2-top"
+      },
+      "b": {
+        "instanceId": "rwall-pin-R-2",
+        "portId": "pin-middle"
+      }
+    },
+    {
+      "id": "mate-107",
+      "name": "后防火墙立柱 ↔ 后防火墙引擎脊销",
+      "a": {
+        "instanceId": "rear-wall-R",
+        "portId": "hole-0-bottom"
+      },
+      "b": {
+        "instanceId": "rwall-pin-R-3",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-108",
+      "name": "防滚架主立柱 ↔ 防滚架与侧箱下贯穿销",
+      "a": {
+        "instanceId": "roll-post-R",
+        "portId": "hole-4-top"
+      },
+      "b": {
+        "instanceId": "roll-pin-R-0",
+        "portId": "pin-middle"
+      }
+    },
+    {
+      "id": "mate-109",
+      "name": "防滚架主立柱 ↔ 防滚架与侧箱上贯穿销",
+      "a": {
+        "instanceId": "roll-post-R",
+        "portId": "hole-2-top"
+      },
+      "b": {
+        "instanceId": "roll-pin-R-1",
+        "portId": "pin-middle"
+      }
+    },
+    {
+      "id": "mate-110",
+      "name": "防滚架主立柱 ↔ 防滚架上脊销",
+      "a": {
+        "instanceId": "roll-post-R",
+        "portId": "hole-0-bottom"
+      },
+      "b": {
+        "instanceId": "roll-pin-R-2",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-111",
+      "name": "侧箱底板纵梁 ↔ 侧箱进气框固定销",
+      "a": {
+        "instanceId": "sidepod-low-R",
+        "portId": "hole-4-top"
+      },
+      "b": {
+        "instanceId": "sp-inlet-pin-R-16",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-112",
+      "name": "侧箱底板纵梁 ↔ 侧箱尾框固定销",
+      "a": {
+        "instanceId": "sidepod-low-R",
+        "portId": "hole-9-top"
+      },
+      "b": {
+        "instanceId": "sp-rear-pin-R-16",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-113",
+      "name": "侧箱底板纵梁 ↔ 后防火墙与侧箱下贯穿销",
+      "a": {
+        "instanceId": "sidepod-low-R",
+        "portId": "hole-10-bottom"
+      },
+      "b": {
+        "instanceId": "rwall-pin-R-0",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-114",
+      "name": "侧箱底板纵梁 ↔ 防滚架与侧箱下贯穿销",
+      "a": {
+        "instanceId": "sidepod-low-R",
+        "portId": "hole-6-bottom"
+      },
+      "b": {
+        "instanceId": "roll-pin-R-0",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-115",
+      "name": "侧箱底板纵梁 ↔ 鼻锥与侧箱三层搭接销",
+      "a": {
+        "instanceId": "sidepod-low-R",
+        "portId": "hole-2-bottom"
+      },
+      "b": {
+        "instanceId": "lap-pin-R-16",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-116",
+      "name": "侧箱底板纵梁 ↔ 座舱前隔板与侧箱下贯穿销",
+      "a": {
+        "instanceId": "sidepod-low-R",
+        "portId": "hole-3-bottom"
+      },
+      "b": {
+        "instanceId": "cwall-pin-R-0",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-117",
+      "name": "侧箱肩部导流梁 ↔ 侧箱进气框固定销",
+      "a": {
+        "instanceId": "sidepod-top-R",
+        "portId": "hole-0-top"
+      },
+      "b": {
+        "instanceId": "sp-inlet-pin-R-32",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-118",
+      "name": "侧箱肩部导流梁 ↔ 侧箱尾框固定销",
+      "a": {
+        "instanceId": "sidepod-top-R",
+        "portId": "hole-5-top"
+      },
+      "b": {
+        "instanceId": "sp-rear-pin-R-32",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-119",
+      "name": "侧箱肩部导流梁 ↔ 后防火墙与侧箱上贯穿销",
+      "a": {
+        "instanceId": "sidepod-top-R",
+        "portId": "hole-6-bottom"
+      },
+      "b": {
+        "instanceId": "rwall-pin-R-2",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-120",
+      "name": "侧箱肩部导流梁 ↔ 防滚架与侧箱上贯穿销",
+      "a": {
+        "instanceId": "sidepod-top-R",
+        "portId": "hole-2-bottom"
+      },
+      "b": {
+        "instanceId": "roll-pin-R-1",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-121",
+      "name": "侧箱散热进气框 ↔ 侧箱进气框固定销",
+      "a": {
+        "instanceId": "sidepod-inlet-R",
+        "portId": "hole-2-bottom"
+      },
+      "b": {
+        "instanceId": "sp-inlet-pin-R-16",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-122",
+      "name": "侧箱散热进气框 ↔ 侧箱进气框固定销",
+      "a": {
+        "instanceId": "sidepod-inlet-R",
+        "portId": "hole-0-bottom"
+      },
+      "b": {
+        "instanceId": "sp-inlet-pin-R-32",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-123",
+      "name": "侧箱尾部收口框 ↔ 侧箱尾框固定销",
+      "a": {
+        "instanceId": "sidepod-rear-R",
+        "portId": "hole-2-bottom"
+      },
+      "b": {
+        "instanceId": "sp-rear-pin-R-16",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-124",
+      "name": "侧箱尾部收口框 ↔ 侧箱尾框固定销",
+      "a": {
+        "instanceId": "sidepod-rear-R",
+        "portId": "hole-0-bottom"
+      },
+      "b": {
+        "instanceId": "sp-rear-pin-R-32",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-125",
+      "name": "座舱前隔板立柱 ↔ 座舱前隔板与侧箱下贯穿销",
+      "a": {
+        "instanceId": "cockpit-wall-L",
+        "portId": "hole-2-top"
+      },
+      "b": {
+        "instanceId": "cwall-pin-L-0",
+        "portId": "pin-middle"
+      }
+    },
+    {
+      "id": "mate-126",
+      "name": "座舱前隔板立柱 ↔ 座舱前隔板上销",
+      "a": {
+        "instanceId": "cockpit-wall-L",
+        "portId": "hole-0-top"
+      },
+      "b": {
+        "instanceId": "cwall-pin-L-1",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-127",
+      "name": "座舱前隔板立柱 ↔ 座舱前隔板与侧箱下贯穿销",
+      "a": {
+        "instanceId": "cockpit-wall-R",
+        "portId": "hole-2-top"
+      },
+      "b": {
+        "instanceId": "cwall-pin-R-0",
+        "portId": "pin-middle"
+      }
+    },
+    {
+      "id": "mate-128",
+      "name": "座舱前隔板立柱 ↔ 座舱前隔板上销",
+      "a": {
+        "instanceId": "cockpit-wall-R",
+        "portId": "hole-0-bottom"
+      },
+      "b": {
+        "instanceId": "cwall-pin-R-1",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-129",
+      "name": "引擎舱中央加强腹板 ↔ 引擎舱中央贯穿销",
+      "a": {
+        "instanceId": "center-eng-web",
+        "portId": "hole-4-top"
+      },
+      "b": {
+        "instanceId": "center-eng-pin-16",
+        "portId": "pin-middle"
+      }
+    },
+    {
+      "id": "mate-130",
+      "name": "引擎舱中央加强腹板 ↔ 引擎舱中央贯穿销",
+      "a": {
+        "instanceId": "center-eng-web",
+        "portId": "hole-2-top"
+      },
+      "b": {
+        "instanceId": "center-eng-pin-32",
+        "portId": "pin-middle"
+      }
+    },
+    {
+      "id": "mate-131",
+      "name": "引擎舱中央加强腹板 ↔ 引擎舱中央贯穿销",
+      "a": {
+        "instanceId": "center-eng-web",
+        "portId": "hole-0-top"
+      },
+      "b": {
+        "instanceId": "center-eng-pin-48",
+        "portId": "pin-middle"
+      }
+    },
+    {
+      "id": "mate-132",
+      "name": "座舱中部中央腹板 ↔ 座舱中部贯穿销",
+      "a": {
+        "instanceId": "center-mid-web",
+        "portId": "hole-2-top"
+      },
+      "b": {
+        "instanceId": "center-mid-pin-16",
+        "portId": "pin-middle"
+      }
+    },
+    {
+      "id": "mate-133",
+      "name": "座舱中部中央腹板 ↔ 座舱中部贯穿销",
+      "a": {
+        "instanceId": "center-mid-web",
+        "portId": "hole-0-top"
+      },
+      "b": {
+        "instanceId": "center-mid-pin-32",
+        "portId": "pin-middle"
+      }
+    },
+    {
+      "id": "mate-134",
+      "name": "座舱前部中央腹板 ↔ 座舱前部贯穿销",
+      "a": {
+        "instanceId": "center-fwd-web",
+        "portId": "hole-2-top"
+      },
+      "b": {
+        "instanceId": "center-fwd-pin-16",
+        "portId": "pin-middle"
+      }
+    },
+    {
+      "id": "mate-135",
+      "name": "座舱前部中央腹板 ↔ 座舱前部贯穿销",
+      "a": {
+        "instanceId": "center-fwd-web",
+        "portId": "hole-0-top"
+      },
+      "b": {
+        "instanceId": "center-fwd-pin-32",
+        "portId": "pin-middle"
+      }
+    },
+    {
+      "id": "mate-136",
+      "name": "鼻锥根部中央腹板 ↔ 鼻锥根部贯穿销",
+      "a": {
+        "instanceId": "center-f48-web",
+        "portId": "hole-2-top"
+      },
+      "b": {
+        "instanceId": "center-f48-pin-16",
+        "portId": "pin-middle"
+      }
+    },
+    {
+      "id": "mate-137",
+      "name": "鼻锥根部中央腹板 ↔ 鼻锥根部贯穿销",
+      "a": {
+        "instanceId": "center-f48-web",
+        "portId": "hole-0-top"
+      },
+      "b": {
+        "instanceId": "center-f48-pin-32",
+        "portId": "pin-middle"
+      }
+    },
+    {
+      "id": "mate-138",
+      "name": "前桥后加强腹板 ↔ 前桥后贯穿销",
+      "a": {
+        "instanceId": "center-f64-web",
+        "portId": "hole-1-top"
+      },
+      "b": {
+        "instanceId": "center-f64-pin-16",
+        "portId": "pin-middle"
+      }
+    },
+    {
+      "id": "mate-139",
+      "name": "前桥后加强腹板 ↔ 前桥后贯穿销",
+      "a": {
+        "instanceId": "center-f64-web",
+        "portId": "hole-0-top"
+      },
+      "b": {
+        "instanceId": "center-f64-pin-24",
+        "portId": "pin-middle"
+      }
+    },
+    {
+      "id": "mate-140",
+      "name": "前桥前加强腹板 ↔ 前桥前贯穿销",
+      "a": {
+        "instanceId": "center-f80-web",
+        "portId": "hole-1-top"
+      },
+      "b": {
+        "instanceId": "center-f80-pin-16",
+        "portId": "pin-middle"
+      }
+    },
+    {
+      "id": "mate-141",
+      "name": "前桥前加强腹板 ↔ 前桥前贯穿销",
+      "a": {
+        "instanceId": "center-f80-web",
+        "portId": "hole-0-top"
+      },
+      "b": {
+        "instanceId": "center-f80-pin-24",
+        "portId": "pin-middle"
+      }
+    },
+    {
+      "id": "mate-142",
+      "name": "后驱输出主轴 ↔ 后轴 24T 从动主齿轮",
+      "a": {
+        "instanceId": "rear-axle",
+        "portId": "axle-0"
+      },
+      "b": {
+        "instanceId": "rear-gear-24t",
+        "portId": "socket-front"
+      },
+      "slide": -52
+    },
+    {
+      "id": "mate-143",
+      "name": "后驱输出主轴 ↔ 后轴内侧定位轴套",
+      "a": {
+        "instanceId": "rear-axle",
+        "portId": "axle-0"
+      },
+      "b": {
+        "instanceId": "rear-bush-in-L",
+        "portId": "socket-front"
+      },
+      "slide": -36
+    },
+    {
+      "id": "mate-144",
+      "name": "后驱输出主轴 ↔ 后轴外侧定位轴套",
+      "a": {
+        "instanceId": "rear-axle",
+        "portId": "axle-0"
+      },
+      "b": {
+        "instanceId": "rear-bush-out-L",
+        "portId": "socket-front"
+      },
+      "slide": -28
+    },
+    {
+      "id": "mate-145",
+      "name": "后驱输出主轴 ↔ 后轮轻量化轮毂",
+      "a": {
+        "instanceId": "rear-axle",
+        "portId": "axle-0"
+      },
+      "b": {
+        "instanceId": "rear-rim-L",
+        "portId": "bore-a"
+      },
+      "slide": -12
+    },
+    {
+      "id": "mate-146",
+      "name": "后驱输出主轴 ↔ 后轮防脱半轴套",
+      "a": {
+        "instanceId": "rear-axle",
+        "portId": "axle-0"
+      },
+      "b": {
+        "instanceId": "rear-stop-L",
+        "portId": "socket-front"
+      }
+    },
+    {
+      "id": "mate-147",
+      "name": "后驱输出主轴 ↔ 后轴内侧定位轴套",
+      "a": {
+        "instanceId": "rear-axle",
+        "portId": "axle-0"
+      },
+      "b": {
+        "instanceId": "rear-bush-in-R",
+        "portId": "socket-back"
+      },
+      "slide": -68
+    },
+    {
+      "id": "mate-148",
+      "name": "后驱输出主轴 ↔ 后轴外侧定位轴套",
+      "a": {
+        "instanceId": "rear-axle",
+        "portId": "axle-0"
+      },
+      "b": {
+        "instanceId": "rear-bush-out-R",
+        "portId": "socket-back"
+      },
+      "slide": -76
+    },
+    {
+      "id": "mate-149",
+      "name": "后驱输出主轴 ↔ 后轮轻量化轮毂",
+      "a": {
+        "instanceId": "rear-axle",
+        "portId": "axle-0"
+      },
+      "b": {
+        "instanceId": "rear-rim-R",
+        "portId": "bore-b"
+      },
+      "slide": -92
+    },
+    {
+      "id": "mate-150",
+      "name": "后驱输出主轴 ↔ 后轮防脱半轴套",
+      "a": {
+        "instanceId": "rear-axle",
+        "portId": "axle-0"
+      },
+      "b": {
+        "instanceId": "rear-stop-R",
+        "portId": "socket-front"
+      },
+      "slide": -100
+    },
+    {
+      "id": "mate-151",
+      "name": "动力输入主动轴 ↔ 主动轴 8T 驱动小齿轮",
+      "a": {
+        "instanceId": "input-axle",
+        "portId": "axle-0"
+      },
+      "b": {
+        "instanceId": "input-gear-8t",
+        "portId": "socket-front"
+      },
+      "slide": -20.000000000000007
+    },
+    {
+      "id": "mate-152",
+      "name": "动力输入主动轴 ↔ 主动轴定位轴套",
+      "a": {
+        "instanceId": "input-axle",
+        "portId": "axle-0"
+      },
+      "b": {
+        "instanceId": "input-bush-L",
+        "portId": "socket-front"
+      },
+      "slide": -4.000000000000004
+    },
+    {
+      "id": "mate-153",
+      "name": "动力输入主动轴 ↔ 主动轴定位轴套",
+      "a": {
+        "instanceId": "input-axle",
+        "portId": "axle-0"
+      },
+      "b": {
+        "instanceId": "input-bush-R",
+        "portId": "socket-back"
+      },
+      "slide": -36.00000000000001
+    },
+    {
+      "id": "mate-154",
+      "name": "后轮轻量化轮毂 ↔ 后轮宽体光头赛胎",
+      "a": {
+        "instanceId": "rear-rim-L",
+        "portId": "tyre-seat"
+      },
+      "b": {
+        "instanceId": "rear-tyre-L",
+        "portId": "tyre-seat"
+      }
+    },
+    {
+      "id": "mate-155",
+      "name": "后轮轻量化轮毂 ↔ 后轮宽体光头赛胎",
+      "a": {
+        "instanceId": "rear-rim-R",
+        "portId": "tyre-seat"
+      },
+      "b": {
+        "instanceId": "rear-tyre-R",
+        "portId": "tyre-seat"
+      }
+    },
+    {
+      "id": "mate-156",
+      "name": "前轮贯穿轴承轴 ↔ 前轴内侧定位轴套",
+      "a": {
+        "instanceId": "front-axle",
+        "portId": "axle-0"
+      },
+      "b": {
+        "instanceId": "front-bush-in-L",
+        "portId": "socket-front"
+      },
+      "slide": -36
+    },
+    {
+      "id": "mate-157",
+      "name": "前轮贯穿轴承轴 ↔ 前轴外侧定位轴套",
+      "a": {
+        "instanceId": "front-axle",
+        "portId": "axle-0"
+      },
+      "b": {
+        "instanceId": "front-bush-out-L",
+        "portId": "socket-front"
+      },
+      "slide": -28
+    },
+    {
+      "id": "mate-158",
+      "name": "前轮贯穿轴承轴 ↔ 前轮轻量化轮毂",
+      "a": {
+        "instanceId": "front-axle",
+        "portId": "axle-0"
+      },
+      "b": {
+        "instanceId": "front-rim-L",
+        "portId": "bore-a"
+      },
+      "slide": -12
+    },
+    {
+      "id": "mate-159",
+      "name": "前轮贯穿轴承轴 ↔ 前轮防脱半轴套",
+      "a": {
+        "instanceId": "front-axle",
+        "portId": "axle-0"
+      },
+      "b": {
+        "instanceId": "front-stop-L",
+        "portId": "socket-front"
+      }
+    },
+    {
+      "id": "mate-160",
+      "name": "前轮贯穿轴承轴 ↔ 前轴内侧定位轴套",
+      "a": {
+        "instanceId": "front-axle",
+        "portId": "axle-0"
+      },
+      "b": {
+        "instanceId": "front-bush-in-R",
+        "portId": "socket-back"
+      },
+      "slide": -68
+    },
+    {
+      "id": "mate-161",
+      "name": "前轮贯穿轴承轴 ↔ 前轴外侧定位轴套",
+      "a": {
+        "instanceId": "front-axle",
+        "portId": "axle-0"
+      },
+      "b": {
+        "instanceId": "front-bush-out-R",
+        "portId": "socket-back"
+      },
+      "slide": -76
+    },
+    {
+      "id": "mate-162",
+      "name": "前轮贯穿轴承轴 ↔ 前轮轻量化轮毂",
+      "a": {
+        "instanceId": "front-axle",
+        "portId": "axle-0"
+      },
+      "b": {
+        "instanceId": "front-rim-R",
+        "portId": "bore-b"
+      },
+      "slide": -92
+    },
+    {
+      "id": "mate-163",
+      "name": "前轮贯穿轴承轴 ↔ 前轮防脱半轴套",
+      "a": {
+        "instanceId": "front-axle",
+        "portId": "axle-0"
+      },
+      "b": {
+        "instanceId": "front-stop-R",
+        "portId": "socket-front"
+      },
+      "slide": -100
+    },
+    {
+      "id": "mate-164",
+      "name": "前轮轻量化轮毂 ↔ 前轮光头赛胎",
+      "a": {
+        "instanceId": "front-rim-L",
+        "portId": "tyre-seat"
+      },
+      "b": {
+        "instanceId": "front-tyre-L",
+        "portId": "tyre-seat"
+      }
+    },
+    {
+      "id": "mate-165",
+      "name": "前轮轻量化轮毂 ↔ 前轮光头赛胎",
+      "a": {
+        "instanceId": "front-rim-R",
+        "portId": "tyre-seat"
+      },
+      "b": {
+        "instanceId": "front-tyre-R",
+        "portId": "tyre-seat"
+      }
+    },
+    {
+      "id": "mate-170",
+      "name": "前翼垂直转接销 ↔ 前翼安装立销",
+      "a": {
+        "instanceId": "fw-mount-L",
+        "portId": "hole-a"
+      },
+      "b": {
+        "instanceId": "fw-vpin-L",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-172",
+      "name": "前翼垂直转接销 ↔ 前翼安装立销",
+      "a": {
+        "instanceId": "fw-mount-R",
+        "portId": "hole-a"
+      },
+      "b": {
+        "instanceId": "fw-vpin-R",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-178",
+      "name": "尾翼转接销 ↔ 尾翼支柱固定销",
+      "a": {
+        "instanceId": "rw-mount-L",
+        "portId": "hole-b"
+      },
+      "b": {
+        "instanceId": "rw-vpin-L",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-180",
+      "name": "尾翼转接销 ↔ 尾翼支柱固定销",
+      "a": {
+        "instanceId": "rw-mount-R",
+        "portId": "hole-b"
+      },
+      "b": {
+        "instanceId": "rw-vpin-R",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-182",
+      "name": "防滚架顶部保护横梁 ↔ 防滚架横梁固定销",
+      "a": {
+        "instanceId": "roll-hoop-top",
+        "portId": "hole-4-bottom"
+      },
+      "b": {
+        "instanceId": "rh-vpin-L",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-183",
+      "name": "防滚架顶部保护横梁 ↔ 防滚架横梁固定销",
+      "a": {
+        "instanceId": "roll-hoop-top",
+        "portId": "hole-0-bottom"
+      },
+      "b": {
+        "instanceId": "rh-vpin-R",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-184",
+      "name": "防滚架横梁转接销 ↔ 防滚架横梁固定销",
+      "a": {
+        "instanceId": "rh-mount-L",
+        "portId": "hole-b"
+      },
+      "b": {
+        "instanceId": "rh-vpin-L",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-185",
+      "name": "防滚架横梁转接销 ↔ 防滚架横梁固定销",
+      "a": {
+        "instanceId": "rh-mount-R",
+        "portId": "hole-b"
+      },
+      "b": {
+        "instanceId": "rh-vpin-R",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-186",
+      "name": "车尾下扩散器横梁 ↔ 后扩散器固定销",
+      "a": {
+        "instanceId": "rear-diffuser",
+        "portId": "hole-4-top"
+      },
+      "b": {
+        "instanceId": "diff-vpin-L",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-187",
+      "name": "车尾下扩散器横梁 ↔ 后扩散器固定销",
+      "a": {
+        "instanceId": "rear-diffuser",
+        "portId": "hole-0-top"
+      },
+      "b": {
+        "instanceId": "diff-vpin-R",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "mate-188",
+      "name": "后扩散器转接销 ↔ 后扩散器固定销",
+      "a": {
+        "instanceId": "diff-mount-L",
+        "portId": "hole-a"
+      },
+      "b": {
+        "instanceId": "diff-vpin-L",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "mate-189",
+      "name": "后扩散器转接销 ↔ 后扩散器固定销",
+      "a": {
+        "instanceId": "diff-mount-R",
+        "portId": "hole-a"
+      },
+      "b": {
+        "instanceId": "diff-vpin-R",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "ap1-mate-1",
+      "name": "lower-main-L ↔ 尾部扩散器后固定插轴",
+      "a": {
+        "instanceId": "lower-main-L",
+        "portId": "hole-13-bottom"
+      },
+      "b": {
+        "instanceId": "ap1-df-pin-L-m72",
+        "portId": "axle-0"
+      }
+    },
+    {
+      "id": "ap1-mate-2",
+      "name": "lower-main-L ↔ 尾部扩散器前固定插轴",
+      "a": {
+        "instanceId": "lower-main-L",
+        "portId": "hole-11-bottom"
+      },
+      "b": {
+        "instanceId": "ap1-df-pin-L-m56",
+        "portId": "axle-0"
+      }
+    },
+    {
+      "id": "ap1-mate-3",
+      "name": "upper-tub-L ↔ 前鼻锥后固定插轴",
+      "a": {
+        "instanceId": "upper-tub-L",
+        "portId": "hole-2-bottom"
+      },
+      "b": {
+        "instanceId": "ap1-nose-pin-L-32",
+        "portId": "axle-0"
+      }
+    },
+    {
+      "id": "ap1-mate-4",
+      "name": "upper-tub-L ↔ 前鼻锥前固定插轴",
+      "a": {
+        "instanceId": "upper-tub-L",
+        "portId": "hole-1-bottom"
+      },
+      "b": {
+        "instanceId": "ap1-nose-pin-L-40",
+        "portId": "axle-0"
+      }
+    },
+    {
+      "id": "ap1-mate-5",
+      "name": "upper-tub-L ↔ 座舱围壳后固定插轴",
+      "a": {
+        "instanceId": "upper-tub-L",
+        "portId": "hole-7-bottom"
+      },
+      "b": {
+        "instanceId": "ap1-ck-pin-L-m8",
+        "portId": "axle-0"
+      }
+    },
+    {
+      "id": "ap1-mate-6",
+      "name": "upper-tub-L ↔ 座舱围壳前固定插轴",
+      "a": {
+        "instanceId": "upper-tub-L",
+        "portId": "hole-4-bottom"
+      },
+      "b": {
+        "instanceId": "ap1-ck-pin-L-16",
+        "portId": "axle-0"
+      }
+    },
+    {
+      "id": "ap1-mate-7",
+      "name": "upper-tub-L ↔ 引擎盖后固定插轴",
+      "a": {
+        "instanceId": "upper-tub-L",
+        "portId": "hole-11-bottom"
+      },
+      "b": {
+        "instanceId": "ap1-ec-pin-L-m40",
+        "portId": "axle-0"
+      }
+    },
+    {
+      "id": "ap1-mate-8",
+      "name": "upper-tub-L ↔ 引擎盖前固定插轴",
+      "a": {
+        "instanceId": "upper-tub-L",
+        "portId": "hole-9-bottom"
+      },
+      "b": {
+        "instanceId": "ap1-ec-pin-L-m24",
+        "portId": "axle-0"
+      }
+    },
+    {
+      "id": "ap1-mate-9",
+      "name": "tail-pylon-L ↔ 尾部小翼下固定销",
+      "a": {
+        "instanceId": "tail-pylon-L",
+        "portId": "hole-2-top"
+      },
+      "b": {
+        "instanceId": "ap1-wl-pin-L-32",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "ap1-mate-10",
+      "name": "tail-pylon-L ↔ 尾部小翼上固定销",
+      "a": {
+        "instanceId": "tail-pylon-L",
+        "portId": "hole-1-top"
+      },
+      "b": {
+        "instanceId": "ap1-wl-pin-L-40",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "ap1-mate-11",
+      "name": "sidepod-low-L ↔ 侧箱壳体固定销",
+      "a": {
+        "instanceId": "sidepod-low-L",
+        "portId": "hole-8-bottom"
+      },
+      "b": {
+        "instanceId": "ap1-sp-pin-L--32-16",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "ap1-mate-12",
+      "name": "sidepod-low-L ↔ 侧箱壳体固定销",
+      "a": {
+        "instanceId": "sidepod-low-L",
+        "portId": "hole-5-bottom"
+      },
+      "b": {
+        "instanceId": "ap1-sp-pin-L--8-16",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "ap1-mate-13",
+      "name": "sidepod-low-L ↔ 破风板后固定销",
+      "a": {
+        "instanceId": "sidepod-low-L",
+        "portId": "hole-1-bottom"
+      },
+      "b": {
+        "instanceId": "ap1-bb-pin-L-24",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "ap1-mate-14",
+      "name": "sidepod-low-L ↔ 破风板前固定销",
+      "a": {
+        "instanceId": "sidepod-low-L",
+        "portId": "hole-0-bottom"
+      },
+      "b": {
+        "instanceId": "ap1-bb-pin-L-32",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "ap1-mate-15",
+      "name": "sidepod-top-L ↔ 侧箱壳体固定销",
+      "a": {
+        "instanceId": "sidepod-top-L",
+        "portId": "hole-4-bottom"
+      },
+      "b": {
+        "instanceId": "ap1-sp-pin-L--32-32",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "ap1-mate-16",
+      "name": "sidepod-top-L ↔ 侧箱壳体固定销",
+      "a": {
+        "instanceId": "sidepod-top-L",
+        "portId": "hole-1-bottom"
+      },
+      "b": {
+        "instanceId": "ap1-sp-pin-L--8-32",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "ap1-mate-17",
+      "name": "lower-main-R ↔ 尾部扩散器后固定插轴",
+      "a": {
+        "instanceId": "lower-main-R",
+        "portId": "hole-13-top"
+      },
+      "b": {
+        "instanceId": "ap1-df-pin-R-m72",
+        "portId": "axle-1"
+      }
+    },
+    {
+      "id": "ap1-mate-18",
+      "name": "lower-main-R ↔ 尾部扩散器前固定插轴",
+      "a": {
+        "instanceId": "lower-main-R",
+        "portId": "hole-11-top"
+      },
+      "b": {
+        "instanceId": "ap1-df-pin-R-m56",
+        "portId": "axle-1"
+      }
+    },
+    {
+      "id": "ap1-mate-19",
+      "name": "upper-tub-R ↔ 前鼻锥后固定插轴",
+      "a": {
+        "instanceId": "upper-tub-R",
+        "portId": "hole-2-top"
+      },
+      "b": {
+        "instanceId": "ap1-nose-pin-R-32",
+        "portId": "axle-1"
+      }
+    },
+    {
+      "id": "ap1-mate-20",
+      "name": "upper-tub-R ↔ 前鼻锥前固定插轴",
+      "a": {
+        "instanceId": "upper-tub-R",
+        "portId": "hole-1-top"
+      },
+      "b": {
+        "instanceId": "ap1-nose-pin-R-40",
+        "portId": "axle-1"
+      }
+    },
+    {
+      "id": "ap1-mate-21",
+      "name": "upper-tub-R ↔ 座舱围壳后固定插轴",
+      "a": {
+        "instanceId": "upper-tub-R",
+        "portId": "hole-7-top"
+      },
+      "b": {
+        "instanceId": "ap1-ck-pin-R-m8",
+        "portId": "axle-1"
+      }
+    },
+    {
+      "id": "ap1-mate-22",
+      "name": "upper-tub-R ↔ 座舱围壳前固定插轴",
+      "a": {
+        "instanceId": "upper-tub-R",
+        "portId": "hole-4-top"
+      },
+      "b": {
+        "instanceId": "ap1-ck-pin-R-16",
+        "portId": "axle-1"
+      }
+    },
+    {
+      "id": "ap1-mate-23",
+      "name": "upper-tub-R ↔ 引擎盖后固定插轴",
+      "a": {
+        "instanceId": "upper-tub-R",
+        "portId": "hole-11-top"
+      },
+      "b": {
+        "instanceId": "ap1-ec-pin-R-m40",
+        "portId": "axle-1"
+      }
+    },
+    {
+      "id": "ap1-mate-24",
+      "name": "upper-tub-R ↔ 引擎盖前固定插轴",
+      "a": {
+        "instanceId": "upper-tub-R",
+        "portId": "hole-9-top"
+      },
+      "b": {
+        "instanceId": "ap1-ec-pin-R-m24",
+        "portId": "axle-1"
+      }
+    },
+    {
+      "id": "ap1-mate-25",
+      "name": "tail-pylon-R ↔ 尾部小翼下固定销",
+      "a": {
+        "instanceId": "tail-pylon-R",
+        "portId": "hole-2-bottom"
+      },
+      "b": {
+        "instanceId": "ap1-wl-pin-R-32",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "ap1-mate-26",
+      "name": "tail-pylon-R ↔ 尾部小翼上固定销",
+      "a": {
+        "instanceId": "tail-pylon-R",
+        "portId": "hole-1-bottom"
+      },
+      "b": {
+        "instanceId": "ap1-wl-pin-R-40",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "ap1-mate-27",
+      "name": "sidepod-low-R ↔ 侧箱壳体固定销",
+      "a": {
+        "instanceId": "sidepod-low-R",
+        "portId": "hole-8-top"
+      },
+      "b": {
+        "instanceId": "ap1-sp-pin-R--32-16",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "ap1-mate-28",
+      "name": "sidepod-low-R ↔ 侧箱壳体固定销",
+      "a": {
+        "instanceId": "sidepod-low-R",
+        "portId": "hole-5-top"
+      },
+      "b": {
+        "instanceId": "ap1-sp-pin-R--8-16",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "ap1-mate-29",
+      "name": "sidepod-low-R ↔ 破风板后固定销",
+      "a": {
+        "instanceId": "sidepod-low-R",
+        "portId": "hole-1-top"
+      },
+      "b": {
+        "instanceId": "ap1-bb-pin-R-24",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "ap1-mate-30",
+      "name": "sidepod-low-R ↔ 破风板前固定销",
+      "a": {
+        "instanceId": "sidepod-low-R",
+        "portId": "hole-0-top"
+      },
+      "b": {
+        "instanceId": "ap1-bb-pin-R-32",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "ap1-mate-31",
+      "name": "sidepod-top-R ↔ 侧箱壳体固定销",
+      "a": {
+        "instanceId": "sidepod-top-R",
+        "portId": "hole-4-top"
+      },
+      "b": {
+        "instanceId": "ap1-sp-pin-R--32-32",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "ap1-mate-32",
+      "name": "sidepod-top-R ↔ 侧箱壳体固定销",
+      "a": {
+        "instanceId": "sidepod-top-R",
+        "portId": "hole-1-top"
+      },
+      "b": {
+        "instanceId": "ap1-sp-pin-R--8-32",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "ap1-mate-33",
+      "name": "fw-vpin-L ↔ F1 多层前定风翼",
+      "a": {
+        "instanceId": "fw-vpin-L",
+        "portId": "pin-left"
+      },
+      "b": {
+        "instanceId": "ap1-front-wing",
+        "portId": "mount-l1-a"
+      }
+    },
+    {
+      "id": "ap1-mate-34",
+      "name": "fw-vpin-R ↔ F1 多层前定风翼",
+      "a": {
+        "instanceId": "fw-vpin-R",
+        "portId": "pin-left"
+      },
+      "b": {
+        "instanceId": "ap1-front-wing",
+        "portId": "mount-r1-a"
+      }
+    },
+    {
+      "id": "ap1-mate-35",
+      "name": "rw-vpin-L ↔ F1 双层高下压力尾翼",
+      "a": {
+        "instanceId": "rw-vpin-L",
+        "portId": "pin-right"
+      },
+      "b": {
+        "instanceId": "ap1-rear-wing",
+        "portId": "rw-l1-b"
+      }
+    },
+    {
+      "id": "ap1-mate-36",
+      "name": "rw-vpin-R ↔ F1 双层高下压力尾翼",
+      "a": {
+        "instanceId": "rw-vpin-R",
+        "portId": "pin-right"
+      },
+      "b": {
+        "instanceId": "ap1-rear-wing",
+        "portId": "rw-r1-b"
+      }
+    },
+    {
+      "id": "ap1-mate-37",
+      "name": "F1 流线针形前鼻锥 ↔ 前鼻锥后固定插轴",
+      "a": {
+        "instanceId": "ap1-nose-cone",
+        "portId": "nose-l-rear-a"
+      },
+      "b": {
+        "instanceId": "ap1-nose-pin-L-32",
+        "portId": "axle-1"
+      }
+    },
+    {
+      "id": "ap1-mate-38",
+      "name": "F1 流线针形前鼻锥 ↔ 前鼻锥前固定插轴",
+      "a": {
+        "instanceId": "ap1-nose-cone",
+        "portId": "nose-l-fwd-a"
+      },
+      "b": {
+        "instanceId": "ap1-nose-pin-L-40",
+        "portId": "axle-1"
+      }
+    },
+    {
+      "id": "ap1-mate-39",
+      "name": "F1 流线针形前鼻锥 ↔ 前鼻锥后固定插轴",
+      "a": {
+        "instanceId": "ap1-nose-cone",
+        "portId": "nose-r-rear-b"
+      },
+      "b": {
+        "instanceId": "ap1-nose-pin-R-32",
+        "portId": "axle-0"
+      }
+    },
+    {
+      "id": "ap1-mate-40",
+      "name": "F1 流线针形前鼻锥 ↔ 前鼻锥前固定插轴",
+      "a": {
+        "instanceId": "ap1-nose-cone",
+        "portId": "nose-r-fwd-b"
+      },
+      "b": {
+        "instanceId": "ap1-nose-pin-R-40",
+        "portId": "axle-0"
+      }
+    },
+    {
+      "id": "ap1-mate-41",
+      "name": "F1 气动侧箱（左） ↔ 侧箱壳体固定销",
+      "a": {
+        "instanceId": "ap1-sidepod-l",
+        "portId": "sp-rear-low-a"
+      },
+      "b": {
+        "instanceId": "ap1-sp-pin-L--32-16",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "ap1-mate-42",
+      "name": "F1 气动侧箱（左） ↔ 侧箱壳体固定销",
+      "a": {
+        "instanceId": "ap1-sidepod-l",
+        "portId": "sp-rear-top-a"
+      },
+      "b": {
+        "instanceId": "ap1-sp-pin-L--32-32",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "ap1-mate-43",
+      "name": "F1 气动侧箱（左） ↔ 侧箱壳体固定销",
+      "a": {
+        "instanceId": "ap1-sidepod-l",
+        "portId": "sp-fwd-low-a"
+      },
+      "b": {
+        "instanceId": "ap1-sp-pin-L--8-16",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "ap1-mate-44",
+      "name": "F1 气动侧箱（左） ↔ 侧箱壳体固定销",
+      "a": {
+        "instanceId": "ap1-sidepod-l",
+        "portId": "sp-fwd-top-a"
+      },
+      "b": {
+        "instanceId": "ap1-sp-pin-L--8-32",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "ap1-mate-45",
+      "name": "F1 气动侧箱（右） ↔ 侧箱壳体固定销",
+      "a": {
+        "instanceId": "ap1-sidepod-r",
+        "portId": "sp-rear-low-b"
+      },
+      "b": {
+        "instanceId": "ap1-sp-pin-R--32-16",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "ap1-mate-46",
+      "name": "F1 气动侧箱（右） ↔ 侧箱壳体固定销",
+      "a": {
+        "instanceId": "ap1-sidepod-r",
+        "portId": "sp-rear-top-b"
+      },
+      "b": {
+        "instanceId": "ap1-sp-pin-R--32-32",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "ap1-mate-47",
+      "name": "F1 气动侧箱（右） ↔ 侧箱壳体固定销",
+      "a": {
+        "instanceId": "ap1-sidepod-r",
+        "portId": "sp-fwd-low-b"
+      },
+      "b": {
+        "instanceId": "ap1-sp-pin-R--8-16",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "ap1-mate-48",
+      "name": "F1 气动侧箱（右） ↔ 侧箱壳体固定销",
+      "a": {
+        "instanceId": "ap1-sidepod-r",
+        "portId": "sp-fwd-top-b"
+      },
+      "b": {
+        "instanceId": "ap1-sp-pin-R--8-32",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "ap1-mate-49",
+      "name": "F1 破风导流翼（左） ↔ 破风板后固定销",
+      "a": {
+        "instanceId": "ap1-bargeboard-l",
+        "portId": "bb-rear-a"
+      },
+      "b": {
+        "instanceId": "ap1-bb-pin-L-24",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "ap1-mate-50",
+      "name": "F1 破风导流翼（左） ↔ 破风板前固定销",
+      "a": {
+        "instanceId": "ap1-bargeboard-l",
+        "portId": "bb-fwd-a"
+      },
+      "b": {
+        "instanceId": "ap1-bb-pin-L-32",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "ap1-mate-51",
+      "name": "F1 破风导流翼（右） ↔ 破风板后固定销",
+      "a": {
+        "instanceId": "ap1-bargeboard-r",
+        "portId": "bb-rear-b"
+      },
+      "b": {
+        "instanceId": "ap1-bb-pin-R-24",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "ap1-mate-52",
+      "name": "F1 破风导流翼（右） ↔ 破风板前固定销",
+      "a": {
+        "instanceId": "ap1-bargeboard-r",
+        "portId": "bb-fwd-b"
+      },
+      "b": {
+        "instanceId": "ap1-bb-pin-R-32",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "ap1-mate-53",
+      "name": "F1 座舱围壳与 Halo 架 ↔ 座舱围壳后固定插轴",
+      "a": {
+        "instanceId": "ap1-cockpit-halo",
+        "portId": "ck-l-rear-a"
+      },
+      "b": {
+        "instanceId": "ap1-ck-pin-L-m8",
+        "portId": "axle-1"
+      }
+    },
+    {
+      "id": "ap1-mate-54",
+      "name": "F1 座舱围壳与 Halo 架 ↔ 座舱围壳前固定插轴",
+      "a": {
+        "instanceId": "ap1-cockpit-halo",
+        "portId": "ck-l-fwd-a"
+      },
+      "b": {
+        "instanceId": "ap1-ck-pin-L-16",
+        "portId": "axle-1"
+      }
+    },
+    {
+      "id": "ap1-mate-55",
+      "name": "F1 座舱围壳与 Halo 架 ↔ 座舱围壳后固定插轴",
+      "a": {
+        "instanceId": "ap1-cockpit-halo",
+        "portId": "ck-r-rear-b"
+      },
+      "b": {
+        "instanceId": "ap1-ck-pin-R-m8",
+        "portId": "axle-0"
+      }
+    },
+    {
+      "id": "ap1-mate-56",
+      "name": "F1 座舱围壳与 Halo 架 ↔ 座舱围壳前固定插轴",
+      "a": {
+        "instanceId": "ap1-cockpit-halo",
+        "portId": "ck-r-fwd-b"
+      },
+      "b": {
+        "instanceId": "ap1-ck-pin-R-16",
+        "portId": "axle-0"
+      }
+    },
+    {
+      "id": "ap1-mate-57",
+      "name": "F1 顶置进气罩与鲨鱼鳍 ↔ 引擎盖后固定插轴",
+      "a": {
+        "instanceId": "ap1-engine-cover",
+        "portId": "ec-l-rear-a"
+      },
+      "b": {
+        "instanceId": "ap1-ec-pin-L-m40",
+        "portId": "axle-1"
+      }
+    },
+    {
+      "id": "ap1-mate-58",
+      "name": "F1 顶置进气罩与鲨鱼鳍 ↔ 引擎盖前固定插轴",
+      "a": {
+        "instanceId": "ap1-engine-cover",
+        "portId": "ec-l-fwd-a"
+      },
+      "b": {
+        "instanceId": "ap1-ec-pin-L-m24",
+        "portId": "axle-1"
+      }
+    },
+    {
+      "id": "ap1-mate-59",
+      "name": "F1 顶置进气罩与鲨鱼鳍 ↔ 引擎盖后固定插轴",
+      "a": {
+        "instanceId": "ap1-engine-cover",
+        "portId": "ec-r-rear-b"
+      },
+      "b": {
+        "instanceId": "ap1-ec-pin-R-m40",
+        "portId": "axle-0"
+      }
+    },
+    {
+      "id": "ap1-mate-60",
+      "name": "F1 顶置进气罩与鲨鱼鳍 ↔ 引擎盖前固定插轴",
+      "a": {
+        "instanceId": "ap1-engine-cover",
+        "portId": "ec-r-fwd-b"
+      },
+      "b": {
+        "instanceId": "ap1-ec-pin-R-m24",
+        "portId": "axle-0"
+      }
+    },
+    {
+      "id": "ap1-mate-61",
+      "name": "F1 尾部扩散器与雨灯罩 ↔ 尾部扩散器后固定插轴",
+      "a": {
+        "instanceId": "ap1-rear-diffuser",
+        "portId": "df-l-rear-a"
+      },
+      "b": {
+        "instanceId": "ap1-df-pin-L-m72",
+        "portId": "axle-1"
+      }
+    },
+    {
+      "id": "ap1-mate-62",
+      "name": "F1 尾部扩散器与雨灯罩 ↔ 尾部扩散器前固定插轴",
+      "a": {
+        "instanceId": "ap1-rear-diffuser",
+        "portId": "df-l-fwd-a"
+      },
+      "b": {
+        "instanceId": "ap1-df-pin-L-m56",
+        "portId": "axle-1"
+      }
+    },
+    {
+      "id": "ap1-mate-63",
+      "name": "F1 尾部扩散器与雨灯罩 ↔ 尾部扩散器后固定插轴",
+      "a": {
+        "instanceId": "ap1-rear-diffuser",
+        "portId": "df-r-rear-b"
+      },
+      "b": {
+        "instanceId": "ap1-df-pin-R-m72",
+        "portId": "axle-0"
+      }
+    },
+    {
+      "id": "ap1-mate-64",
+      "name": "F1 尾部扩散器与雨灯罩 ↔ 尾部扩散器前固定插轴",
+      "a": {
+        "instanceId": "ap1-rear-diffuser",
+        "portId": "df-r-fwd-b"
+      },
+      "b": {
+        "instanceId": "ap1-df-pin-R-m56",
+        "portId": "axle-0"
+      }
+    },
+    {
+      "id": "ap1-mate-65",
+      "name": "左尾部气动小翼 ↔ 尾部小翼下固定销",
+      "a": {
+        "instanceId": "ap1-winglet-l",
+        "portId": "wl-bot-b"
+      },
+      "b": {
+        "instanceId": "ap1-wl-pin-L-32",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "ap1-mate-66",
+      "name": "左尾部气动小翼 ↔ 尾部小翼上固定销",
+      "a": {
+        "instanceId": "ap1-winglet-l",
+        "portId": "wl-top-b"
+      },
+      "b": {
+        "instanceId": "ap1-wl-pin-L-40",
+        "portId": "pin-left"
+      }
+    },
+    {
+      "id": "ap1-mate-67",
+      "name": "右尾部气动小翼 ↔ 尾部小翼下固定销",
+      "a": {
+        "instanceId": "ap1-winglet-r",
+        "portId": "wl-bot-a"
+      },
+      "b": {
+        "instanceId": "ap1-wl-pin-R-32",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "ap1-mate-68",
+      "name": "右尾部气动小翼 ↔ 尾部小翼上固定销",
+      "a": {
+        "instanceId": "ap1-winglet-r",
+        "portId": "wl-top-a"
+      },
+      "b": {
+        "instanceId": "ap1-wl-pin-R-40",
+        "portId": "pin-right"
+      }
+    },
+    {
+      "id": "ap1-mate-69",
+      "name": "rear-axle ↔ 左后气动轮毂罩",
+      "a": {
+        "instanceId": "rear-axle",
+        "portId": "axle-0"
+      },
+      "b": {
+        "instanceId": "ap1-wc-rl",
+        "portId": "hub-axle-b"
+      },
+      "slide": 4
+    },
+    {
+      "id": "ap1-mate-70",
+      "name": "rear-axle ↔ 右后气动轮毂罩",
+      "a": {
+        "instanceId": "rear-axle",
+        "portId": "axle-0"
+      },
+      "b": {
+        "instanceId": "ap1-wc-rr",
+        "portId": "hub-axle-a"
+      },
+      "slide": -104
+    },
+    {
+      "id": "ap1-mate-71",
+      "name": "front-axle ↔ 左前气动轮毂罩",
+      "a": {
+        "instanceId": "front-axle",
+        "portId": "axle-0"
+      },
+      "b": {
+        "instanceId": "ap1-wc-fl",
+        "portId": "hub-axle-b"
+      },
+      "slide": 4
+    },
+    {
+      "id": "ap1-mate-72",
+      "name": "front-axle ↔ 右前气动轮毂罩",
+      "a": {
+        "instanceId": "front-axle",
+        "portId": "axle-0"
+      },
+      "b": {
+        "instanceId": "ap1-wc-fr",
+        "portId": "hub-axle-a"
+      },
+      "slide": -104
+    }
+  ],
+  "customParts": [],
+  "grid": true,
+  "gridSize": 8,
+  "drivetrain": {
+    "input": {
+      "instanceId": "input-axle",
+      "portId": "axle-2"
+    },
+    "rpm": 75,
+    "direction": 1,
+    "gear": {
+      "output": {
+        "instanceId": "rear-axle",
+        "portId": "axle-2"
+      },
+      "inputTeeth": 8,
+      "outputTeeth": 24,
+      "direction": -1
+    }
+  }
+}

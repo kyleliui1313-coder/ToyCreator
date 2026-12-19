@@ -1,0 +1,21 @@
+import assert from 'node:assert/strict'
+import fs from 'node:fs'
+const read=p=>fs.readFileSync(p,'utf8')
+const cfg=JSON.parse(read('src-tauri/tauri.conf.json'))
+assert.equal(cfg.identifier,'local.toycreator.user')
+assert.equal(cfg.build.frontendDist,'../dist')
+const files=fs.readdirSync('dist',{recursive:true})
+const signature='splash/ToyCreatorX-signature.mp4'
+assert(fs.readFileSync('dist/'+signature).equals(fs.readFileSync('public/'+signature)))
+const car=JSON.parse(read('src/f1r.json'))
+const assets=new Set(car.instances.map(i=>'models/f1r/'+i.partId+'.glb'))
+assert.equal(assets.size,30)
+assets.add('models/f1r/cover.webp')
+assert.deepEqual(new Set(files.map(p=>p.replaceAll('\\','/')).filter(p=>p.startsWith('models/f1r/'))),assets)
+assert(!files.some(p=>!assets.has(p.replaceAll('\\','/'))&&/project-previews|tcx-|\.env|\.map$|motorcycle\.mpd|42036-1|starter-catalog|\.html$/i.test(p)&&p!=='index.html'))
+assert(files.includes('fonts\\HowlingEqHiSansLite.ttf'))
+const js=files.filter(p=>p.endsWith('.js')).map(p=>read('dist/'+p)).join('')
+assert(!/project-previews|toycreator-workshop|42036-1 · 原始整车模型|#\/workshop|我的设计零件库/.test(js))
+assert(js.includes('toycreator-user-projects'))
+assert.deepEqual(fs.readdirSync('package'),['ToyCreator.exe'])
+console.log('Clean desktop package verified')

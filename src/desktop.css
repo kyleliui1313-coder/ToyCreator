@@ -1,0 +1,129 @@
+:root{font-family:'HowlingEqHiSans','Inter Variable','Microsoft YaHei','PingFang SC',sans-serif;color:#26272d;background:#f5f6f8;font-synthesis:none;font-weight:450;-webkit-font-smoothing:antialiased;--orange:#ff7919;--orange-dark:#ef6b0c;--line:#dfe1e6;--muted:#92959f;--text-secondary:#777b86}
+*{box-sizing:border-box}
+body{margin:0}
+button,input,select{font:inherit}
+button{color:inherit;cursor:pointer}
+button{border:0;background:none}
+button{transition:background .15s,border-color .15s,color .15s,box-shadow .15s}
+.icon-button{width:27px;height:27px;display:inline-flex;align-items:center;justify-content:center;color:#8b8e98;border-radius:5px}
+@font-face {
+  font-family: 'HowlingEqHiSans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  font-stretch: 75% 125%;
+  src: url('/fonts/HowlingEqHiSansLite.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Inter Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url('@fontsource-variable/inter/files/inter-latin-wght-normal.woff2') format('woff2-variations');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+.workbench-ui .theme-toggle {
+  width: 34px;
+  height: 34px;
+  flex: none;
+  border: 1px solid var(--line);
+  background: var(--control);
+  color: var(--accent-ink);
+}
+.project-gallery-actions .theme-toggle::after {
+  right: 0;
+  left: auto;
+  transform: none;
+}
+@media (max-width: 460px) {
+  .workbench-header-actions .theme-toggle { width: 30px; height: 32px; }
+}
+
+@property --theme-front {
+  syntax: '<length>';
+  inherits: false;
+  initial-value: 0px;
+}
+html.theme-revealing :is(button, .dropzone) { transition: none; }
+html.theme-revealing::view-transition-group(root),
+html.theme-revealing::view-transition-old(root) {
+  animation: none;
+}
+html.theme-revealing::view-transition-old(root),
+html.theme-revealing::view-transition-new(root) {
+  mix-blend-mode: normal;
+}
+html.theme-revealing::view-transition-new(root) {
+  z-index: 1;
+  mask-image: radial-gradient(circle at var(--theme-x) var(--theme-y),
+    black calc(var(--theme-front) - 62px), transparent var(--theme-front));
+  animation: theme-sweep 680ms cubic-bezier(.2,.65,.25,1) both;
+}
+html.theme-revealing::view-transition {
+  pointer-events: none;
+}
+@keyframes theme-sweep {
+  from { --theme-front: 0px; }
+  to { --theme-front: var(--theme-radius); }
+}
+
+html[data-theme=dark] {
+  color-scheme: dark;
+  color: #ece9e4;
+  background: #1b1e21;
+}
+
+.workbench-ui {
+  --paper: #f8f7f4;
+  --panel: #efeeeb;
+  --control: #f7f6f3;
+  --viewport: #dde0e2;
+  --ink: #292c2d;
+  --muted-ink: #575b5a;
+  --line: #d5d3cd;
+  --hover: #e7e5e0;
+  --accent-fill: #9a542f;
+  --accent-pale: #f2e3d7;
+  --accent-ink: #794322;
+  --orange: var(--accent-fill);
+  color: var(--ink);
+  background: var(--paper);
+  user-select: none;}
+.workbench-ui .workbench-header {
+  height: 64px;
+  padding: 0 24px;
+  justify-content: space-between;
+  gap: 12px;
+  background: var(--paper);
+  border-color: var(--line);
+  z-index: 10;}
+.workbench-wordmark { font-size: 18px; font-weight: 710; letter-spacing: -.35px;}
+.desktop-window-controls { display: flex; align-self: stretch; align-items: center; flex: none;}
+.desktop-window-controls button {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 34px;
+  border-radius: 5px;
+  color: var(--muted-ink);}
+.desktop-window-controls button:hover { background: var(--hover); color: var(--ink);}
+.desktop-window-controls .desktop-window-close:hover { color: #fff; background: #a93632;}
+[data-theme=dark] .workbench-ui {
+  --paper: #1b1e21;
+  --panel: #23272b;
+  --control: #2a2f34;
+  --viewport: #373e47;
+  --ink: #eeebe6;
+  --muted-ink: #b5b9bf;
+  --line: #444a52;
+  --hover: #353b41;
+  --accent-fill: #a85b35;
+  --accent-pale: #483124;
+  --accent-ink: #ffc391;
+  --strong-button: #e7ded2;
+  --strong-ink: #292521;
+  --danger-ink: #ffafaa;
+  --danger-surface: #432931;
+  --success-ink: #a9dfc0;
+  --success-surface: #253a32;
+}

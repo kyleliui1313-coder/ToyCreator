@@ -1,0 +1,1 @@
+import type {Part} from './types';export async function loadPartCatalog():Promise<Part[]>{return (await fetch('/catalog.json')).json()}

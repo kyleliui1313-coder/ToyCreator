@@ -1,0 +1,33 @@
+import {preview} from 'vite'
+import {zipSync,strToU8} from 'three/addons/libs/fflate.module.js'
+import assert from 'node:assert/strict'
+const {chromium}=await import(process.env.PLAYWRIGHT_MODULE||'playwright-core')
+const server=await preview({preview:{host:'127.0.0.1',port:4384,strictPort:true}})
+const browser=await chromium.launch({executablePath:process.env.CHROME_PATH,args:['--enable-unsafe-swiftshader']})
+try{
+ const page=await browser.newPage({viewport:{width:760,height:560}})
+ page.setDefaultTimeout(60000)
+ const button=name=>page.getByRole('button',{name,exact:true})
+ await page.goto('http://127.0.0.1:4384')
+ await page.getByText(/检查通过/).waitFor()
+ await page.getByLabel('描述作品').fill('摩托车');await button('发送').click()
+ await page.getByText('52 件',{exact:true}).waitFor()
+ await button('流道板').click()
+ await page.locator('.sprue-dialog').waitFor()
+ assert(await page.locator('.sprue-stock-list input:disabled').count()>0)
+ await button('生成流道板').click()
+ await button('导出当前板 STL').waitFor({timeout:60000})
+ await page.screenshot({path:'board.png'})
+ await button('关闭流道板生成').click()
+ await button('插件').click()
+ const file=page.locator('.plugins input[type=file]')
+ await file.setInputFiles({name:'demo.zip',mimeType:'application/zip',buffer:Buffer.from(zipSync({'demo/plugin.json':strToU8(JSON.stringify({id:'demo',name:'蓝色机器人',prompt:'蓝色机器人'}))}))})
+ await button('使用').click()
+ assert.equal(await page.locator('textarea').inputValue(),'蓝色机器人')
+ await button('插件').click()
+ await button('移除蓝色机器人').click()
+ await file.setInputFiles({name:'bad.json',mimeType:'application/json',buffer:Buffer.from('{}')})
+ await page.getByRole('alert').waitFor()
+ assert.equal(await page.locator('.plugin-row').count(),0)
+ console.log('Compact sprue, ZIP, prompt, remove and invalid input passed')
+}finally{await browser.close();server.httpServer.close()}

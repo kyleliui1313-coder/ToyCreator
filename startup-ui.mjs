@@ -1,0 +1,78 @@
+import assert from 'node:assert/strict'
+import {preview} from 'vite'
+const {chromium}=await import(process.env.PLAYWRIGHT_MODULE||'playwright-core')
+const server=await preview({preview:{host:'127.0.0.1',port:4394,strictPort:true}})
+const browser=await chromium.launch({executablePath:process.env.CHROME_PATH,args:['--enable-unsafe-swiftshader']})
+const p=await browser.newPage({viewport:{width:1280,height:860}})
+const errors=[]
+p.on('pageerror',e=>errors.push(e.message))
+p.on('console',m=>{if(m.type()==='error')console.log(m.text().slice(0,150))})
+const button=name=>p.getByRole('button',{name,exact:true})
+const go=()=>p.goto('http://127.0.0.1:4394',{waitUntil:'domcontentloaded'})
+const entered=()=>p.locator('#app-splash').waitFor({state:'detached',timeout:8000})
+const ready=()=>p.getByText(/检查通过/).waitFor({timeout:60000})
+const selected=async name=>assert.equal(await button(name).getAttribute('aria-pressed'),'true')
+const shot=name=>p.screenshot({path:'.sites-runtime/'+name+'.png'})
+try{
+ await p.addInitScript(()=>{
+  // Use the native layout and window controls, with an isolated project store.
+  window.isTauri=true
+  window.__TAURI_INTERNALS__={metadata:{currentWindow:{label:'main'}},transformCallback:()=>1,invoke:async cmd=>{
+   if(cmd==='show_main_window')window.shown=(window.shown??0)+1
+   return false
+  }}
+ })
+ await go()
+ await p.waitForFunction(()=>document.querySelector('video')?.currentTime>=2.4||!document.querySelector('#app-splash'))
+ const playing=await p.locator('video').count()
+ if(playing)await shot('03-intro')
+ console.log({playing})
+ await entered()
+ await ready()
+ assert.equal(await p.evaluate(()=>window.shown),1)
+ await shot('04-creator')
+ await selected('红色')
+ await button('蓝色').click()
+ await selected('蓝色')
+ await p.keyboard.press('Control+z')
+ await p.waitForSelector('button[aria-label="红色"][aria-pressed=true]')
+ await button('重做').click()
+ await selected('蓝色')
+ await p.keyboard.press('Control+s')
+ await button('已保存').waitFor()
+ await button('局部修改').click()
+ await p.getByLabel('修改目标').selectOption('ap1-nose-cone')
+ await button('黄色').click()
+ await selected('黄色')
+ await p.keyboard.press('Escape')
+ await selected('蓝色')
+ await button('切换到深色主题').click()
+ await p.waitForFunction(()=>!document.documentElement.classList.contains('theme-revealing'))
+ await p.setViewportSize({width:760,height:560})
+ await p.waitForFunction(()=>document.querySelector('canvas').clientWidth<=500)
+ await shot('05-compact')
+ assert(await p.evaluate(()=>[...document.querySelectorAll('.stage-bottom,.brief,.workbench-header')].every(el=>el.clientWidth>=el.scrollWidth&&el.clientHeight>=el.scrollHeight)))
+ await go()
+ if(playing){
+  await button('跳过开场动画').waitFor()
+  await p.keyboard.press('Escape')
+  await p.locator('#app-splash').waitFor({state:'detached',timeout:2000})
+ }
+ await ready()
+ await button('我的作品').click()
+ await p.locator('.gallery>button').last().click()
+ await button('已保存').waitFor()
+ await selected('蓝色')
+ await p.emulateMedia({reducedMotion:'reduce'})
+ await go()
+ await entered()
+ await ready()
+ assert.equal(await p.evaluate(()=>performance.getEntriesByType('resource').some(r=>r.name.endsWith('.mp4'))),false)
+ await p.emulateMedia({reducedMotion:'no-preference'})
+ await p.route('**/splash/*.mp4',route=>route.abort())
+ await go()
+ await entered()
+ await ready()
+ assert.deepEqual(errors,[])
+ console.log('Startup, palette, undo/redo, save and reopen, compact layout, reduced motion and missing video passed')
+}finally{await browser.close();server.httpServer.close()}

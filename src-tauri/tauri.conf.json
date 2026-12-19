@@ -1,0 +1,49 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "ToyCreator",
+  "mainBinaryName": "ToyCreator",
+  "version": "0.2.3",
+  "identifier": "local.toycreator.user",
+  "build": {
+    "beforeBuildCommand": "npm.cmd run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "ToyCreator 0.2.3",
+        "decorations": false,
+        "visible": false,
+        "backgroundColor": "#1b1d23",
+        "width": 1280,
+        "height": 860,
+        "minWidth": 760,
+        "minHeight": 560
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self'; connect-src 'self' ipc: http://ipc.localhost https: http://127.0.0.1:* http://localhost:* data: blob:; worker-src 'self' blob:; object-src 'none'; frame-ancestors 'none'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "resources": {
+      "../LICENSE": "LICENSE",
+      "../LICENSE-MODELS.txt": "LICENSE-MODELS.txt",
+      "../THIRD_PARTY.md": "THIRD_PARTY.md",
+      "../public/licenses/": "public/licenses/",
+      "../public/ldraw/": "public/ldraw/"
+    },
+    "publisher": "ToyCreator",
+    "icon": ["icons/icon.ico"],
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser",
+        "languages": ["SimpChinese", "English"],
+        "installerIcon": "icons/icon.ico"
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "source": "https://github.com/RolandMelkert/LDCadShadowLibrary",
+  "commit": "9b1131fb1991f8c0bfc072325e4e12f6271aba35",
+  "license": "CC BY-SA 4.0",
+  "adaptation": "Engine connector frames adapted to ToyCreator millimetres and initial static pose. Engine metadata remains CC BY-SA 4.0."
+}

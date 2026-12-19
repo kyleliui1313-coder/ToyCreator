@@ -1,0 +1,350 @@
+import {version} from '../package.json'
+import {lazy,Suspense,useEffect,useRef,useState} from 'react'
+import {ArrowUp,ArrowUpRight,Boxes,Check,CheckCircle2,ChevronDown,Film,Focus,FolderOpen,
+ ImagePlus,LayoutGrid,List,LoaderCircle,MousePointer2,Puzzle,Redo2,Save,Undo2,X} from 'lucide-react'
+import Plugins from './Plugins'
+import DesktopWindowControls from './DesktopWindowControls'
+import {desktopRuntime,invoke} from './desktop-runtime'
+import {useTheme,ThemeToggle} from './theme'
+import {listProjects,persistProject} from './project-store'
+import {CreatorViewport} from './CreatorViewport'
+import inventory42036 from './stock.json'
+import {editPart,localEdit,beamOptions,buildModel,localPlan,names,palette,parsePlan,partsList,repaint,type Plan} from './creator'
+import {validateForSave} from './save-validation'
+import type {Part} from './types'
+import type {AssemblyDocument} from './assembly'
+import './creator.css'
+
+const Sprue=lazy(()=>import('./sprue/SprueDialog'))
+const Video=lazy(()=>import('./tutorial-video/TutorialVideo'))
+type Result={doc:AssemblyDocument,plan:Plan,text:string,limited:boolean}
+async function photo(file:File){
+ if(file.size>10000000)throw Error('请选择 10 MB 以内的图片')
+ const bitmap=await createImageBitmap(file)
+ const canvas=document.createElement('canvas'),ratio=Math.min(1,1024/Math.max(bitmap.width,bitmap.height))
+ canvas.width=Math.max(1,Math.round(bitmap.width*ratio));canvas.height=Math.max(1,Math.round(bitmap.height*ratio))
+ const ctx=canvas.getContext('2d')!
+ ctx.fillStyle='white';ctx.fillRect(0,0,canvas.width,canvas.height);ctx.drawImage(bitmap,0,0,canvas.width,canvas.height);bitmap.close()
+ const image=canvas.toDataURL('image/jpeg',.85)
+ const data=ctx.getImageData(0,0,canvas.width,canvas.height).data
+ const buckets=new Map<string,number>()
+ for(let i=0;i<data.length;i+=16){
+  const rgb=[data[i],data[i+1],data[i+2]]
+  const color='#'+rgb.map(v=>(Math.floor(v/32)*32+16).toString(16)).join('')
+  const weight=1+Math.max(...rgb)-Math.min(...rgb)
+  buckets.set(color,(buckets.get(color)??0)+weight)
+ }
+ return {image,color:[...buckets].sort((a,b)=>b[1]-a[1])[0][0]}
+}
+export default function Creator({onReady}:{onReady:(failed?:boolean)=>void}){
+ const host=useRef<HTMLDivElement>(null),engine=useRef<CreatorViewport|null>(null),input=useRef<HTMLInputElement>(null)
+ const conversation=useRef<HTMLDivElement>(null)
+ const [future,setFuture]=useState<Result[]>([])
+ const [catalog,setCatalog]=useState<Part[]>([]),[online,setOnline]=useState(false)
+ const [limited,setLimited]=useState(false),[text,setText]=useState(''),[attachment,setAttachment]=useState<Awaited<ReturnType<typeof photo>>>()
+ const [result,setResult]=useState<Result>(),[history,setHistory]=useState<Result[]>([])
+ const [status,setStatus]=useState('正在加载零件…'),[error,setError]=useState(''),[list,setList]=useState(false)
+ const [saving,setSaving]=useState(false),[saved,setSaved]=useState('')
+ const job=useRef<AbortController|null>(null),intent=useRef<Plan|undefined>(undefined)
+ const [tool,setTool]=useState<'sprue'|'tutorial'|'plugins'>()
+ const close=()=>setTool(undefined)
+ const pending=useRef('')
+ const [target,setTarget]=useState<string|null>(null)
+ const [dimensions,setDimensions]=useState<Record<string,string>>({})
+ const selected=result?.doc.instances.find(i=>i.id===target)
+ const busy=!!status||saving
+ const booting=useRef(true)
+ const color=(selected?.color??result?.plan.color)?.toLowerCase()
+ const paintLabel=selected?'零件配色':result?.plan.kind==='f1r'?'车身配色':'主体配色'
+ const partName=(id:string)=>catalog.find(c=>c.id===id)?.name??id
+ function remember(next:Result){
+  if(result)setHistory(h=>[...h.slice(-9),result])
+  setFuture([])
+  setResult(next)
+  intent.current=next.plan
+ }
+ function selectTarget(id:string|null){
+  setTarget(id)
+  engine.current?.selectInstance(id)
+ }
+ function openList(){
+  const sizes:Record<string,string>={}
+  for(const i of result?.doc.instances??[]){
+   sizes[i.partId]??=engine.current?.partDimensions(i.id)??''
+  }
+  setDimensions(sizes);setList(true)
+ }
+ useEffect(()=>{
+  const controller=new AbortController(),signal=controller.signal
+  if(desktopRuntime())void invoke<boolean>('configured').then(setOnline).catch(()=>{})
+  try{
+   engine.current=new CreatorViewport(host.current!)
+   engine.current.onSelection=id=>setTarget(id)
+  }
+  catch{setError('请启用 WebGL 以使用三维画布');setStatus('');return}
+  fetch('/catalog.json',{signal}).then(r=>r.json()).then(parts=>{
+   if(signal.aborted)return
+   if(!Array.isArray(parts)||!parts.length)throw Error('零件库为空')
+   setCatalog(parts)
+   void generate(names.f1r,parts,true,true)
+  }).catch(()=>{if(!signal.aborted){setStatus('');setError('零件加载失败，请刷新重试')}})
+  return ()=>{controller.abort();job.current?.abort();engine.current?.dispose();engine.current=null}
+ },[])
+ useEffect(()=>{
+  if(booting.current&&!status){
+   booting.current=false
+   onReady(!!error)
+  }
+ },[status,error,onReady])
+ useEffect(()=>{
+  const el=conversation.current
+  if(el)el.scrollTop=el.scrollHeight
+ },[result])
+
+ async function applyPaint(label:string,paint:string){
+  const viewer=engine.current
+  if(!result||!viewer||busy||limited||result.limited||paint===color)return
+  setError('')
+  setStatus('正在换色…')
+  try{
+   const doc=selected?editPart(result.doc,selected.id,{color:paint}):repaint(result.doc,result.plan,paint)
+   const plan=selected?result.plan:{...result.plan,color:paint}
+   // No geometry changed. The existing validation remains applicable; save rechecks the document.
+   if(!await viewer.sync(doc,catalog))return
+   remember({...result,doc,plan,text:(selected?partName(selected.partId):paintLabel)+' · '+label})
+   setList(false)
+  }catch(e){setError((e as Error).message)}
+  finally{setStatus('')}
+ }
+ async function modify(prompt:string){
+  const viewer=engine.current
+  if(!viewer||!result||!selected||saving||status)return
+  job.current?.abort()
+  const controller=job.current=new AbortController()
+  const {signal}=controller
+  setError('');setStatus('正在修改所选零件…')
+  const reference=attachment
+  try{
+   const patch=online?await invoke('design',{request:{
+    mode:'editPart',text:prompt,part:{name:partName(selected.partId),partId:selected.partId,color:selected.color},
+    allowedHoles:beamOptions(selected.partId),image:attachment?.image
+   }}):{...localEdit(prompt),...(reference?{color:reference.color}:{})}
+   if(signal.aborted)return
+   const doc=editPart(result.doc,selected.id,patch,result.limited?inventory42036:undefined)
+   const {issues}=await validateForSave(doc)
+   if(signal.aborted)return
+   if(issues.length)throw Error(issues[0].message)
+   if(!await viewer.sync(doc,catalog)||signal.aborted)return
+   remember({...result,doc,text:partName(selected.partId)+' · '+prompt})
+   setText('');setAttachment(undefined);setList(false)
+   selectTarget(selected.id)
+  }catch(e){
+   if(!signal.aborted){
+    setError((e as Error).message)
+    await viewer.sync(result.doc,catalog)
+   }
+  }finally{if(!signal.aborted)setStatus('')}
+ }
+ async function generate(prompt:string,parts=catalog,initial=false,example=false){
+  const viewer=engine.current
+  if(!viewer||!parts.length||saving)return
+  job.current?.abort()
+  const controller=job.current=new AbortController(),signal=controller.signal
+  selectTarget(null);setList(false);setError('');setStatus(example?'正在载入 TCX F1-R…':'正在设计…')
+  const previous=intent.current??result?.plan
+  const image=initial||example?undefined:attachment
+  if(!initial){setText('');setAttachment(undefined)}
+  let candidate:unknown=previous,problem=''
+  const ai=online&&!initial&&!example&&!/f1[ -]?r/i.test(prompt)
+  const context=pending.current
+  if(ai)pending.current=[context,prompt].filter(Boolean).join('\n').slice(-2400)
+  try{
+   const inventory=limited&&!example?inventory42036:undefined
+   for(let attempt=0;attempt<(ai?3:1);attempt++){
+    if(ai){
+     candidate=await invoke('design',{request:{text:prompt,pending:context,previous:candidate,image:image?.image,error:problem,
+      stock:inventory&&Object.fromEntries(Object.entries(inventory).map(([id,c])=>[id,c.length]))}})
+    }else candidate=localPlan(prompt,previous,image?.color)
+    if(signal.aborted)return
+    try{
+     const plan=parsePlan(candidate)
+     intent.current=plan
+     const doc=buildModel(plan,inventory)
+     setStatus('正在检查连接和碰撞…')
+     if(!await viewer.sync(doc,parts)||signal.aborted)return
+     viewer.fit()
+     const {issues}=await validateForSave(doc)
+     if(signal.aborted)return
+     if(issues.length)throw Error(issues.slice(0,3).map(i=>i.message).join('，'))
+     if(example)setLimited(false)
+     remember({doc,plan,limited:!!inventory,text:initial?'':prompt||'参考图片'})
+     pending.current='';setStatus('');return
+    }catch(e){
+     if(signal.aborted)return
+     problem=(e as Error).message
+     if(!ai||attempt===2)throw e
+     setStatus('正在修复结构 · '+(attempt+1)+'/2')
+    }
+   }
+  }catch(e){
+   if(signal.aborted)return
+   pending.current=''
+   intent.current=result?.plan
+   if(result){await viewer.sync(result.doc,parts);if(signal.aborted)return;viewer.fit()}
+   setError((e as Error).message);setStatus('')
+   if(!initial){setText(t=>t||prompt);if(image)setAttachment(a=>a??image)}
+  }
+ }
+ async function stepHistory(redo=false){
+  const next=(redo?future:history).at(-1),viewer=engine.current
+  if(!next||!result||!viewer||busy)return
+  selectTarget(null);setList(false);setError('');setStatus(redo?'正在重做…':'正在撤销…')
+  try{
+   if(!await viewer.sync(next.doc,catalog))return
+   if(next.plan.kind!==result.plan.kind||next.plan.kind==='custom')viewer.fit()
+   setHistory(redo?[...history,result]:history.slice(0,-1))
+   setFuture(redo?future.slice(0,-1):[...future,result])
+   setResult(next);setLimited(next.limited);intent.current=next.plan
+  }catch(e){setError((e as Error).message)}
+  finally{setStatus('')}
+ }
+ async function save(){
+  if(!result)return
+  setSaving(true)
+  try{const {doc,...meta}=result;localStorage.setItem('design-'+doc.id,JSON.stringify(meta));await persistProject(result.doc,true,engine.current?.screenshot());setSaved(result.doc.id)}
+  catch(e){setError((e as Error).message)}
+  finally{setSaving(false)}
+ }
+ const {theme,toggleTheme}=useTheme()
+ const [projects,setProjects]=useState<Awaited<ReturnType<typeof listProjects>>>()
+ async function openProject(doc:AssemblyDocument){
+  if(!engine.current)return
+  job.current?.abort()
+  setProjects(undefined);setError('');setStatus('正在打开…')
+  try{
+   const meta=JSON.parse(localStorage.getItem('design-'+doc.id)??'null')
+   if(!meta)throw Error('缺少设计记录')
+   selectTarget(null);setList(false)
+   if(await engine.current.sync(doc,catalog)){
+    engine.current.fit();intent.current=meta.plan;setResult({...meta,doc});setLimited(meta.limited);setSaved(doc.id);setHistory([]);setFuture([])
+   }
+  }catch(e){
+   setError((e as Error).message)
+   if(result)await engine.current.sync(result.doc,catalog)
+  }finally{setStatus('')}
+ }
+ function openF1(){
+  setProjects(undefined)
+  void generate(names.f1r,catalog,false,true)
+ }
+ const done=result&&saved===result.doc.id
+ useEffect(()=>{
+  function onKey(e:KeyboardEvent){
+   if(e.defaultPrevented||e.isComposing||tool||busy)return
+   if(e.key==='Escape'){
+    if(projects)setProjects(undefined)
+    else if(list)setList(false)
+    else if(target!==null)selectTarget(null)
+    return
+   }
+   if(projects||!(e.ctrlKey||e.metaKey)||e.altKey)return
+   const key=e.key.toLowerCase()
+   if(key==='s'){
+    e.preventDefault()
+    if(!done)void save()
+   }else if((key==='z'||key==='y')&&!(e.target instanceof HTMLTextAreaElement||e.target instanceof HTMLInputElement)){
+    e.preventDefault()
+    void stepHistory(key==='y'||e.shiftKey)
+   }
+  }
+  window.addEventListener('keydown',onKey)
+  return ()=>window.removeEventListener('keydown',onKey)
+ })
+ return <main className="workbench-ui">
+  <header className="workbench-header" data-tauri-drag-region>
+   <span className="workbench-wordmark" data-tauri-drag-region>ToyCreator <small className="tc-version">{version}</small></span>
+   <button className="button" disabled={!!status||saving} onClick={()=>void listProjects().then(setProjects).catch(e=>setError(e.message))}><FolderOpen size={16}/>我的作品</button>
+   <span className="project" data-tauri-drag-region/>
+   <button className="button" aria-label="插件" title="插件" disabled={!!status} onClick={()=>setTool('plugins')}><Puzzle size={16}/>插件</button>
+   <ThemeToggle theme={theme} onToggle={toggleTheme}/>
+   <button className="button primary" title="保存作品 (Ctrl+S)" disabled={!result||busy||done} onClick={save}>{done?<Check size={16}/>:<Save size={16}/>}{saving?'保存中':done?'已保存':'保存作品'}</button>
+   {desktopRuntime()&&<DesktopWindowControls onClose={async()=>{if(saving)throw Error('请等待保存完成')}} onError={setError}/>}
+  </header>
+  <div className="studio" inert={!!projects||!!tool}>
+   <section className="brief">
+    <div className="brief-head">
+     <h1>创作</h1>
+     <button className="mode-info" popoverTarget="mode-details">{online?'AI 已配置':'本地试搭'}<ChevronDown size={14}/></button>
+     <div popover="auto" id="mode-details">{online?'发送时，描述和参考图将交给已配置的模型处理。':'支持赛车、摩托车、飞机、机器人和小狗。输入名称即可搭建，参考图只在本机提取配色。'}</div>
+    </div>
+    <nav><button className="button f1-example" title="打开新的 TCX F1-R 示例" disabled={busy||!catalog.length||limited} onClick={openF1}>
+     <img src="/models/f1r/cover.webp" alt=""/><span>TCX F1-R<small>示例作品 · 180 件</small></span><ArrowUpRight size={17}/>
+    </button></nav>
+    <div className="conversation" ref={conversation}>
+     {history.concat(result?[result]:[]).filter(r=>r.text).map(r=><article key={r.doc.id}><p>{r.text}</p><span><Check size={15}/>{r.doc.name} · {r.doc.instances.length} 件</span></article>)}
+    </div>
+    {result&&!limited&&!result.limited&&<section className="paints" aria-label={paintLabel}>
+     <h2>{paintLabel}<small>{palette.find(([,hex])=>hex===color)?.[0]??color?.toUpperCase()}</small></h2>
+     <div>{palette.map(([label,hex])=><button key={hex} disabled={busy} title={label} aria-label={label}
+      aria-pressed={color===hex} onClick={()=>void applyPaint(label,hex)}>
+      <span style={{background:hex}}>{color===hex&&<Check size={15} strokeWidth={3}/>}</span>
+     </button>)}</div>
+    </section>}
+    {error&&<div role="alert">{error}</div>}
+    <form onSubmit={e=>{e.preventDefault();if((!busy||pending.current)&&(text.trim()||attachment))void (target!==null?modify(text.trim()):generate(text.trim()))}}>
+     {target!==null&&result&&<div className="edit-target">
+      <select aria-label="修改目标" disabled={!!status} value={target} onChange={e=>selectTarget(e.target.value)}>
+       {result.doc.instances.map((i,n)=><option key={i.id} value={i.id}>{n+1} · {partName(i.partId)} · {i.partId}</option>)}
+      </select>
+      <button type="button" className="button" disabled={!!status} onClick={()=>selectTarget(null)} aria-label="退出局部修改"><X size={14}/></button>
+     </div>}
+     {attachment&&<button className="button attached" type="button" aria-label="移除图片" onClick={()=>setAttachment(undefined)}><img src={attachment.image} alt="参考图"/><X size={14}/></button>}
+     <textarea readOnly={!!status&&!!selected} aria-label="描述作品" maxLength={1200} value={text} onChange={e=>setText(e.target.value)} placeholder={selected?'只改选中件，例如「换成蓝色」'+(beamOptions(selected.partId).length?'或「换成 5 孔梁」':''):result?.text?'描述你想做的修改…':limited?'试试「搭一架飞机」':'试试「搭一辆蓝色摩托车」'} onKeyDown={e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.nativeEvent.isComposing){e.preventDefault();e.currentTarget.form?.requestSubmit()}}}/>
+     <div className="actions">
+      <input type="file" hidden accept="image/jpeg,image/png,image/webp" ref={input} onChange={async e=>{const file=e.target.files?.[0];e.target.value='';if(file)try{setAttachment(await photo(file));setError('')}catch{setError('无法读取图片，请使用 10 MB 以内的 JPG、PNG 或 WebP')}}}/>
+      <button className="button" type="button" aria-label="上传参考图" title={online?'上传参考图':'参考图取色（仅本机）'} onClick={()=>input.current?.click()} disabled={!!status||(!online&&limited)}><ImagePlus size={18}/></button>
+      {target===null?<select className="button" aria-label="零件范围" value={limited?'42036':'all'} onChange={e=>{setLimited(e.target.value==='42036');setError('');if(!online)setAttachment(undefined)}}>
+       <option value="all">自由搭建</option><option value="42036">套装 42036</option>
+      </select>:<small>仅修改选中件</small>}
+      <button className="button primary send" aria-label="发送" disabled={(busy&&!pending.current)||!catalog.length||(!text.trim()&&!attachment)}><ArrowUp size={22}/></button>
+     </div>
+    </form>
+    {(limited||online||attachment)&&<small>{limited&&'按 42036 参考模型的可用梁、销和原色搭建。'}{online?'发送时，参考图将交给已配置的模型处理。':attachment&&'参考图仅在本机提取配色。'}</small>}
+   </section>
+   <section className="stage">
+    <div ref={host} className="model-view" inert={busy||list}/>
+    <div className="model-info"><div><b>{result?.doc.name??'搭建预览'}</b>{result&&<span>{result.doc.instances.length} 件</span>}</div>
+    <small role="status">{status?<><LoaderCircle className="spin" size={14}/>{status}</>:result?<><CheckCircle2 size={15}/>连接与碰撞检查通过 · 未实拼</>:null}</small></div>
+    <div className="camera" role="group" aria-label="画布操作">
+     <button className="button" title="撤销 (Ctrl+Z)" aria-label="撤销" disabled={!history.length||busy} onClick={()=>void stepHistory()}><Undo2 size={18}/></button>
+     <button className="button" title="重做 (Ctrl+Y)" aria-label="重做" disabled={!future.length||busy} onClick={()=>void stepHistory(true)}><Redo2 size={18}/></button>
+     <button className="button" title="居中" aria-label="居中" onClick={()=>engine.current?.fit()}><Focus size={18}/></button>
+    </div>
+    {result&&<div className="stage-bottom" role="group" aria-label="作品工具">
+     <button className="button" disabled={busy} aria-pressed={target!==null} onClick={()=>selectTarget(target===null?result.doc.instances[0].id:null)}><MousePointer2 size={16}/>局部修改</button>
+     <button className="button" disabled={!!status} onClick={openList}><List size={17}/>零件清单</button>
+     <button className="button" disabled={!!status} onClick={()=>setTool('sprue')}><LayoutGrid size={16}/>流道板</button>
+     <button className="button" disabled={!!status} onClick={()=>setTool('tutorial')}><Film size={16}/>视频教程</button>
+    </div>}
+    {list&&result&&<section className="bom" aria-label="零件清单"><div><Boxes/>零件清单<button className="button" autoFocus aria-label="关闭清单" onClick={()=>setList(false)}><X/></button></div>
+     <p>{result.limited?'按 42036 OMR 模型统计，未核对包装清单。':'配色为预览色，采购前请核对实际可售颜色。'}尺寸按模型外包尺寸估算，未验证强度及搭建顺序。</p>
+     {partsList(result.doc).map(p=><div key={p.partId+p.color}><i style={{background:p.color}}/><span>{catalog.find(c=>c.id===p.partId)?.name} · {p.partId}<small className="part-size">约 {dimensions[p.partId]}</small></span><b>× {p.count}</b></div>)}
+     <small>42036 参考模型 © Philippe Hurbain (Philo) · <a href="https://library.ldraw.org/omr/sets/47">LDraw OMR</a> · CC BY 2.0</small>
+    </section>}
+   </section>
+  </div>
+  {projects&&<div className="shade" onClick={e=>{if(e.currentTarget===e.target)setProjects(undefined)}}><section role="dialog" aria-label="我的作品" className="gallery"><h1>我的作品<button autoFocus className="button" aria-label="关闭作品" onClick={()=>setProjects(undefined)}><X size={16}/></button></h1>
+   <button aria-label="打开 TCX F1-R 范例" onClick={openF1}><img src="/models/f1r/cover.webp" alt=""/>TCX F1-R<small>内置范例 · 180 件</small></button>
+   {!projects.length&&<p>还没有保存的作品</p>}
+   {projects.map(p=><button key={p.id} onClick={()=>void openProject(p.draft)}><img src={p.thumbnail} alt=""/>{p.draft.name}<small>{p.draft.instances.length} 件</small></button>)}
+  </section></div>}
+  {tool==='plugins'&&<Plugins close={close} use={item=>{
+   if(item.action)setTool(item.action)
+   else if(item.prompt){setText(item.prompt);close();requestAnimationFrame(()=>document.querySelector('textarea')?.focus())}
+  }}/>}
+  {result&&<Suspense fallback={<div className="shade" role="status">加载中…</div>}>
+   {tool==='sprue'&&<Sprue document={result.doc} parts={catalog} selectedIds={[]} onClose={close}/>}
+   {tool==='tutorial'&&<Video catalog={catalog} document={result.doc} onClose={close}/>}
+  </Suspense>}
+ </main>
+}

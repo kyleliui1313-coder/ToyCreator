@@ -1,0 +1,6327 @@
+[
+  {
+    "file": "ldraw/p/1-16chrd.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-16cyli.dat",
+    "author": "Marc Klein [marckl]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-16cylo.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-16cyls2.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-16edge.dat",
+    "author": "Marc Klein [marckl]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-16ndis.dat",
+    "author": "Niels Karsdorp [nielsk]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-16ring3.dat",
+    "author": "Steve Bliss [sbliss]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-16ring4.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-16ring6.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-16ring8.dat",
+    "author": "Rolf Osterthun [Rolf]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-16tang.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-16tndis.dat",
+    "author": "Massimo Maso [Sirio]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-4chrd.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-4con0.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-4con10.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-4con3.dat",
+    "author": "Steve Bliss [sbliss]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-4con5.dat",
+    "author": "Franklin W. Cain [fwcain]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-4con6.dat",
+    "author": "Franklin W. Cain [fwcain]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-4con7.dat",
+    "author": "Franklin W. Cain [fwcain]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-4con8.dat",
+    "author": "Franklin W. Cain [fwcain]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-4con9.dat",
+    "author": "[PTadmin]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-4cylc.dat",
+    "author": "Mark Kennedy [mkennedy]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-4cyli.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-4cylj2_1x2.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-4cylo.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-4cyls.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-4cyls2.dat",
+    "author": "Chris Dee [cwdee]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-4disc.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-4edge.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-4ering.dat",
+    "author": "Steffen [Steffen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-4ndis.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-4ring1.dat",
+    "author": "Chris Dee [cwdee]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-4ring10.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-4ring12.dat",
+    "author": "Franklin W. Cain [fwcain]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-4ring15.dat",
+    "author": "Franklin W. Cain [fwcain]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-4ring16.dat",
+    "author": "Franklin W. Cain [fwcain]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-4ring18.dat",
+    "author": "Steve Bliss [sbliss]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-4ring19.dat",
+    "author": "Steve Bliss [sbliss]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-4ring2.dat",
+    "author": "Franklin W. Cain [fwcain]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-4ring20.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-4ring3.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-4ring34.dat",
+    "author": "Santeri Piippo [arezey]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-4ring4.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-4ring5.dat",
+    "author": "Franklin W. Cain [fwcain]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-4ring6.dat",
+    "author": "Franklin W. Cain [fwcain]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-4ring7.dat",
+    "author": "Franklin W. Cain [fwcain]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-4ring8.dat",
+    "author": "Franklin W. Cain [fwcain]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-4tang.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-8chrd.dat",
+    "author": "Orion Pobursky [OrionP]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-8con3.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-8con6.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-8cylh.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-8cyli.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-8cylo.dat",
+    "author": "Tim Gould [timgould]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-8cyls.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-8cyls2.dat",
+    "author": "Paul Easter [pneaster]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-8edge.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-8edgh.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-8ndis.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-8ring1.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-8ring12.dat",
+    "author": "Mikkel Bech Jensen [gaia]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-8ring13.dat",
+    "author": "Evert-Jan Boer [ejboer]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-8ring18.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-8ring19.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-8ring2.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-8ring3.dat",
+    "author": "Paul Easter [pneaster]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-8ring35.dat",
+    "author": "Evert-Jan Boer [ejboer]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-8ring4.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-8ring5.dat",
+    "author": "Chris Dee [cwdee]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-8ring6.dat",
+    "author": "Paul Easter [pneaster]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-8ring8.dat",
+    "author": "Paul Easter [pneaster]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-8ring9.dat",
+    "author": "Steffen [Steffen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-8sphc.dat",
+    "author": "Franklin W. Cain [fwcain]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-8sphe.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-8tang.dat",
+    "author": "Steffen [Steffen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/1-8tndis.dat",
+    "author": "Massimo Maso [Sirio]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/13-16cyli.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/13-16edge.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/2-4chrd.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/2-4con0.dat",
+    "author": "Michael Heidemann [mikeheide]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/2-4con1.dat",
+    "author": "Mark Kennedy [mkennedy]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/2-4con13.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/2-4con3.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/2-4con4.dat",
+    "author": "Mark Kennedy [mkennedy]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/2-4con7.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/2-4cylc.dat",
+    "author": "Alex Taylor [anathema]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/2-4cyli.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/2-4cylo.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/2-4cyls.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/2-4disc.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/2-4edge.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/2-4ering.dat",
+    "author": "Damien Roux [Darats]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/2-4ndis.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/2-4ring1.dat",
+    "author": "Chris Dee [cwdee]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/2-4ring15.dat",
+    "author": "Alex Taylor [anathema]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/2-4ring16.dat",
+    "author": "Donald Sutter [technog]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/2-4ring18.dat",
+    "author": "Michael Heidemann [mikeheide]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/2-4ring19.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/2-4ring2.dat",
+    "author": "Chris Dee [cwdee]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/2-4ring3.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/2-4ring32.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/2-4ring4.dat",
+    "author": "Paul Easter [pneaster]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/2-4ring5.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/2-4ring6.dat",
+    "author": "Niels Karsdorp [nielsk]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/2-4ring7.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/2-4ring8.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/2-4ring9.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/2-8sphe.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-16chrd.dat",
+    "author": "Niels Karsdorp [nielsk]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-16con1.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-16con2.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-16con6.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-16cylh.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-16cyli.dat",
+    "author": "Mark Kennedy [mkennedy]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-16cylo.dat",
+    "author": "J.C. Tchang [tchang]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-16cyls.dat",
+    "author": "Niels Karsdorp [nielsk]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-16cyls2.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-16cys2.dat",
+    "author": "Donald Sutter [technog]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-16disc.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-16edge.dat",
+    "author": "Donald Sutter [technog]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-16edgh.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-16ndis.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-16rin2.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-16rin4.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-16ring12.dat",
+    "author": "Alex Taylor [anathema]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-16ring13.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-16ring15.dat",
+    "author": "Alex Taylor [anathema]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-16ring2.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-16ring3.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-16ring4.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-16ring6.dat",
+    "author": "Alex Taylor [anathema]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-16ring8.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-16ring9.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-16tang.dat",
+    "author": "Massimo Maso [Sirio]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-16tndis.dat",
+    "author": "Massimo Maso [Sirio]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-4chrd.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-4cyli.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-4cylo.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-4disc.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-4edge.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-4ndis.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-4ring1.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-4ring2.dat",
+    "author": "Mark Kennedy [mkennedy]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-4ring3.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-4ring4.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-4ring8.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-8chrd.dat",
+    "author": "Donald Sutter [technog]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-8con3.dat",
+    "author": "Ulrich Röder [UR]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-8con4.dat",
+    "author": "J.C. Tchang [tchang]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-8con6.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-8con9.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-8cyli.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-8cylo.dat",
+    "author": "J.C. Tchang [tchang]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-8edge.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-8ndis.dat",
+    "author": "Alex Taylor [anathema]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-8ring12.dat",
+    "author": "Niels Karsdorp [nielsk]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-8ring2.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-8ring3.dat",
+    "author": "Niels Karsdorp [nielsk]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-8ring4.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-8ring6.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-8ring7.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-8ring8.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/3-8ring9.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4con0.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4con1.dat",
+    "author": "Steve Bliss [sbliss]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4con10.dat",
+    "author": "Niels Karsdorp [nielsk]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4con12.dat",
+    "author": "Orion Pobursky [OrionP]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4con13.dat",
+    "author": "Michael Heidemann [mikeheide]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4con19.dat",
+    "author": "Niels Karsdorp [nielsk]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4con20.dat",
+    "author": "Michael Heidemann [mikeheide]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4con3.dat",
+    "author": "Niels Karsdorp [nielsk]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4con4.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4con5.dat",
+    "author": "Niels Karsdorp [nielsk]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4con6.dat",
+    "author": "Niels Karsdorp [nielsk]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4con7.dat",
+    "author": "Niels Karsdorp [nielsk]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4con8.dat",
+    "author": "Steve Bliss [sbliss]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4con9.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4cyl1sph2.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4cylc.dat",
+    "author": "Alex Taylor [anathema]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4cyli.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4cylo.dat",
+    "author": "Mark Kennedy [mkennedy]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4cyls.dat",
+    "author": "Donald Sutter [technog]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4cylse.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4disc.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4edge.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4ering.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4ndis.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4ring1.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4ring10.dat",
+    "author": "Paul Easter [pneaster]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4ring11.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4ring12.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4ring13.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4ring14.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4ring15.dat",
+    "author": "Mark Kennedy [mkennedy]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4ring17.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4ring2.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4ring23.dat",
+    "author": "Michael Heidemann [mikeheide]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4ring24.dat",
+    "author": "Niels Karsdorp [nielsk]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4ring25.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4ring3.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4ring4.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4ring5.dat",
+    "author": "Mark Kennedy [mkennedy]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4ring6.dat",
+    "author": "Mark Kennedy [mkennedy]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4ring7.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4ring8.dat",
+    "author": "Steffen [Steffen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-4ring9.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/4-8sphe.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-12chrd.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-12cyli.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-12cylo.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-12edge.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-12ring29.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-12ring39.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-12ring6.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-16chrd.dat",
+    "author": "Michael Heidemann [mikeheide]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-16cyli.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-16cylo.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-16edge.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-16ring29.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-16ring39.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-16ring6.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-24chrd.dat",
+    "author": "Alex Taylor [anathema]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-24cyli.dat",
+    "author": "Niels Karsdorp [nielsk]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-24cylo.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-24edge.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-3cyli.dat",
+    "author": "Mark Kennedy [mkennedy]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-3cylo.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-3edge.dat",
+    "author": "Mark Kennedy [mkennedy]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-48chrd.dat",
+    "author": "N. W. Perry [Plastikean]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-48cyli.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-48cylo.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-48edge.dat",
+    "author": "Alex Taylor [anathema]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-48ring9.dat",
+    "author": "Alex Taylor [anathema]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-4aring.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-4chrd.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-4con11.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-4con95.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-4cyli.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-4cylo.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-4disc.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-4edge.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-4ndis.dat",
+    "author": "Franklin W. Cain [fwcain]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-4ring23.dat",
+    "author": "Steve Bliss [sbliss]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-4ring8.dat",
+    "author": "Steve Bliss [sbliss]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-4ring9.dat",
+    "author": "Paul Easter [pneaster]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-6chrd.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-6cyli.dat",
+    "author": "Mark Kennedy [mkennedy]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-6cylo.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-6edge.dat",
+    "author": "Mark Kennedy [mkennedy]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-6ring18.dat",
+    "author": "Santeri Piippo [arezey]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-6ring6.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-6ring8.dat",
+    "author": "Alex Taylor [anathema]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-8aring.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-8chrd.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-8con28.dat",
+    "author": "Jens Brühl [jb70]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-8cyli.dat",
+    "author": "Steve Bliss [sbliss]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-8cylo.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-8cyls2.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-8disc.dat",
+    "author": "Steve Bliss [sbliss]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-8edge.dat",
+    "author": "[PTadmin]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-8ring1.dat",
+    "author": "Alex Taylor [anathema]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-8ring12.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-8ring20.dat",
+    "author": "Santeri Piippo [arezey]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-8ring28.dat",
+    "author": "Alex Taylor [anathema]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-8ring39.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-8ring4.dat",
+    "author": "Alex Taylor [anathema]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-8ring8.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-8tang.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/1-8tndis.dat",
+    "author": "Massimo Maso [Sirio]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/2-4cyli.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/2-4cylo.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/2-4edge.dat",
+    "author": "Paul Easter [pneaster]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/3-16aring.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/3-16cyli.dat",
+    "author": "Mark Kennedy [mkennedy]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/3-16cyls2.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/3-16edge.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/3-16ring25.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4aring.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4con10.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4con11.dat",
+    "author": "Alex Taylor [anathema]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4con12.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4con13.dat",
+    "author": "Alex Taylor [anathema]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4con15.dat",
+    "author": "Alex Taylor [anathema]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4con17.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4con19.dat",
+    "author": "Mark Kennedy [mkennedy]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4con21.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4con25.dat",
+    "author": "Michael Heidemann [mikeheide]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4con27.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4con30.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4con36.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4con39.dat",
+    "author": "Santeri Piippo [arezey]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4con41.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4con5.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4con6.dat",
+    "author": "Massimo Maso [Sirio]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4cyli.dat",
+    "author": "Paul Easter [pneaster]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4cylo.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4disc.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4edge.dat",
+    "author": "Paul Easter [pneaster]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4ri100.dat",
+    "author": "[PTadmin]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4ring100.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4ring11.dat",
+    "author": "Niels Karsdorp [nielsk]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4ring12.dat",
+    "author": "Mark Kennedy [mkennedy]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4ring13.dat",
+    "author": "Mark Kennedy [mkennedy]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4ring15.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4ring16.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4ring17.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4ring18.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4ring19.dat",
+    "author": "Paul Easter [pneaster]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4ring20.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4ring21.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4ring24.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4ring26.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4ring3.dat",
+    "author": "Mark Kennedy [mkennedy]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4ring33.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4ring36.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4ring37.dat",
+    "author": "Paul Easter [pneaster]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4ring4.dat",
+    "author": "Mark Kennedy [mkennedy]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4ring47.dat",
+    "author": "Michael Heidemann [mikeheide]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4ring6.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4ring7.dat",
+    "author": "Mark Kennedy [mkennedy]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4ring71.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4ring9.dat",
+    "author": "Paul Easter [pneaster]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/4-4ring99.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/5-24cyli.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/5-24cylo.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/5-24edge.dat",
+    "author": "Paul Easter [pneaster]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/5-24ring20.dat",
+    "author": "Tim Gould [timgould]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/5-24ring24.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/5-48cyli.dat",
+    "author": "Alex Taylor [anathema]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/5-48cylo.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/5-48edge.dat",
+    "author": "Alex Taylor [anathema]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/5-48ring5.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/7-48cyli.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/7-48cylo.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/7-48edge.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/7-48ring29.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/r08o2000.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/48/tm04i2308.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/5-16chrd.dat",
+    "author": "Niels Karsdorp [nielsk]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/5-16cyli.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/5-16cylo.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/5-16edge.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/5-16ndis.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/5-16rin3.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/5-16ring3.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/5-8cyli.dat",
+    "author": "Mark Kennedy [mkennedy]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/5-8cylo.dat",
+    "author": "J.C. Tchang [tchang]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/5-8edge.dat",
+    "author": "Mark Kennedy [mkennedy]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/7-16cyli.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/7-16cylo.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/7-16edge.dat",
+    "author": "Orion Pobursky [OrionP]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/7-16ndis.dat",
+    "author": "Alex Taylor [anathema]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/7-16ring2.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/7-16ring3.dat",
+    "author": "Alex Taylor [anathema]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/7-16ring4.dat",
+    "author": "Alex Taylor [anathema]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/7-8cyli.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/7-8ring2.dat",
+    "author": "Alex Taylor [anathema]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/7-8ring8.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/8-8sphe.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/8/1-4chrd.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/8/1-4cyli.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/8/1-4cylo.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/8/1-4cyls.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/8/1-4cyls2.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/8/1-4edge.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/8/1-4ndis.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/8/1-8sphe.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/8/2-4chrd.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/8/2-4cyli.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/8/2-4cylo.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/8/2-4edge.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/8/2-4ndis.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/8/3-8chrd.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/8/3-8cyli.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/8/3-8cylo.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/8/3-8edge.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/8/3-8ndis.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/8/4-4cyli.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/8/4-4cylo.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/8/4-4disc.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/8/4-4edge.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/8/4-4ndis.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/9-16cyli.dat",
+    "author": "Santeri Piippo [arezey]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/9-16edge.dat",
+    "author": "Orion Pobursky [OrionP]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/axl2ho10.dat",
+    "author": "Michael Heidemann [mikeheide]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/axl2hol2.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/axl2hol3.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/axl2hol8.dat",
+    "author": "Michael Heidemann [mikeheide]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/axl2hol9.dat",
+    "author": "Michael Heidemann [mikeheide]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/axl2hole.dat",
+    "author": "Steve Bliss [sbliss]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/axl3ho10.dat",
+    "author": "Santeri Piippo [arezey]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/axl3hol2.dat",
+    "author": "Santeri Piippo [arezey]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/axl3hol3.dat",
+    "author": "Santeri Piippo [arezey]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/axl3hol8.dat",
+    "author": "Santeri Piippo [arezey]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/axl3hol9.dat",
+    "author": "Santeri Piippo [arezey]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/axl3hole.dat",
+    "author": "J.C. Tchang [tchang]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/axl5end.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/axl5ho10.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/axl5hol8.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/axl5hol9.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/axleconnect.dat",
+    "author": "Santeri Piippo [arezey]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/axleend2.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/axleend20.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/axleho10.dat",
+    "author": "Steve Bliss [sbliss]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/axleho12.dat",
+    "author": "Rene Rechthaler [Blechtaler]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/axlehol0.dat",
+    "author": "Santeri Piippo [arezey]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/axlehol2.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/axlehol3.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/axlehol4.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/axlehol5.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/axlehol6.dat",
+    "author": "Steve Bliss [sbliss]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/axlehol7.dat",
+    "author": "Steve Bliss [sbliss]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/axlehol8.dat",
+    "author": "Steve Bliss [sbliss]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/axlehol9.dat",
+    "author": "Steve Bliss [sbliss]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/axlehole.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/beamhol2.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/beamhole.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/box.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/box2-11.dat",
+    "author": "Steffen [Steffen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/box2-5.dat",
+    "author": "Steffen [Steffen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/box2-7.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/box2-9.dat",
+    "author": "Mark Kennedy [mkennedy]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/box2-9p.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/box3-3.dat",
+    "author": "Mark Kennedy [mkennedy]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/box3u10p.dat",
+    "author": "Owen Burgoyne [C3POwen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/box3u2p.dat",
+    "author": "Niels Karsdorp [nielsk]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/box3u4a.dat",
+    "author": "Niels Karsdorp [nielsk]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/box3u4p.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/box3u5p.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/box3u6.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/box3u7a.dat",
+    "author": "Chris Dee [cwdee]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/box3u8p.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/box4-1.dat",
+    "author": "Tore Eriksson [Tore_Eriksson]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/box4-2p.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/box4-3p.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/box4-4a.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/box4-7a.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/box4.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/box4o4a.dat",
+    "author": "Donald Sutter [technog]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/box4o8a.dat",
+    "author": "Steffen [Steffen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/box4t.dat",
+    "author": "Tore Eriksson [Tore_Eriksson]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/box5-1.dat",
+    "author": "J.C. Tchang [tchang]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/box5-4a.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/box5.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/boxjcyl4.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/bump5000.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/bush.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/bush0.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/bush0a.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/bush1.dat",
+    "author": "Mark Kennedy [mkennedy]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/bush2.dat",
+    "author": "Mark Kennedy [mkennedy]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/bushloc2.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/bushloc3.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/bushloc4.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/bushlock.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/clh-base.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/clh-finger.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/clh13.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/clh2c.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/clh4.dat",
+    "author": "Donald Sutter [technog]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/clh5.dat",
+    "author": "Donald Sutter [technog]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/clh5s.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/clh6.dat",
+    "author": "Chris Dee [cwdee]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/clh6c.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/clh9.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/clip1.dat",
+    "author": "Mark Kennedy [mkennedy]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/clip15.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/clip3.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/clip5.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/clip6.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/clip7.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/clip8.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/confric.dat",
+    "author": "Donald Sutter [technog]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/confric10.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/confric3.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/confric4.dat",
+    "author": "Owen Burgoyne [C3POwen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/confric5.dat",
+    "author": "Donald Sutter [technog]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/confric6.dat",
+    "author": "Donald Sutter [technog]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/confric8.dat",
+    "author": "Donald Sutter [technog]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/confric9.dat",
+    "author": "Donald Sutter [technog]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/confricrib1.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/confricrib2.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/confricrib3.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/confricrib4.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/connect.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/connect2.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/connect3.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/connect7.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/connect8.dat",
+    "author": "Owen Burgoyne [C3POwen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/connectcollar1.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/connectcollar4.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/connectring.dat",
+    "author": "Jens Brühl [jb70]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/connectslit2.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/connectslit4.dat",
+    "author": "Jens Brühl [jb70]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/connhol2.dat",
+    "author": "Santeri Piippo [arezey]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/connhol3.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/connhole.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/cylj4x8.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/empty.dat",
+    "author": "Steffen [Steffen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/fric.dat",
+    "author": "Owen Burgoyne [C3POwen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/h1.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/h2.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/joint8ball.dat",
+    "author": "Tim Gould [timgould]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/joint8socket1.dat",
+    "author": "Tim Gould [timgould]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/joint8socket3.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/npeghol10.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/npeghol18.dat",
+    "author": "Massimo Maso [Sirio]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/npeghol18a.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/npeghol19.dat",
+    "author": "Max Murtazin [SwampKryakwa]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/npeghol2.dat",
+    "author": "Orion Pobursky [OrionP]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/npeghol3.dat",
+    "author": "Max Murtazin [SwampKryakwa]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/npeghol3a.dat",
+    "author": "Max Murtazin [SwampKryakwa]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/npeghol4.dat",
+    "author": "Max Murtazin [SwampKryakwa]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/npeghol4a.dat",
+    "author": "Max Murtazin [SwampKryakwa]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/npeghol5.dat",
+    "author": "Max Murtazin [SwampKryakwa]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/npeghol6a.dat",
+    "author": "Max Murtazin [SwampKryakwa]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/npeghol6c.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/npeghol6d.dat",
+    "author": "Max Murtazin [SwampKryakwa]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/npeghol6f.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/npeghol6h.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/npeghol7.dat",
+    "author": "Max Murtazin [SwampKryakwa]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/npeghol7a.dat",
+    "author": "Max Murtazin [SwampKryakwa]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/npeghol8.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/npeghol9.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/npeghole.dat",
+    "author": "Max Murtazin [SwampKryakwa]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/peghole.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/peghole2.dat",
+    "author": "Steve Bliss [sbliss]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/peghole4.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/phandle1.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/phandle2.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/r04o1000.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/rect.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/rect1.dat",
+    "author": "Chris Dee [cwdee]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/rect2a.dat",
+    "author": "Chris Dee [cwdee]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/rect2p.dat",
+    "author": "Donald Sutter [technog]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/rect3.dat",
+    "author": "Mark Kennedy [mkennedy]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/recte3.dat",
+    "author": "Steffen [Steffen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/recte4.dat",
+    "author": "Steffen [Steffen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/steerend.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stud.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stud10.dat",
+    "author": "Orion Pobursky [OrionP]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stud12.dat",
+    "author": "Tore Eriksson [Tore_Eriksson]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stud18a.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stud2.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stud26.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stud2a.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stud2s.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stud2s2.dat",
+    "author": "Owen Burgoyne [C3POwen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stud2s2e.dat",
+    "author": "Owen Burgoyne [C3POwen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stud3.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stud3a.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stud4.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stud4a.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stud4h.dat",
+    "author": "Tim Gould [timgould]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stud4o.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stud4od.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stud4s.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stud6a.dat",
+    "author": "Steve Bliss [sbliss]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stug-1x2.dat",
+    "author": "Steffen [Steffen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stug-1x3.dat",
+    "author": "Steffen [Steffen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stug-1x4.dat",
+    "author": "Steffen [Steffen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stug-1x6.dat",
+    "author": "Steffen [Steffen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stug-1x8.dat",
+    "author": "Steffen [Steffen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stug-2x1.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stug-2x2.dat",
+    "author": "Steffen [Steffen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stug-3x1.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stug10-2x2.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stug2-1x2.dat",
+    "author": "Steffen [Steffen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stug2-1x4.dat",
+    "author": "Steffen [Steffen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stug2-2x2.dat",
+    "author": "Steffen [Steffen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stug2-4x1.dat",
+    "author": "Steffen [Steffen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stug3-1x2.dat",
+    "author": "Steffen [Steffen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stug3-1x3.dat",
+    "author": "Steffen [Steffen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stug3-1x5.dat",
+    "author": "Steffen [Steffen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stug3-1x7.dat",
+    "author": "Steffen [Steffen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stug4-1x2.dat",
+    "author": "Steffen [Steffen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stug4-1x5.dat",
+    "author": "Steffen [Steffen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/stug4-2x2.dat",
+    "author": "Steffen [Steffen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/t01i0714.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/t02i1111.dat",
+    "author": "Santeri Piippo [arezey]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/t02o1111.dat",
+    "author": "Santeri Piippo [arezey]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/t04i2500.dat",
+    "author": "Paul Easter [pneaster]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/t04o1250.dat",
+    "author": "Franklin W. Cain [fwcain]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/t04o2500.dat",
+    "author": "Paul Easter [pneaster]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/t04o3333.dat",
+    "author": "Paul Easter [pneaster]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/t04q5000.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/t16o1429.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/tooth16.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/tooth24.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/tooth40.dat",
+    "author": "Donald Sutter [technog]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/tooth8a.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/toothb12.dat",
+    "author": "Mark Kennedy [mkennedy]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/toothb14.dat",
+    "author": "J.C. Tchang [tchang]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/toothb20.dat",
+    "author": "Santeri Piippo [arezey]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/toothb28d.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/toothr.dat",
+    "author": "Mark Kennedy [mkennedy]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/tri3a4.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/p/tri3u1.dat",
+    "author": "Mark Kennedy [mkennedy]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/10197.dat",
+    "author": "Rolf Osterthun [Rolf]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/10928.dat",
+    "author": "Daniele Benedettelli [benedettelli]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/11214.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/11272.dat",
+    "author": "Christophe Mitillo [Christophe_Mitillo]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/11291.dat",
+    "author": "Michael Heidemann [mikeheide]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/11458.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/11477.dat",
+    "author": "Owen Burgoyne [C3POwen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/11478.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/11833.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/11946.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/11947.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/11957.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/12782.dat",
+    "author": "J.C. Tchang [tchang]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/12787.dat",
+    "author": "J.C. Tchang [tchang]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/12799.dat",
+    "author": "J.C. Tchang [tchang]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/14696.dat",
+    "author": "Fredrik Hareide [fhareide]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/14704.dat",
+    "author": "Tim Gould [timgould]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/14720.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/14769.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/15068.dat",
+    "author": "Owen Burgoyne [C3POwen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/15092.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/15100.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/15461.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/15462.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/15535.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/15573.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/15672.dat",
+    "author": "Remco Canten [rempie]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/18352.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/18575.dat",
+    "author": "Merlijn Wissink [legolijntje]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/18651.dat",
+    "author": "Owen Burgoyne [C3POwen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/18653.dat",
+    "author": "Rolf Osterthun [Rolf]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/18654.dat",
+    "author": "Owen Burgoyne [C3POwen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/18674.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/18677.dat",
+    "author": "Owen Burgoyne [C3POwen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/18946.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/18947.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/18948.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/18980.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/21459.dat",
+    "author": "Massimo Maso [Sirio]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/22890.dat",
+    "author": "Owen Burgoyne [C3POwen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/22961.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/22977.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/23443.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2346.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/23801.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2387.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2389.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/23948.dat",
+    "author": "Rolf Osterthun [Rolf]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2395.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2403.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/24116.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/24119.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2412b.dat",
+    "author": "Guy Vivan [guyvivan]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2420.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/24201.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/24246.dat",
+    "author": "Owen Burgoyne [C3POwen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2429.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2430.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2431.dat",
+    "author": "Santeri Piippo [arezey]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/24316.dat",
+    "author": "Owen Burgoyne [C3POwen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2436a.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2438.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2442.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2444.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2457.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2459.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2460.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2476a.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2489.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2509.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/25214.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/25269.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2540.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/26047.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/26287.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2654a.dat",
+    "author": "Evert-Jan Boer [ejboer]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/26601.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/26603.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/26604.dat",
+    "author": "Niklas Buchmann [NiklasB]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2711.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2717.dat",
+    "author": "Tore Eriksson [Tore_Eriksson]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2723.dat",
+    "author": "Thomas Burger [grapeape]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2730.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2736.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2780.dat",
+    "author": "Guy Vivan [guyvivan]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/27925.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/27940.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2817.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/28192.dat",
+    "author": "Owen Burgoyne [C3POwen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2825.dat",
+    "author": "Guy Vivan [guyvivan]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2850.dat",
+    "author": "[PTadmin]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2850a.dat",
+    "author": "Jeff Boen [onyx]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2850b.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2851.dat",
+    "author": "Guy Vivan [guyvivan]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2852.dat",
+    "author": "Guy Vivan [guyvivan]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2853.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2853a.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2854.dat",
+    "author": "Guy Vivan [guyvivan]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2902.dat",
+    "author": "Damien Duquennoy",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2903.dat",
+    "author": "Damien Duquennoy",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2903c02.dat",
+    "author": "Rene Rechthaler [Blechtaler]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2904.dat",
+    "author": "Guy Vivan [guyvivan]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2905.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2909.dat",
+    "author": "Marc Klein [marckl]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2910.dat",
+    "author": "Marc Klein [marckl]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/29119.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/29120.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/2994.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3001.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3003.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3004.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/30043.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3005.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/30057.dat",
+    "author": "Rolf Osterthun [Rolf]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3010.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3020.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3021.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3022.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3023b.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3024.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3031.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3032.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/30357.dat",
+    "author": "Vincent Messenet [Cheenzo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/30363.dat",
+    "author": "John Van Zwieten [jvan]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/30374.dat",
+    "author": "Steve Bliss [sbliss]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3038.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3039.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3040b.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/30414.dat",
+    "author": "R. M. Rodinsky [dublar]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/30526.dat",
+    "author": "Joseph H. Cardana",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/30553.dat",
+    "author": "Franklin W. Cain [fwcain]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3062b.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3068a.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3068b.dat",
+    "author": "Takeshi Takahashi [RainbowDolphin]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3068bp87.dat",
+    "author": "Chris Dee [cwdee]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3069b.dat",
+    "author": "Santeri Piippo [arezey]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3070b.dat",
+    "author": "Chris Dee [cwdee]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32000.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32002.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32009.dat",
+    "author": "Steve Bliss [sbliss]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32013.dat",
+    "author": "Lutz Uhlmann [El-Lutzo]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32014.dat",
+    "author": "Lutz Uhlmann [El-Lutzo]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32015.dat",
+    "author": "Lutz Uhlmann [El-Lutzo]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32016.dat",
+    "author": "Lutz Uhlmann [El-Lutzo]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32017.dat",
+    "author": "Lutz Uhlmann [El-Lutzo]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32018.dat",
+    "author": "Remco Braak [remco1974]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32034.dat",
+    "author": "Lutz Uhlmann [El-Lutzo]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32039.dat",
+    "author": "Guy Vivan [guyvivan]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32054.dat",
+    "author": "Guy Vivan [guyvivan]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32056.dat",
+    "author": "Lutz Uhlmann [El-Lutzo]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32062.dat",
+    "author": "Steve Bliss [sbliss]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32063.dat",
+    "author": "Lutz Uhlmann [El-Lutzo]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32064a.dat",
+    "author": "Lutz Uhlmann [El-Lutzo]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32065.dat",
+    "author": "Steve Bliss [sbliss]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32072.dat",
+    "author": "Guy Vivan [guyvivan]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32073.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32123a.dat",
+    "author": "Steve Bliss [sbliss]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32123b.dat",
+    "author": "J.C. Tchang [tchang]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32124.dat",
+    "author": "Rene Rechthaler [Blechtaler]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32126.dat",
+    "author": "Guy Vivan [guyvivan]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32137.dat",
+    "author": "Marc Klein [marckl]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32138.dat",
+    "author": "Marc Klein [marckl]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32140.dat",
+    "author": "Guy Vivan [guyvivan]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32184.dat",
+    "author": "Jeff Boen [onyx]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32192.dat",
+    "author": "Lutz Uhlmann [El-Lutzo]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32198a.dat",
+    "author": "Marc Klein [marckl]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32249.dat",
+    "author": "Ishino Keiichiro",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32269.dat",
+    "author": "Marc Klein [marckl]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32270.dat",
+    "author": "Marc Klein [marckl]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32271.dat",
+    "author": "Ishino Keiichiro",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32278.dat",
+    "author": "Ishino Keiichiro",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32291.dat",
+    "author": "Guy Vivan [guyvivan]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32293.dat",
+    "author": "John Riley [jriley]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32316.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32333.dat",
+    "author": "Marc Klein [marckl]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32348.dat",
+    "author": "Ishino Keiichiro",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32449.dat",
+    "author": "Guy Vivan [guyvivan]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32523.dat",
+    "author": "Tim Gould [timgould]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32523p01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32524.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32525.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32526.dat",
+    "author": "Jonathan P. Brown",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32529.dat",
+    "author": "Guy Vivan [guyvivan]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32530.dat",
+    "author": "Michael Heidemann [mikeheide]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32555.dat",
+    "author": "Donald Sutter [technog]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32556a.dat",
+    "author": "Donald Sutter [technog]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32557.dat",
+    "author": "Donald Sutter [technog]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32802.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32803.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/32828.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3298.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3326b.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/33299a.dat",
+    "author": "Orion Pobursky [OrionP]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/33299b.dat",
+    "author": "Santeri Piippo [arezey]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/34103.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3460.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3482.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/35188.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/35189.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3538.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/35480.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3622.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3623.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3648a.dat",
+    "author": "Lance Hopenwasser [cavehop]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3648b.dat",
+    "author": "Remco Braak [remco1974]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3649.dat",
+    "author": "Adriano Aicardi",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3651.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3659.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3660a.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3665a.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3666.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3673.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/36840.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/36841.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3700.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3701.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3702.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3703.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3704.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3705.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3706.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3707.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3708.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3709b.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3710.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3711.dat",
+    "author": "Fredrik Hareide [fhareide]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3713.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3737.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3738.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3743.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3749.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3794a.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3795.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3832.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3894.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3895.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3900.dat",
+    "author": "Paul Easter [pneaster]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3941.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3957b.dat",
+    "author": "Greg Teft [gregteft]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/3960.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/39793.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/4019.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/4032a.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/40490.dat",
+    "author": "Ross Crawford [rosco]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/4070.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/4081b.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/41239.dat",
+    "author": "Guy Vivan [guyvivan]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/41355-f1.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/41355-f2.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/4143.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/41475-f1.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/41475-f2.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/4150p01.dat",
+    "author": "Steve Bliss [sbliss]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/4162.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/41669.dat",
+    "author": "Guy Vivan [guyvivan]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/41677.dat",
+    "author": "Orion Pobursky [OrionP]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/41678.dat",
+    "author": "Orion Pobursky [OrionP]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/4185a.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/42003.dat",
+    "author": "Donald Sutter [technog]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/42531.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/4254.dat",
+    "author": "Jeff Boen [onyx]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/42545.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/4255.dat",
+    "author": "Jeff Boen [onyx]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/42610.dat",
+    "author": "Michael Heidemann [mikeheide]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/4263.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/4265a.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/4273a.dat",
+    "author": "Guy Vivan [guyvivan]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/4274.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/4275b.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/4276b.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/42862.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/4287a.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/43093.dat",
+    "author": "Donald Sutter [technog]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/43722a.dat",
+    "author": "Donald Sutter [technog]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/43723a.dat",
+    "author": "Donald Sutter [technog]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/43857.dat",
+    "author": "Donald Sutter [technog]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/44126.dat",
+    "author": "Guy Vivan [guyvivan]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/44294.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/44300.dat",
+    "author": "Guy Vivan [guyvivan]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/44301a.dat",
+    "author": "Chris Dee [cwdee]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/44302a.dat",
+    "author": "Chris Dee [cwdee]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/44309.dat",
+    "author": "Marc Klein [marckl]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/44567a.dat",
+    "author": "Orion Pobursky [OrionP]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/44676a.dat",
+    "author": "Orion Pobursky [OrionP]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/44728.dat",
+    "author": "Brent Jackson [bjackson]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/4519.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/45590.dat",
+    "author": "Guy Vivan [guyvivan]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/45677.dat",
+    "author": "Guy Vivan [guyvivan]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/4592.dat",
+    "author": "Steve Bliss [sbliss]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/4593.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/46334.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/46335.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/46372.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/4740.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/48165.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/4868b.dat",
+    "author": "Michael Heidemann [mikeheide]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/48729b.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/48989.dat",
+    "author": "Guy Vivan [guyvivan]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/53586.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/5401.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/54200.dat",
+    "author": "Orion Pobursky [OrionP]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/55013.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/55978.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/56145.dat",
+    "author": "Marc Klein [marckl]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/57515.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/57585.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/59426.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/59443.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/59900.dat",
+    "author": "Michael Heidemann [mikeheide]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/6019.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/60470b.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/60474.dat",
+    "author": "Alex Taylor [anathema]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/60478.dat",
+    "author": "Michael Heidemann [mikeheide]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/60483.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/60484.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/60485.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/60594.dat",
+    "author": "J.C. Tchang [tchang]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/60897.dat",
+    "author": "Owen Burgoyne [C3POwen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/61070.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/61071.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/61409.dat",
+    "author": "Tim Gould [timgould]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/6141.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/61510.dat",
+    "author": "Santeri Piippo [arezey]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/61678.dat",
+    "author": "Tim Gould [timgould]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/6192a.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/6231.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/62462.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/62519.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/62520.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/63864.dat",
+    "author": "Tim Gould [timgould]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/63868.dat",
+    "author": "Alex Taylor [anathema]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/63869.dat",
+    "author": "Santeri Piippo [arezey]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/64178.dat",
+    "author": "Santeri Piippo [arezey]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/64179.dat",
+    "author": "Santeri Piippo [arezey]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/64225.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/64290.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/64391.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/64393.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/64394.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/64451.dat",
+    "author": "Santeri Piippo [arezey]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/64680.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/64681.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/64683.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/65141.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/65141c01.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/65142.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/65143.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/65143c01.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/65144.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/65151c01-f1.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/6536.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/6538a.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/6538b.dat",
+    "author": "Steve Bliss [sbliss]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/6541.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/65416.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/6542b.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/6553.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/6558.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/6562.dat",
+    "author": "Michael Heidemann [mikeheide]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/6564.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/6565.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/6575a.dat",
+    "author": "Jeff Boen [onyx]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/6578.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/6587.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/6589.dat",
+    "author": "Jeroen Ottens [JeroenOttens]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/6590.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/6596.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/6613.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/6628.dat",
+    "author": "William Howard [WilliamH]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/6629.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/6632.dat",
+    "author": "Guy Vivan [guyvivan]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/6636.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/67140.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/67144p01c01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/67498-f1.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/67498-f2.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/6830.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/69633.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/69633c01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/69635.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/69638.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/70038.dat",
+    "author": "Steve Bliss [sbliss]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/71682.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/71720.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/71720c01.dat",
+    "author": "Steffen [Steffen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/71721.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/71722.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/71944k01.dat",
+    "author": "William Howard [WilliamH]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/71944k02.dat",
+    "author": "William Howard [WilliamH]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/71953.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/73129.dat",
+    "author": "Steve Bliss [sbliss]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/74695.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/75544.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/76138.dat",
+    "author": "Chris Dee [cwdee]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/76537.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/79.dat",
+    "author": "[PTadmin]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/80.dat",
+    "author": "[PTadmin]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/80284.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/80542.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/84772.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/85861.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/85940.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/85984.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/87079.dat",
+    "author": "Tim Gould [timgould]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/87080.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/87082.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/87083.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/87086.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/87087.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/87408.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/87994.dat",
+    "author": "Chris Dee [cwdee]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/88072.dat",
+    "author": "Guy Vivan [guyvivan]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/88293.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/88516.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/88517.dat",
+    "author": "Ronald Vallenduuk [Duq]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/88517c01.dat",
+    "author": "Steffen [Steffen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/88930.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/90194.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/92280.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/92582.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/92907.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/92946.dat",
+    "author": "Donald Sutter [technog]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/93273.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/93274.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/93604.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/93606.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/93609.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/94925.dat",
+    "author": "J.C. Tchang [tchang]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/98138.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/98989.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/99008.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/99021.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/99206.dat",
+    "author": "J.C. Tchang [tchang]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/99773.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/99780.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/11272s01.dat",
+    "author": "Christophe Mitillo [Christophe_Mitillo]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/11291s01.dat",
+    "author": "Michael Heidemann [mikeheide]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/11477s01.dat",
+    "author": "Owen Burgoyne [C3POwen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/11833s01.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/11957s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/12787s01.dat",
+    "author": "J.C. Tchang [tchang]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/12787s02.dat",
+    "author": "J.C. Tchang [tchang]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/12787s03.dat",
+    "author": "J.C. Tchang [tchang]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/14696s01.dat",
+    "author": "Fredrik Hareide [fhareide]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/14769s01.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/15068s01.dat",
+    "author": "Owen Burgoyne [C3POwen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/15100s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/15461s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/15535s01.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/15535s02.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/21459s01.dat",
+    "author": "Massimo Maso [Sirio]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/21459s02.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/23801s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/23801s02.dat",
+    "author": "Jens Brühl [jb70]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/23801s03.dat",
+    "author": "Jens Brühl [jb70]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/2387s01.dat",
+    "author": "Jens Brühl [jb70]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/24119s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/24246s01.dat",
+    "author": "Owen Burgoyne [C3POwen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/24246s02.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/2431s01.dat",
+    "author": "Santeri Piippo [arezey]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/2438s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/2457s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/2459s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/2459s02.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/2489s01.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/2509s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/2509s02.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/25269s01.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/26287s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/26287s02.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/2654as01.dat",
+    "author": "Evert-Jan Boer [ejboer]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/26603s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/2723s01.dat",
+    "author": "Ulrich Röder [UR]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/2723s02.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/27925s01.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/28192s01.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/2850s01.dat",
+    "author": "Jeff Boen [onyx]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/2853s01.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/2902s01.dat",
+    "author": "Damien Duquennoy",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/2903s01.dat",
+    "author": "Damien Duquennoy",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/2994s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3001s01.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3003s01.dat",
+    "author": "Steffen [Steffen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3003s02.dat",
+    "author": "Owen Burgoyne [C3POwen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3004s01.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3005s01.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3010s01.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/30173s01.dat",
+    "author": "Franklin W. Cain [fwcain]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3023bs01.dat",
+    "author": "Massimo Maso [Sirio]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3024s01.dat",
+    "author": "Tore Eriksson [Tore_Eriksson]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/30363s01.dat",
+    "author": "John Riley [jriley]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3038s01.dat",
+    "author": "Mark Chittenden [mdublade]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3039s01.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3040s01.dat",
+    "author": "Orion Pobursky [OrionP]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/30552s01.dat",
+    "author": "Franklin W. Cain [fwcain]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3062bs01.dat",
+    "author": "Takeshi Takahashi [RainbowDolphin]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3068as01.dat",
+    "author": "Michael Heidemann [mikeheide]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3068bs01.dat",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3069bs01.dat",
+    "author": "Santeri Piippo [arezey]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3070bs01.dat",
+    "author": "Chris Dee [cwdee]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/32013s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/32039s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/32064s01.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/32124s01.dat",
+    "author": "Rene Rechthaler [Blechtaler]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/32138s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/32198as01.dat",
+    "author": "Jens Brühl [jb70]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/32198s01.dat",
+    "author": "Jens Brühl [jb70]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/32269s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/32269s02.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/32293s01.dat",
+    "author": "Donald Sutter [technog]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/32316s01.dat",
+    "author": "Jens Brühl [jb70]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/32523s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/32526s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/32555s01.dat",
+    "author": "Rene Rechthaler [Blechtaler]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/32555s02.dat",
+    "author": "Rene Rechthaler [Blechtaler]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3298s01.dat",
+    "author": "Mark Kennedy [mkennedy]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/33299s01.dat",
+    "author": "Santeri Piippo [arezey]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/34103s01.dat",
+    "author": "Vincent Messenet [Cheenzo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3460s01.dat",
+    "author": "Massimo Maso [Sirio]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/35188s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/35189s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3538s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3538s02.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3622s01.dat",
+    "author": "Takeshi Takahashi [RainbowDolphin]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3623s01.dat",
+    "author": "Massimo Maso [Sirio]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3648as01.dat",
+    "author": "Lance Hopenwasser [cavehop]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3648s01.dat",
+    "author": "Lance Hopenwasser [cavehop]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3648s02.dat",
+    "author": "Lance Hopenwasser [cavehop]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3648s03.dat",
+    "author": "Donald Sutter [technog]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3649s01.dat",
+    "author": "Donald Sutter [technog]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3649s02.dat",
+    "author": "Donald Sutter [technog]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3660as01.dat",
+    "author": "Orion Pobursky [OrionP]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3665as01.dat",
+    "author": "Michael Heidemann [mikeheide]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3666s01.dat",
+    "author": "Massimo Maso [Sirio]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3710s01.dat",
+    "author": "Massimo Maso [Sirio]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3711s01.dat",
+    "author": "Fredrik Hareide [fhareide]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3711s02.dat",
+    "author": "Fredrik Hareide [fhareide]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3711s03.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3900s01.dat",
+    "author": "Paul Easter [pneaster]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3941s01.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3960s00.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3960s01.dat",
+    "author": "Steve Bliss [sbliss]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3960s02.dat",
+    "author": "Franklin W. Cain [fwcain]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3960s03.dat",
+    "author": "Steffen [Steffen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3960s04.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/3960s05.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/39793s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/40001s01.dat",
+    "author": "Santeri Piippo [arezey]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/40001s02.dat",
+    "author": "Santeri Piippo [arezey]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/4032s01.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/4150s01.dat",
+    "author": "Andy Westrate [westrate]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/4162s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/41669s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/4185as01.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/42531s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/42531s02.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/42545s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/42545s02.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/4273s01.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/42862s01.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/43722as01.dat",
+    "author": "Donald Sutter [technog]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/44301s01.dat",
+    "author": "Vincent Messenet [Cheenzo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/44309s01.dat",
+    "author": "Marc Klein [marckl]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/46334s01.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/46334s02.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/46334s03.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/46334s04.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/46334s05.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/46335s01.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/46335s02.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/46335s03.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/46372s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/4740s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/480s02.dat",
+    "author": "Franklin W. Cain [fwcain]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/4868s01.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/48989s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/5401s00.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/5401s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/5401s02.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/54087s00.dat",
+    "author": "Marc Klein [marckl]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/54087s02.dat",
+    "author": "Marc Klein [marckl]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/54087s09.dat",
+    "author": "Marc Klein [marckl]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/54200s01.dat",
+    "author": "Orion Pobursky [OrionP]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/55978s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/56145s01.dat",
+    "author": "Marc Klein [marckl]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/56145s02.dat",
+    "author": "Marc Klein [marckl]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/56145s03.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/57515s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/57515s02.dat",
+    "author": "Jens Brühl [jb70]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/60474s01.dat",
+    "author": "Alex Taylor [anathema]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/60483s01.dat",
+    "author": "Jens Brühl [jb70]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/61068s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/61068s02.dat",
+    "author": "Massimo Maso [Sirio]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/61510s01.dat",
+    "author": "Santeri Piippo [arezey]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/61678s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/6192s01.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/63864s01.dat",
+    "author": "Ulrich Röder [UR]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/64178s01.dat",
+    "author": "Santeri Piippo [arezey]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/64179s01.dat",
+    "author": "Santeri Piippo [arezey]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/64451s01.dat",
+    "author": "Santeri Piippo [arezey]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/64680s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/64683s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/64683s02.dat",
+    "author": "Jens Brühl [jb70]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/65141s01.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/65142s01.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/65142s02.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/65143s01.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/65144s01.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/6538s01.dat",
+    "author": "Mark Kennedy [mkennedy]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/6538s02.dat",
+    "author": "Mark Kennedy [mkennedy]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/65416s01.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/65416s02.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/65416s03.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/6565s01.dat",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/6575s01.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/6578s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/6578s02.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/6596s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/6613s01.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/6613s02.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/6636s01.dat",
+    "author": "Takeshi Takahashi [RainbowDolphin]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/67140s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/67144c01s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/67144c01s02.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/67144c01s03.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/6830s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/71682s01.dat",
+    "author": "Jens Brühl [jb70]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/71682s02.dat",
+    "author": "Jens Brühl [jb70]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/71711s02.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/71720s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/71720s02.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/71720s03.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/71721s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/71721s02.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/71722s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/71722s02.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/71944s01.dat",
+    "author": "William Howard [WilliamH]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/75544s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/75544s02.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/75544s03.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/7904s01.dat",
+    "author": "Vincent Messenet [Cheenzo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/80284s01.dat",
+    "author": "Gerald Lasser [GeraldLasser]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/80542s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/84772s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/84772s02.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/85984s01.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/87079s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/87080s05.dat",
+    "author": "Jens Brühl [jb70]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/87082s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/87408s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/88293s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/88516s01.dat",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/88517s01.dat",
+    "author": "Ronald Vallenduuk [Duq]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/88517s02.dat",
+    "author": "Ronald Vallenduuk [Duq]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/88517s03.dat",
+    "author": "Ronald Vallenduuk [Duq]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/88930s01.dat",
+    "author": "J.C. Tchang [tchang]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/93247s01.dat",
+    "author": "Christian Neumann [Wesley]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/93247s02.dat",
+    "author": "Christian Neumann [Wesley]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/93273s01.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/93604s01.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/93604s02.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/93606s01.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/98138s01.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/98138s02.dat",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/s/99206s01.dat",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/u9013.dat",
+    "author": "Guy Vivan [guyvivan]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  },
+  {
+    "file": "ldraw/parts/u9029.dat",
+    "author": "Guy Vivan [guyvivan]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt"
+  }
+]

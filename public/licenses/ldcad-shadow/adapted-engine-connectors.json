@@ -1,0 +1,12 @@
+{
+  "2851": [
+    {"id":"engine-cylinder-zone","group":"engine-cylinder-zone","kind":"engine-piston","family":"technic-engine-cylinder","position":[0,1.6,0],"normal":[0,-1,0],"up":[0,0,-1],"depth":0,"displayOffset":0,"label":"活塞导向面"},
+    {"id":"engine-rod-socket","group":"engine-rod-socket","kind":"engine-socket","family":"technic-engine-ball8","position":[0,0,0],"normal":[0,-1,0],"up":[0,0,-1],"depth":0,"displayOffset":0,"label":"连杆枢接槽"}
+  ],
+  "2850a": [
+    {"id":"engine-piston-bore","group":"engine-piston-bore","kind":"engine-cylinder","family":"technic-engine-cylinder","position":[0,-7.8,0],"normal":[0,1,0],"up":[0,0,-1],"depth":0,"displayOffset":9.7,"label":"活塞缸孔 · 初始居中姿态"}
+  ],
+  "2852": [
+    {"id":"engine-piston-joint","group":"engine-piston-joint","kind":"engine-ball","family":"technic-engine-ball8","position":[0,16,0],"normal":[0,1,0],"up":[0,0,-1],"depth":0,"displayOffset":0,"label":"活塞枢接端"}
+  ]
+}

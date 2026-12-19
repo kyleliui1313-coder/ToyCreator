@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#1b1d23">
+  <title>ToyCreator 0.2.3</title>
+  <link rel="stylesheet" href="/src/splash.css">
+</head>
+<body>
+  <div id="app-splash" role="region" aria-label="ToyCreator 启动画面">
+    <video src="/splash/ToyCreatorX-signature.mp4" muted playsinline preload="none" aria-hidden="true"></video>
+    <div class="splash-bar" aria-hidden="true"></div>
+    <button type="button" aria-label="跳过开场动画">跳过 <kbd>Esc</kbd></button>
+  </div>
+  <div id="root" inert></div>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+</html>
