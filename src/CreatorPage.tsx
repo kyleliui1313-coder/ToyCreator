@@ -64,10 +64,18 @@ export default function Creator({onReady}:{onReady:(failed?:boolean)=>void}){
   intent.current=next.plan
  }
  function selectTarget(id:string|null){
+  if(id!==null)setList(false)
   setTarget(id)
   engine.current?.selectInstance(id)
  }
+ function openTool(next:'sprue'|'tutorial'){
+  selectTarget(null)
+  setList(false)
+  setTool(next)
+ }
  function openList(){
+  if(list){setList(false);return}
+  selectTarget(null)
   const sizes:Record<string,string>={}
   for(const i of result?.doc.instances??[]){
    sizes[i.partId]??=engine.current?.partDimensions(i.id)??''
@@ -322,9 +330,9 @@ export default function Creator({onReady}:{onReady:(failed?:boolean)=>void}){
     </div>
     {result&&<div className="stage-bottom" role="group" aria-label="作品工具">
      <button className="button" disabled={busy} aria-pressed={target!==null} onClick={()=>selectTarget(target===null?result.doc.instances[0].id:null)}><MousePointer2 size={16}/>局部修改</button>
-     <button className="button" disabled={!!status} onClick={openList}><List size={17}/>零件清单</button>
-     <button className="button" disabled={!!status} onClick={()=>setTool('sprue')}><LayoutGrid size={16}/>流道板</button>
-     <button className="button" disabled={!!status} onClick={()=>setTool('tutorial')}><Film size={16}/>视频教程</button>
+     <button className="button" disabled={!!status} aria-expanded={list} onClick={openList}><List size={17}/>零件清单</button>
+     <button className="button" disabled={!!status} aria-expanded={tool==='sprue'} onClick={()=>openTool('sprue')}><LayoutGrid size={16}/>流道板</button>
+     <button className="button" disabled={!!status} aria-expanded={tool==='tutorial'} onClick={()=>openTool('tutorial')}><Film size={16}/>视频教程</button>
     </div>}
     {list&&result&&<section className="bom" aria-label="零件清单"><div><Boxes/>零件清单<button className="button" autoFocus aria-label="关闭清单" onClick={()=>setList(false)}><X/></button></div>
      <p>{result.limited?'按 42036 OMR 模型统计，未核对包装清单。':'配色为预览色，采购前请核对实际可售颜色。'}尺寸按模型外包尺寸估算，未验证强度及搭建顺序。</p>
@@ -339,7 +347,7 @@ export default function Creator({onReady}:{onReady:(failed?:boolean)=>void}){
    {projects.map(p=><button key={p.id} onClick={()=>void openProject(p.draft)}><img src={p.thumbnail} alt=""/>{p.draft.name}<small>{p.draft.instances.length} 件</small></button>)}
   </section></div>}
   {tool==='plugins'&&<Plugins close={close} use={item=>{
-   if(item.action)setTool(item.action)
+   if(item.action)openTool(item.action)
    else if(item.prompt){setText(item.prompt);close();requestAnimationFrame(()=>document.querySelector('textarea')?.focus())}
   }}/>}
   {result&&<Suspense fallback={<div className="shade" role="status">加载中…</div>}>

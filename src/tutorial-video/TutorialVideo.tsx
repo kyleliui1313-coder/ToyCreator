@@ -60,7 +60,7 @@ export default function TutorialVideo({
   const [selectedId,setSelectedId]=useState<string>(()=>ordered.find(p=>p.draft.instances.length)?.id??ordered[0]?.id??'');
   const selectedRecord=ordered.find(p=>p.id===selectedId);
   const activeDoc=fixedDoc??selectedRecord?.draft;
-  const [started,setStarted]=useState(!!fixedDoc);
+  const [started,setStarted]=useState(false);
   const [forceLive,setForceLive]=useState(!!fixedDoc);
   const [settings,setSettings]=useState<TutorialVideoSettings>(readTutorialVideoSettings);
   const [cacheRevision,setCacheRevision]=useState(0);
@@ -200,6 +200,16 @@ export default function TutorialVideo({
   const hasParts=!!activeDoc?.instances.length;
   const [pauseEach,setPauseEach]=useState(false);
   useEffect(()=>{stageRef.current?.setPauseEach(pauseEach)},[pauseEach,liveActive,activeDoc,parts]);
+  useEffect(()=>{
+    if(!onClose||playback.recording)return;
+    function escape(event:KeyboardEvent){
+      if(event.key!=='Escape'||event.defaultPrevented||event.isComposing||event.repeat)return;
+      if(liveActive&&playback.phase==='loading')setStarted(false);
+      else onClose?.();
+    }
+    window.addEventListener('keydown',escape);
+    return()=>window.removeEventListener('keydown',escape);
+  },[onClose,liveActive,playback.phase,playback.recording]);
   const busy=!liveActive||playback.phase!=='ready'||playback.recording;
   const content=<div className={'tutorial-video-shell'+(onClose?' is-modal':'')}>
     <header className="tutorial-video-header">
@@ -234,15 +244,16 @@ export default function TutorialVideo({
             </button>
           </>
           :!started
-            ?<button type="button" className="button gallery-primary" disabled={!hasParts}
-              onClick={()=>{setForceLive(true);setStarted(true)}}>
-              <Play size={15}/>开始生成预览
-            </button>
-            :playback.recording
+            ?null
+            :playback.phase!=='ready'
+              ?<button type="button" className="button gallery-secondary" onClick={()=>setStarted(false)}>
+                {playback.phase==='loading'?'取消预览':'返回设置'}
+              </button>
+              :playback.recording
               ?<button type="button" className="button gallery-secondary" onClick={()=>stageRef.current?.cancelRecord()}>
                 <Square size={14}/>取消录制（{Math.round(playback.recordProgress*100)}%）
               </button>
-              :<button type="button" className="button gallery-primary" disabled={!hasParts||playback.phase!=='ready'}
+              :<button type="button" className="button gallery-primary" disabled={!hasParts}
                 onClick={()=>void handleExport()}>
                 <Download size={15}/>一键导出教程视频
               </button>}
@@ -283,11 +294,11 @@ export default function TutorialVideo({
                   :<div className="tutorial-video-standby-icon"><Box size={40}/></div>}
                 <h3>{activeDoc?activeDoc.name||'未命名项目':'暂无可用项目'}</h3>
                 <p>{hasParts
-                  ?`已选 ${activeDoc!.instances.length} 个零件，预计成片约 ${formatTime(estimatedDuration)}。可在右侧先调好画幅、清晰度、节奏与风格，再点击开始生成预览。`
+                  ?'开始预览后将校验拼装路径，可随时取消。'
                   :ordered.length?'当前选中的项目还没有零件，请切换其他项目或在工作台添加零件。':'请先创建或打开一个装配项目。'}</p>
                 <button type="button" className="button gallery-primary" disabled={!hasParts}
                   onClick={()=>{setForceLive(true);setStarted(true)}}>
-                  <Play size={16}/>开始生成预览
+                  <Play size={16}/>开始预览
                 </button>
               </div>}
         </div>
@@ -303,7 +314,7 @@ export default function TutorialVideo({
               <Trash2 size={13}/>清除此缓存
             </button>
           </div>
-          :<div className="tutorial-video-transport">
+          :liveActive&&playback.phase==='ready'&&<div className="tutorial-video-transport">
             <div className="tutorial-video-transport-btns">
               <button type="button" className="button gallery-secondary" disabled={busy} aria-label="上一步"
                 onClick={()=>stageRef.current?.jumpStep(-1)}><SkipBack size={15}/></button>
