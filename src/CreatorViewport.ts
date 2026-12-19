@@ -1,4 +1,4 @@
-import {Box3, DirectionalLight, Mesh, ShadowMaterial, Vector3, VSMShadowMap} from 'three'
+import {Box3, Color, DirectionalLight, Mesh, ShadowMaterial, Vector3, VSMShadowMap} from 'three'
 import {AssemblyEngine} from './assembly-engine'
 import type {AssemblyDocument} from './assembly'
 import type {Part, ViewName} from './types'
@@ -13,7 +13,7 @@ export class CreatorViewport extends AssemblyEngine {
     super(host)
     this.setGrid(false, 8)
     this.setMode('view')
-    this.renderer.domElement.setAttribute('aria-label', '三维预览，拖动旋转，滚轮缩放，点击零件可单独修改')
+    this.renderer.domElement.setAttribute('aria-label', '三维预览，拖动旋转，滚轮缩放，Shift 点选增减零件，Shift 拖动框选')
     this.renderer.shadowMap.enabled = true
     this.renderer.shadowMap.type = VSMShadowMap
     this.renderer.shadowMap.autoUpdate = false
@@ -33,7 +33,36 @@ export class CreatorViewport extends AssemblyEngine {
     return super.viewDirection(view)
   }
 
+  private originalColors = new Map<Color,Color>()
+
+  private restoreColors(){
+    for(const [color,original] of this.originalColors)color.copy(original)
+    this.originalColors.clear()
+  }
+
+  override selectInstance(id:string|null,portId:string|null=null,additive=false,preserve=false){
+    this.restoreColors()
+    super.selectInstance(id,portId,additive,preserve)
+    if(this.selectedIds.length<2)return
+    const selected=new Set(this.selectedIds)
+    const amber=new Color(0xff912a)
+    for(const node of this.content?.children??[]){
+      const active=selected.has(node.userData.instanceId)
+      node.traverse(obj=>{
+        if(!(obj instanceof Mesh))return
+        for(const mat of Array.isArray(obj.material)?obj.material:[obj.material]){
+          if(mat.color instanceof Color&&!this.originalColors.has(mat.color)){
+            this.originalColors.set(mat.color,mat.color.clone())
+            if(active)mat.color.lerp(amber,.46)
+            else mat.color.multiplyScalar(.28)
+          }
+        }
+      })
+    }
+  }
+
   override async sync(doc: AssemblyDocument, catalog: Part[]) {
+    this.restoreColors()
     if (!await super.sync(doc, catalog)) return false
     this.isCar = doc.instances.some(part => part.partId === 'ap1-f1-front-wing')
     this.renderer.domElement.classList.toggle('car-preview', this.isCar)

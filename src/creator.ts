@@ -167,3 +167,43 @@ export function editPart(source:AssemblyDocument,id:string,value:unknown,stock?:
  doc.id=crypto.randomUUID()
  return validateAssembly(doc)
 }
+
+export function expandRegion(doc:AssemblyDocument,ids:string[]){
+ const seed=new Set(ids),next=new Set(ids)
+ for(const {a,b} of doc.connections){
+  if(seed.has(a.instanceId))next.add(b.instanceId)
+  if(seed.has(b.instanceId))next.add(a.instanceId)
+ }
+ return doc.instances.filter(i=>i.visible&&next.has(i.id)).map(i=>i.id)
+}
+
+export function editRegion(source:AssemblyDocument,selection:string[],patch:ReturnType<typeof localEdit>,stock?:Stock){
+ const region=new Set(selection)
+ const parts=source.instances.filter(i=>region.has(i.id))
+ if(!parts.length||parts.length!==region.size)throw Error('请重新选择零件')
+ const {color,holes}=patch
+ if(color!==undefined&&!/^#[0-9a-f]{6}$/i.test(color))throw Error('请指定有效颜色')
+ if(holes===undefined&&!color)throw Error('选区支持批量换色或替换直梁，例如「改成蓝色」')
+ let doc=source
+ if(holes!==undefined){
+  const beams=parts.filter(i=>beamOptions(i.partId).length)
+  if(!beams.length)throw Error('选区内没有可替换的直梁')
+  for(const i of beams){
+   const table=i.partId.startsWith('tcx-')?tcxBeams:ids
+   if(table[holes]!==i.partId)doc=editPart(doc,i.id,{holes,color})
+  }
+ }
+ if(color){
+  doc=structuredClone(doc)
+  for(const i of doc.instances)if(region.has(i.id))i.color=color
+ }
+ const changed=doc.instances.filter((i,n)=>region.has(i.id)&&(i.color.toLowerCase()!==source.instances[n].color.toLowerCase()||i.partId!==source.instances[n].partId))
+ if(!changed.length)throw Error('所选零件已符合要求')
+ if(stock)for(const item of changed){
+  const matches=(c:string)=>c.toLowerCase()===item.color.toLowerCase()
+  if(doc.instances.filter(i=>i.partId===item.partId&&matches(i.color)).length>(stock[item.partId]?.filter(matches).length??0))
+    throw Error('套装没有足够的该颜色零件')
+ }
+ doc.id=crypto.randomUUID()
+ return {doc:validateAssembly(doc),count:changed.length}
+}

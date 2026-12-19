@@ -108,6 +108,11 @@ export class AssemblyEngine extends WorkshopEngine{
     return thumbnail;
   }
   private clearBatches?:()=>void;
+  regionPicking=false;
+  selectRegion(ids:string[]){
+    this.selectedIds=[...new Set(ids)];
+    this.selectInstance(this.selectedIds[0]??null,null,false,true);
+  }
   private marquee?:{id:number;x:number;y:number;rect:HTMLDivElement};
   private finishBox(e?:PointerEvent){
     const box=this.marquee;
@@ -118,6 +123,13 @@ export class AssemblyEngine extends WorkshopEngine{
     const canvas=this.renderer.domElement;
     if(canvas.hasPointerCapture(box.id))canvas.releasePointerCapture(box.id);
     if(!e)return;
+    if(this.presentation==='view'&&Math.hypot(box.x-e.clientX,box.y-e.clientY)<=4){
+      const hit=this.pointerRay(e).intersectObject(this.root,true).find(h=>h.object instanceof THREE.Mesh);
+      let node=hit?.object;
+      while(node?.parent&&node.parent!==this.root)node=node.parent;
+      if(node?.visible&&node.userData.instanceId)this.selectInstance(node.userData.instanceId,null,true);
+      return;
+    }
     const bounds=canvas.getBoundingClientRect(),ids=new Set<string>();
     for(const [id,node] of this.nodes){
       if(!node.visible)continue;
@@ -126,8 +138,7 @@ export class AssemblyEngine extends WorkshopEngine{
       if(Math.abs(center.z)<=1&&(x-box.x)*(x-e.clientX)<=0&&(y-box.y)*(y-e.clientY)<=0)
         for(const member of groupMembers({groups:this.groups},id,this.editingGroupId))ids.add(member);
     }
-    this.selectedIds=[...ids];
-    this.selectInstance(this.selectedIds[0]??null,null,false,true);
+    this.selectRegion([...ids]);
   }
   private arrow=new THREE.ArrowHelper(new THREE.Vector3(0,1,0),new THREE.Vector3(),16,0xff7919,4,2);
   private choice=0;
@@ -156,8 +167,9 @@ export class AssemblyEngine extends WorkshopEngine{
   override setTool(tool:string){this.editTool=tool;super.setTool(tool)}
   private pointerRay(e:PointerEvent){const r=this.renderer.domElement.getBoundingClientRect(),ray=new THREE.Raycaster();ray.setFromCamera(new THREE.Vector2((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1),this.camera);return ray}
   private moveStart=(e:PointerEvent)=>{
-    if(this.placementBusy||e.button!==0||this.presentation!=='build'||this.editTool==='rotate')return;
-    if(e.shiftKey){
+    const region=this.selectionEnabled&&this.presentation==='view'&&(this.regionPicking||e.shiftKey);
+    if(this.placementBusy||e.button!==0||this.marquee||(!region&&(this.presentation!=='build'||this.editTool==='rotate')))return;
+    if(region||e.shiftKey){
       e.preventDefault();e.stopImmediatePropagation();
       const rect=document.createElement('div');rect.className='select-rect';document.body.append(rect);
       this.marquee={id:e.pointerId,x:e.clientX,y:e.clientY,rect};
@@ -273,14 +285,14 @@ export class AssemblyEngine extends WorkshopEngine{
   private updateProblemMarkers(){this.clearProblemMarkers();const outlined=new Set<string>();for(const issue of this.problemIssues){const points=problemLocations({instances:this.instances,connections:this.connections},issue,id=>this.instanceCenter(id)).map(p=>new THREE.Vector3(...p));for(const id of issue.instanceIds){const node=this.nodes.get(id);if(!node)continue;node.updateWorldMatrix(true,true);const box=new THREE.Box3().setFromObject(node);if(box.isEmpty())continue;if(!outlined.has(id)){outlined.add(id);const outline=new THREE.Box3Helper(box,0xff243e),material=outline.material as THREE.LineBasicMaterial;material.depthTest=false;material.transparent=true;outline.renderOrder=1200;this.problemMarkers.add(outline)}}for(const point of points){const glow=new THREE.Sprite(new THREE.SpriteMaterial({map:this.problemTexture,color:0xff102b,depthTest:false,depthWrite:false,transparent:true,opacity:.8,toneMapped:false}));glow.position.copy(point);glow.scale.setScalar(15);glow.renderOrder=1250;this.problemMarkers.add(glow)}}}
   setGroupEditing(id:string|null){this.editingGroupId=id;this.selectInstance(this.selectedId)}
   private editGroupDoubleClick=(e:MouseEvent)=>{if(this.presentation!=='build'||this.placementBusy)return;const r=this.renderer.domElement.getBoundingClientRect(),ray=new THREE.Raycaster();ray.setFromCamera(new THREE.Vector2((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1),this.camera);const hit=ray.intersectObject(this.root,true).find(h=>h.object instanceof THREE.Mesh);if(!hit)return;let node:THREE.Object3D=hit.object;while(node.parent&&node.parent!==this.root)node=node.parent;const group=this.groups.find(g=>g.memberIds.includes(node.userData.instanceId));if(group)this.onEditGroup(group.id)};
-  private updateSelectionOutlines(){this.selectionOutlines.children.forEach(o=>{if(o instanceof THREE.BoxHelper)o.dispose()});this.selectionOutlines.clear();for(const id of this.selectedIds){if(id===this.selectedId)continue;const node=this.nodes.get(id);if(!node?.visible)continue;const helper=new THREE.BoxHelper(node,0xff7919);helper.material.depthTest=false;helper.renderOrder=1100;this.selectionOutlines.add(helper)}}
+  private updateSelectionOutlines(){this.selectionOutlines.children.forEach(o=>{if(o instanceof THREE.BoxHelper)o.dispose()});this.selectionOutlines.clear();if(this.presentation==='view')return;for(const id of this.selectedIds){if(id===this.selectedId)continue;const node=this.nodes.get(id);if(!node?.visible)continue;const helper=new THREE.BoxHelper(node,0xff7919);helper.material.depthTest=false;helper.renderOrder=1100;this.selectionOutlines.add(helper)}}
   selectInstance(id:string|null,portId:string|null=null,additive=false,preserve=false){
     const expanded=id?groupMembers({groups:this.groups},id,this.editingGroupId):[];
     if(additive){const selected=new Set(this.selectedIds),remove=expanded.every(i=>selected.has(i));for(const i of expanded)remove?selected.delete(i):selected.add(i);this.selectedIds=[...selected];id=id&&selected.has(id)?id:this.selectedIds.at(-1)??null}
     else if(!preserve||!id||!this.selectedIds.includes(id))this.selectedIds=expanded;
     this.selectedId=id;this.activePortId=portId;
     const node=id?this.nodes.get(id):undefined;
-    super.select(node?.uuid??'');this.updateSelectionOutlines();this.updateMarkers();this.onSelection(id,portId,[...this.selectedIds]);
+    super.select(this.presentation==='view'&&this.selectedIds.length>1?'':node?.uuid??'');this.updateSelectionOutlines();this.updateMarkers();this.onSelection(id,portId,[...this.selectedIds]);
   }
   membersCenter(ids:string[]):Vec3|undefined{const box=new THREE.Box3();for(const id of ids){const node=this.nodes.get(id);if(node){node.updateWorldMatrix(true,true);box.union(new THREE.Box3().setFromObject(node))}}return box.isEmpty()?undefined:box.getCenter(new THREE.Vector3()).toArray() as Vec3}
   private clearMarkers(){for(const child of [...this.markers.children]){child.traverse(o=>{if(o instanceof THREE.Mesh){o.geometry.dispose();(o.material as THREE.Material).dispose()}if(o instanceof THREE.Sprite)o.material.dispose()});child.removeFromParent()}}

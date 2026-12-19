@@ -9,7 +9,7 @@ import {useTheme,ThemeToggle} from './theme'
 import {listProjects,persistProject} from './project-store'
 import {CreatorViewport} from './CreatorViewport'
 import inventory42036 from './stock.json'
-import {editPart,localEdit,beamOptions,buildModel,localPlan,names,palette,parsePlan,partsList,repaint,type Plan} from './creator'
+import {editRegion,expandRegion,editPart,localEdit,beamOptions,buildModel,localPlan,names,palette,parsePlan,partsList,repaint,type Plan} from './creator'
 import {validateForSave} from './save-validation'
 import type {Part} from './types'
 import type {AssemblyDocument} from './assembly'
@@ -49,13 +49,17 @@ export default function Creator({onReady}:{onReady:(failed?:boolean)=>void}){
  const [tool,setTool]=useState<'sprue'|'tutorial'|'plugins'>()
  const close=()=>setTool(undefined)
  const pending=useRef('')
- const [target,setTarget]=useState<string|null>(null)
+ const [selection,setSelection]=useState<string[]>([])
+ const [picking,setPicking]=useState(false)
+ const [preview,setPreview]=useState<{next:Result,ids:string[],count:number,original:boolean}>()
+ const target=selection[0]??null
+ const multi=selection.length>1
  const [dimensions,setDimensions]=useState<Record<string,string>>({})
  const selected=result?.doc.instances.find(i=>i.id===target)
- const busy=!!status||saving
+ const busy=!!status||saving||!!preview
  const booting=useRef(true)
- const color=(selected?.color??result?.plan.color)?.toLowerCase()
- const paintLabel=selected?'零件配色':result?.plan.kind==='f1r'?'车身配色':'主体配色'
+ const color=multi&&result?.doc.instances.some(i=>selection.includes(i.id)&&i.color!==selected?.color)?undefined:(selected?.color??result?.plan.color)?.toLowerCase()
+ const paintLabel=multi?'选区配色':selected?'零件配色':result?.plan.kind==='f1r'?'车身配色':'主体配色'
  const partName=(id:string)=>catalog.find(c=>c.id===id)?.name??id
  function remember(next:Result){
   if(result)setHistory(h=>[...h.slice(-9),result])
@@ -65,7 +69,7 @@ export default function Creator({onReady}:{onReady:(failed?:boolean)=>void}){
  }
  function selectTarget(id:string|null){
   if(id!==null)setList(false)
-  setTarget(id)
+  if(!id)setPicking(false)
   engine.current?.selectInstance(id)
  }
  function openTool(next:'sprue'|'tutorial'){
@@ -87,7 +91,10 @@ export default function Creator({onReady}:{onReady:(failed?:boolean)=>void}){
   if(desktopRuntime())void invoke<boolean>('configured').then(setOnline).catch(()=>{})
   try{
    engine.current=new CreatorViewport(host.current!)
-   engine.current.onSelection=id=>setTarget(id)
+   engine.current.onSelection=(id,_,ids)=>{
+    setSelection(id?[id,...(ids??[]).filter(i=>i!==id)]:[])
+    if(!id)setPicking(false)
+   }
   }
   catch{setError('请启用 WebGL 以使用三维画布');setStatus('');return}
   fetch('/catalog.json',{signal}).then(r=>r.json()).then(parts=>{
@@ -109,9 +116,53 @@ export default function Creator({onReady}:{onReady:(failed?:boolean)=>void}){
   if(el)el.scrollTop=el.scrollHeight
  },[result])
 
+ useEffect(()=>{
+  if(engine.current){
+   engine.current.regionPicking=picking
+   engine.current.selectionEnabled=!preview
+  }
+ },[picking,preview])
+
+ async function previewRegion(prompt:string,patch:ReturnType<typeof localEdit>){
+  const viewer=engine.current
+  if(!viewer||!result||busy)return
+  setError('');setStatus('正在检查选区…')
+  try{
+   const {doc,count}=editRegion(result.doc,selection,patch,result.limited?inventory42036:undefined)
+   if(patch.holes!==undefined){
+    const {issues}=await validateForSave(doc)
+    if(issues.length)throw Error(issues[0].message)
+   }
+   if(!await viewer.sync(doc,catalog))return
+   selectTarget(null)
+   setPreview({next:{...result,doc,text:'局部修改 '+count+' 件 · '+prompt},ids:selection,count,original:false})
+  }catch(e){
+   setError((e as Error).message)
+   await viewer.sync(result.doc,catalog)
+   viewer.selectRegion(selection)
+  }finally{setStatus('')}
+ }
+
+ async function review(action:'compare'|'apply'|'cancel'){
+  const viewer=engine.current
+  if(!viewer||!preview||!result||status)return
+  const original=action==='compare'?!preview.original:action==='cancel'
+  setStatus('正在更新预览…')
+  try{
+   if(original!==preview.original&&!await viewer.sync(original?result.doc:preview.next.doc,catalog))return
+   if(action==='compare'){setPreview({...preview,original});return}
+   if(action==='apply'){
+    remember(preview.next);setText('');setAttachment(undefined)
+   }else viewer.selectRegion(preview.ids)
+   setPreview(undefined)
+  }catch(e){setError((e as Error).message)}
+  finally{setStatus('')}
+ }
+
  async function applyPaint(label:string,paint:string){
   const viewer=engine.current
   if(!result||!viewer||busy||limited||result.limited||paint===color)return
+  if(multi)return previewRegion(label,{color:paint})
   setError('')
   setStatus('正在换色…')
   try{
@@ -126,7 +177,8 @@ export default function Creator({onReady}:{onReady:(failed?:boolean)=>void}){
  }
  async function modify(prompt:string){
   const viewer=engine.current
-  if(!viewer||!result||!selected||saving||status)return
+  if(!viewer||!result||!selected||busy)return
+  if(multi)return previewRegion(prompt,{...localEdit(prompt),...(attachment?{color:attachment.color}:{})})
   job.current?.abort()
   const controller=job.current=new AbortController()
   const {signal}=controller
@@ -218,6 +270,7 @@ export default function Creator({onReady}:{onReady:(failed?:boolean)=>void}){
  }
  async function save(){
   if(!result)return
+  if(multi)selectTarget(null)
   setSaving(true)
   try{const {doc,...meta}=result;localStorage.setItem('design-'+doc.id,JSON.stringify(meta));await persistProject(result.doc,true,engine.current?.screenshot());setSaved(result.doc.id)}
   catch(e){setError((e as Error).message)}
@@ -248,7 +301,9 @@ export default function Creator({onReady}:{onReady:(failed?:boolean)=>void}){
  const done=result&&saved===result.doc.id
  useEffect(()=>{
   function onKey(e:KeyboardEvent){
-   if(e.defaultPrevented||e.isComposing||tool||busy)return
+   if(e.defaultPrevented||e.isComposing||tool)return
+   if(preview&&e.key==='Escape'){void review('cancel');return}
+   if(busy)return
    if(e.key==='Escape'){
     if(projects)setProjects(undefined)
     else if(list)setList(false)
@@ -271,15 +326,15 @@ export default function Creator({onReady}:{onReady:(failed?:boolean)=>void}){
  return <main className="workbench-ui">
   <header className="workbench-header" data-tauri-drag-region>
    <span className="workbench-wordmark" data-tauri-drag-region>ToyCreator <small className="tc-version">{version}</small></span>
-   <button className="button" disabled={!!status||saving} onClick={()=>void listProjects().then(setProjects).catch(e=>setError(e.message))}><FolderOpen size={16}/>我的作品</button>
+   <button className="button" disabled={busy} onClick={()=>void listProjects().then(setProjects).catch(e=>setError(e.message))}><FolderOpen size={16}/>我的作品</button>
    <span className="project" data-tauri-drag-region/>
-   <button className="button" aria-label="插件" title="插件" disabled={!!status} onClick={()=>setTool('plugins')}><Puzzle size={16}/>插件</button>
+   <button className="button" aria-label="插件" title="插件" disabled={busy} onClick={()=>setTool('plugins')}><Puzzle size={16}/>插件</button>
    <ThemeToggle theme={theme} onToggle={toggleTheme}/>
    <button className="button primary" title="保存作品 (Ctrl+S)" disabled={!result||busy||done} onClick={save}>{done?<Check size={16}/>:<Save size={16}/>}{saving?'保存中':done?'已保存':'保存作品'}</button>
    {desktopRuntime()&&<DesktopWindowControls onClose={async()=>{if(saving)throw Error('请等待保存完成')}} onError={setError}/>}
   </header>
   <div className="studio" inert={!!projects||!!tool}>
-   <section className="brief">
+   <section className="brief" inert={!!preview}>
     <div className="brief-head">
      <h1>创作</h1>
      <button className="mode-info" popoverTarget="mode-details">{online?'AI 已配置':'本地试搭'}<ChevronDown size={14}/></button>
@@ -292,7 +347,7 @@ export default function Creator({onReady}:{onReady:(failed?:boolean)=>void}){
      {history.concat(result?[result]:[]).filter(r=>r.text).map(r=><article key={r.doc.id}><p>{r.text}</p><span><Check size={15}/>{r.doc.name} · {r.doc.instances.length} 件</span></article>)}
     </div>
     {result&&!limited&&!result.limited&&<section className="paints" aria-label={paintLabel}>
-     <h2>{paintLabel}<small>{palette.find(([,hex])=>hex===color)?.[0]??color?.toUpperCase()}</small></h2>
+     <h2>{paintLabel}<small>{palette.find(([,hex])=>hex===color)?.[0]??color?.toUpperCase()??'多色'}</small></h2>
      <div>{palette.map(([label,hex])=><button key={hex} disabled={busy} title={label} aria-label={label}
       aria-pressed={color===hex} onClick={()=>void applyPaint(label,hex)}>
       <span style={{background:hex}}>{color===hex&&<Check size={15} strokeWidth={3}/>}</span>
@@ -300,27 +355,39 @@ export default function Creator({onReady}:{onReady:(failed?:boolean)=>void}){
     </section>}
     {error&&<div role="alert">{error}</div>}
     <form onSubmit={e=>{e.preventDefault();if((!busy||pending.current)&&(text.trim()||attachment))void (target!==null?modify(text.trim()):generate(text.trim()))}}>
-     {target!==null&&result&&<div className="edit-target">
-      <select aria-label="修改目标" disabled={!!status} value={target} onChange={e=>selectTarget(e.target.value)}>
-       {result.doc.instances.map((i,n)=><option key={i.id} value={i.id}>{n+1} · {partName(i.partId)} · {i.partId}</option>)}
+     {target!==null&&result&&<>
+      <div className="region-actions">
+       <strong aria-live="polite">已选 {selection.length} 件</strong>
+       <button type="button" className="button" disabled={busy} aria-pressed={picking} onClick={()=>setPicking(!picking)}>多选 / 框选</button>
+       <button type="button" className="button" disabled={busy} onClick={()=>{
+        const ids=expandRegion(result.doc,selection)
+        if(ids.length===selection.length){setError('没有更多相连零件');return}
+        setError('');engine.current?.selectRegion(ids)
+       }}>扩选相连件</button>
+      </div>
+      <small className="region-hint">{picking?'点选增减零件，拖框重选。关闭多选可旋转。':'按住 Shift 点选增减零件，拖动框选。'}</small>
+      <div className="edit-target">
+      <select aria-label="修改目标" disabled={!!status} value={picking||multi?'':target} onChange={e=>engine.current?.selectInstance(e.target.value,null,picking||multi)}>
+       {(picking||multi)&&<option disabled value="">从清单增减零件</option>}
+       {result.doc.instances.map((i,n)=><option key={i.id} value={i.id}>{(picking||multi)&&selection.includes(i.id)?'✓ ':''}{n+1} · {partName(i.partId)} · {i.partId}</option>)}
       </select>
       <button type="button" className="button" disabled={!!status} onClick={()=>selectTarget(null)} aria-label="退出局部修改"><X size={14}/></button>
-     </div>}
+     </div></>}
      {attachment&&<button className="button attached" type="button" aria-label="移除图片" onClick={()=>setAttachment(undefined)}><img src={attachment.image} alt="参考图"/><X size={14}/></button>}
-     <textarea readOnly={!!status&&!!selected} aria-label="描述作品" maxLength={1200} value={text} onChange={e=>setText(e.target.value)} placeholder={selected?'只改选中件，例如「换成蓝色」'+(beamOptions(selected.partId).length?'或「换成 5 孔梁」':''):result?.text?'描述你想做的修改…':limited?'试试「搭一架飞机」':'试试「搭一辆蓝色摩托车」'} onKeyDown={e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.nativeEvent.isComposing){e.preventDefault();e.currentTarget.form?.requestSubmit()}}}/>
+     <textarea readOnly={!!status&&!!selected} aria-label="描述作品" maxLength={1200} value={text} onChange={e=>setText(e.target.value)} placeholder={multi?'选区换色或调整直梁，例如「改成蓝色」':selected?'只改选中件，例如「换成蓝色」'+(beamOptions(selected.partId).length?'或「换成 5 孔梁」':''):result?.text?'描述你想做的修改…':limited?'试试「搭一架飞机」':'试试「搭一辆蓝色摩托车」'} onKeyDown={e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.nativeEvent.isComposing){e.preventDefault();e.currentTarget.form?.requestSubmit()}}}/>
      <div className="actions">
       <input type="file" hidden accept="image/jpeg,image/png,image/webp" ref={input} onChange={async e=>{const file=e.target.files?.[0];e.target.value='';if(file)try{setAttachment(await photo(file));setError('')}catch{setError('无法读取图片，请使用 10 MB 以内的 JPG、PNG 或 WebP')}}}/>
       <button className="button" type="button" aria-label="上传参考图" title={online?'上传参考图':'参考图取色（仅本机）'} onClick={()=>input.current?.click()} disabled={!!status||(!online&&limited)}><ImagePlus size={18}/></button>
       {target===null?<select className="button" aria-label="零件范围" value={limited?'42036':'all'} onChange={e=>{setLimited(e.target.value==='42036');setError('');if(!online)setAttachment(undefined)}}>
        <option value="all">自由搭建</option><option value="42036">套装 42036</option>
-      </select>:<small>仅修改选中件</small>}
+      </select>:<small>{multi?'本地批量预览':'仅修改选中件'}</small>}
       <button className="button primary send" aria-label="发送" disabled={(busy&&!pending.current)||!catalog.length||(!text.trim()&&!attachment)}><ArrowUp size={22}/></button>
      </div>
     </form>
     {(limited||online||attachment)&&<small>{limited&&'按 42036 参考模型的可用梁、销和原色搭建。'}{online?'发送时，参考图将交给已配置的模型处理。':attachment&&'参考图仅在本机提取配色。'}</small>}
    </section>
    <section className="stage">
-    <div ref={host} className="model-view" inert={busy||list}/>
+    <div ref={host} className={picking?"model-view picking":"model-view"} inert={!!status||saving||list}/>
     <div className="model-info"><div><b>{result?.doc.name??'搭建预览'}</b>{result&&<span>{result.doc.instances.length} 件</span>}</div>
     <small role="status">{status?<><LoaderCircle className="spin" size={14}/>{status}</>:result?<><CheckCircle2 size={15}/>连接与碰撞检查通过 · 未实拼</>:null}</small></div>
     <div className="camera" role="group" aria-label="画布操作">
@@ -328,7 +395,13 @@ export default function Creator({onReady}:{onReady:(failed?:boolean)=>void}){
      <button className="button" title="重做 (Ctrl+Y)" aria-label="重做" disabled={!future.length||busy} onClick={()=>void stepHistory(true)}><Redo2 size={18}/></button>
      <button className="button" title="居中" aria-label="居中" onClick={()=>engine.current?.fit()}><Focus size={18}/></button>
     </div>
-    {result&&<div className="stage-bottom" role="group" aria-label="作品工具">
+    {preview&&<div className="stage-bottom region-preview" role="group" aria-label="选区预览">
+     <strong>{preview.original?'原效果':'修改预览'} · {preview.count} 件</strong>
+     <button className="button" disabled={!!status} onClick={()=>void review('compare')}>{preview.original?'看修改':'看原效果'}</button>
+     <button className="button" disabled={!!status} onClick={()=>void review('cancel')}>取消</button>
+     <button className="button primary" disabled={!!status} onClick={()=>void review('apply')}>应用修改</button>
+    </div>}
+    {result&&!preview&&<div className="stage-bottom" role="group" aria-label="作品工具">
      <button className="button" disabled={busy} aria-pressed={target!==null} onClick={()=>selectTarget(target===null?result.doc.instances[0].id:null)}><MousePointer2 size={16}/>局部修改</button>
      <button className="button" disabled={!!status} aria-expanded={list} onClick={openList}><List size={17}/>零件清单</button>
      <button className="button" disabled={!!status} aria-expanded={tool==='sprue'} onClick={()=>openTool('sprue')}><LayoutGrid size={16}/>流道板</button>

@@ -148,7 +148,9 @@ export class WorkshopEngine{
   }
   private pointerStart=[0,0];
   private pointerDown=(e:PointerEvent)=>{this.pointerStart=[e.clientX,e.clientY]};
+  selectionEnabled=true;
   private pointerUp=(e:PointerEvent)=>{
+    if(!this.selectionEnabled)return;
     if(e.button!==0||Math.hypot(e.clientX-this.pointerStart[0],e.clientY-this.pointerStart[1])>4||!this.object)return;
     const rect=this.renderer.domElement.getBoundingClientRect();const ray=new THREE.Raycaster();
     ray.setFromCamera(new THREE.Vector2((e.clientX-rect.left)/rect.width*2-1,-(e.clientY-rect.top)/rect.height*2+1),this.camera);
