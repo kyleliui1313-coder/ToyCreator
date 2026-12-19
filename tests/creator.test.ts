@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import {readFileSync} from 'node:fs'
-import {buildModel,editPart,localPlan,partsList,stock42036,parsePlan,repaint} from '../src/creator'
+import {buildModel,editRegion,expandRegion,editPart,localPlan,partsList,stock42036,parsePlan,repaint} from '../src/creator'
 import {inspectAssembly} from '../src/save-validation'
 import {assemblyConnectivity,validateAssembly} from '../src/assembly'
 import catalog from '../public/catalog.json'
@@ -73,4 +73,25 @@ test('F1-R preserves original 180 parts, 249 connections, drivetrain, geometry a
  assert.deepEqual(buildModel(plan).instances,original.instances)
  const issues=await inspectAssembly(car,catalog)
  assert.deepEqual(issues.slice(0,3),[])
+})
+
+test('region expands one hop and recolors only the chosen instances',()=>{
+ const car=buildModel(localPlan('TCX F1-R'))
+ const seed=car.instances[0].id
+ const ids=expandRegion(car,[seed])
+ assert.equal(ids.length,12)
+ assert(expandRegion(car,ids).length>ids.length)
+ const before=structuredClone(car)
+ const {doc,count}=editRegion(car,ids,{color:'#224466'})
+ assert.equal(count,ids.length)
+ assert.notEqual(doc.id,car.id)
+ assert.deepEqual(car,before)
+ assert.deepEqual(doc.connections,car.connections)
+ for(const [n,i] of doc.instances.entries()){
+  assert.deepEqual(i,ids.includes(i.id)?{...car.instances[n],color:'#224466'}:car.instances[n])
+ }
+ assert.throws(()=>editRegion(doc,ids,{color:'#224466'}),/符合要求/)
+ assert.throws(()=>editRegion(car,ids,{color:'#224466'},{}),/套装/)
+ assert.throws(()=>editRegion(car,ids,{holes:100}),/孔数/)
+ assert.deepEqual(car,before)
 })
