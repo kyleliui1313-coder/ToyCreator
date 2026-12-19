@@ -24,7 +24,7 @@ try{
  const [stl]=await Promise.all([p.waitForEvent('download'),click('导出当前板 STL')])
  assert(fs.statSync(await stl.path()).size>1000)
  await click('关闭流道板生成')
- await click('视频教程')
+ await click('视频教程');await click('开始预览')
  await p.waitForFunction(()=>!document.querySelector('[aria-label="下一步"]')?.disabled && document.querySelector('[aria-label="下一步"]'))
  await click('下一步')
  await p.screenshot({path:'video.png'})

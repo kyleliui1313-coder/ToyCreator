@@ -12,7 +12,7 @@ try{
  await click('我的作品')
  await click('打开 TCX F1-R 范例')
  await ready()
- await click('视频教程')
+ await click('视频教程');await click('开始预览')
  await p.getByText(/正在校验拼装路径 · [0-9]+ \/ 180/).waitFor({timeout:60000})
  await p.getByText(/碰撞路径校验 \d+\/180/).waitFor({timeout:90000})
  console.log(await p.getByText(/碰撞路径校验/).innerText())
