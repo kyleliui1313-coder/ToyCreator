@@ -3,6 +3,7 @@ import {lazy,Suspense,useEffect,useRef,useState} from 'react'
 import {ArrowUp,ArrowUpRight,Boxes,Check,CheckCircle2,ChevronDown,Film,Focus,FolderOpen,
  ImagePlus,LayoutGrid,List,LoaderCircle,MousePointer2,Puzzle,Redo2,Save,Undo2,X} from 'lucide-react'
 import Plugins from './Plugins'
+import StagePill from './StagePill'
 import DesktopWindowControls from './DesktopWindowControls'
 import {desktopRuntime,invoke} from './desktop-runtime'
 import {useTheme,ThemeToggle} from './theme'
@@ -45,6 +46,7 @@ export default function Creator({onReady}:{onReady:(failed?:boolean)=>void}){
  const [result,setResult]=useState<Result>(),[history,setHistory]=useState<Result[]>([])
  const [status,setStatus]=useState('正在加载零件…'),[error,setError]=useState(''),[list,setList]=useState(false)
  const [saving,setSaving]=useState(false),[saved,setSaved]=useState('')
+ const [camPulse,setCamPulse]=useState({undo:0,redo:0,fit:0})
  const job=useRef<AbortController|null>(null),intent=useRef<Plan|undefined>(undefined)
  const [tool,setTool]=useState<'sprue'|'tutorial'|'plugins'>()
  const close=()=>setTool(undefined)
@@ -232,7 +234,8 @@ export default function Creator({onReady}:{onReady:(failed?:boolean)=>void}){
      const doc=buildModel(plan,inventory)
      setStatus('正在检查连接和碰撞…')
      if(!await viewer.sync(doc,parts)||signal.aborted)return
-     viewer.fit()
+     if(initial)viewer.fit()
+     else viewer.fitSmooth()
      const {issues}=await validateForSave(doc)
      if(signal.aborted)return
      if(issues.length)throw Error(issues.slice(0,3).map(i=>i.message).join('，'))
@@ -261,7 +264,7 @@ export default function Creator({onReady}:{onReady:(failed?:boolean)=>void}){
   selectTarget(null);setList(false);setError('');setStatus(redo?'正在重做…':'正在撤销…')
   try{
    if(!await viewer.sync(next.doc,catalog))return
-   if(next.plan.kind!==result.plan.kind||next.plan.kind==='custom')viewer.fit()
+   if(next.plan.kind!==result.plan.kind||next.plan.kind==='custom')viewer.fitSmooth()
    setHistory(redo?[...history,result]:history.slice(0,-1))
    setFuture(redo?future.slice(0,-1):[...future,result])
    setResult(next);setLimited(next.limited);intent.current=next.plan
@@ -287,7 +290,7 @@ export default function Creator({onReady}:{onReady:(failed?:boolean)=>void}){
    if(!meta)throw Error('缺少设计记录')
    selectTarget(null);setList(false)
    if(await engine.current.sync(doc,catalog)){
-    engine.current.fit();intent.current=meta.plan;setResult({...meta,doc});setLimited(meta.limited);setSaved(doc.id);setHistory([]);setFuture([])
+    engine.current.fitSmooth();intent.current=meta.plan;setResult({...meta,doc});setLimited(meta.limited);setSaved(doc.id);setHistory([]);setFuture([])
    }
   }catch(e){
    setError((e as Error).message)
@@ -330,7 +333,7 @@ export default function Creator({onReady}:{onReady:(failed?:boolean)=>void}){
    <span className="project" data-tauri-drag-region/>
    <button className="button" aria-label="插件" title="插件" disabled={busy} onClick={()=>setTool('plugins')}><Puzzle size={16}/>插件</button>
    <ThemeToggle theme={theme} onToggle={toggleTheme}/>
-   <button className="button primary" title="保存作品 (Ctrl+S)" disabled={!result||busy||done} onClick={save}>{done?<Check size={16}/>:<Save size={16}/>}{saving?'保存中':done?'已保存':'保存作品'}</button>
+   <button className="button primary save-btn" data-saved={done||undefined} title="保存作品 (Ctrl+S)" disabled={!result||busy||done} onClick={save}>{done?<Check key="saved" size={16}/>:<Save key="save" size={16}/>}{saving?'保存中':done?'已保存':'保存作品'}</button>
    {desktopRuntime()&&<DesktopWindowControls onClose={async()=>{if(saving)throw Error('请等待保存完成')}} onError={setError}/>}
   </header>
   <div className="studio" inert={!!projects||!!tool}>
@@ -347,7 +350,7 @@ export default function Creator({onReady}:{onReady:(failed?:boolean)=>void}){
      {history.concat(result?[result]:[]).filter(r=>r.text).map(r=><article key={r.doc.id}><p>{r.text}</p><span><Check size={15}/>{r.doc.name} · {r.doc.instances.length} 件</span></article>)}
     </div>
     {result&&!limited&&!result.limited&&<section className="paints" aria-label={paintLabel}>
-     <h2>{paintLabel}<small>{palette.find(([,hex])=>hex===color)?.[0]??color?.toUpperCase()??'多色'}</small></h2>
+     <h2><span key={paintLabel} className="paint-title">{paintLabel}</span><small key={paintLabel+(color??'multi')}>{palette.find(([,hex])=>hex===color)?.[0]??color?.toUpperCase()??'多色'}</small></h2>
      <div>{palette.map(([label,hex])=><button key={hex} disabled={busy} title={label} aria-label={label}
       aria-pressed={color===hex} onClick={()=>void applyPaint(label,hex)}>
       <span style={{background:hex}}>{color===hex&&<Check size={15} strokeWidth={3}/>}</span>
@@ -388,12 +391,12 @@ export default function Creator({onReady}:{onReady:(failed?:boolean)=>void}){
    </section>
    <section className="stage">
     <div ref={host} className={picking?"model-view picking":"model-view"} inert={!!status||saving||list}/>
-    <div className="model-info"><div><b>{result?.doc.name??'搭建预览'}</b>{result&&<span>{result.doc.instances.length} 件</span>}</div>
-    <small role="status">{status?<><LoaderCircle className="spin" size={14}/>{status}</>:result?<><CheckCircle2 size={15}/>连接与碰撞检查通过 · 未实拼</>:null}</small></div>
+    <div className="model-info"><div><b key={result?.doc.name??'preview'}>{result?.doc.name??'搭建预览'}</b>{result&&<span>{result.doc.instances.length} 件</span>}</div>
+    <small key={status?'busy':'ready'} className={status?'is-busy':'is-ready'} role="status">{status?<><LoaderCircle className="spin" size={14}/>{status}</>:result?<><CheckCircle2 size={15}/>连接与碰撞检查通过 · 未实拼</>:null}</small></div>
     <div className="camera" role="group" aria-label="画布操作">
-     <button className="button" title="撤销 (Ctrl+Z)" aria-label="撤销" disabled={!history.length||busy} onClick={()=>void stepHistory()}><Undo2 size={18}/></button>
-     <button className="button" title="重做 (Ctrl+Y)" aria-label="重做" disabled={!future.length||busy} onClick={()=>void stepHistory(true)}><Redo2 size={18}/></button>
-     <button className="button" title="居中" aria-label="居中" onClick={()=>engine.current?.fit()}><Focus size={18}/></button>
+     <button className="button cam-undo" title="撤销 (Ctrl+Z)" aria-label="撤销" disabled={!history.length||busy} onClick={()=>{setCamPulse(c=>({...c,undo:c.undo+1}));void stepHistory()}}><Undo2 key={camPulse.undo} className={camPulse.undo?'cam-pulse-undo':undefined} size={18}/></button>
+     <button className="button cam-redo" title="重做 (Ctrl+Y)" aria-label="重做" disabled={!future.length||busy} onClick={()=>{setCamPulse(c=>({...c,redo:c.redo+1}));void stepHistory(true)}}><Redo2 key={camPulse.redo} className={camPulse.redo?'cam-pulse-redo':undefined} size={18}/></button>
+     <button className="button cam-fit" title="居中" aria-label="居中" onClick={()=>{setCamPulse(c=>({...c,fit:c.fit+1}));engine.current?.fitSmooth()}}><Focus key={camPulse.fit} className={camPulse.fit?'cam-pulse-fit':undefined} size={18}/></button>
     </div>
     {preview&&<div className="stage-bottom region-preview" role="group" aria-label="选区预览">
      <strong>{preview.original?'原效果':'修改预览'} · {preview.count} 件</strong>
@@ -402,6 +405,7 @@ export default function Creator({onReady}:{onReady:(failed?:boolean)=>void}){
      <button className="button primary" disabled={!!status} onClick={()=>void review('apply')}>应用修改</button>
     </div>}
     {result&&!preview&&<div className="stage-bottom" role="group" aria-label="作品工具">
+     <StagePill activeKey={tool??(list?'list':target!==null?'edit':'')}/>
      <button className="button" disabled={busy} aria-pressed={target!==null} onClick={()=>selectTarget(target===null?result.doc.instances[0].id:null)}><MousePointer2 size={16}/>局部修改</button>
      <button className="button" disabled={!!status} aria-expanded={list} onClick={openList}><List size={17}/>零件清单</button>
      <button className="button" disabled={!!status} aria-expanded={tool==='sprue'} onClick={()=>openTool('sprue')}><LayoutGrid size={16}/>流道板</button>

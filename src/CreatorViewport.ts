@@ -1,13 +1,29 @@
-import {Box3, Color, DirectionalLight, Mesh, ShadowMaterial, Vector3, VSMShadowMap} from 'three'
+import {Box3, Color, DirectionalLight, MathUtils, Mesh, Quaternion, ShadowMaterial, Vector3, VSMShadowMap} from 'three'
 import {AssemblyEngine} from './assembly-engine'
 import type {AssemblyDocument} from './assembly'
 import type {Part, ViewName} from './types'
+
+type CameraFlight = {
+  started: number
+  duration: number
+  fromTarget: Vector3
+  toTarget: Vector3
+  fromDir: Vector3
+  toDir: Vector3
+  fromDist: number
+  toDist: number
+  qDelta: Quaternion
+}
 
 /** Lighting and framing for the user's preview only, outside the assembly and its exports. */
 export class CreatorViewport extends AssemblyEngine {
   private readonly light = new DirectionalLight(0xffffff, .55)
   private readonly shadow = new ShadowMaterial({opacity: .24, depthWrite: false})
   private isCar = false
+  private flight: CameraFlight | null = null
+  private readonly cancelFlight = () => {
+    this.flight = null
+  }
 
   constructor(host: HTMLDivElement) {
     super(host)
@@ -26,6 +42,8 @@ export class CreatorViewport extends AssemblyEngine {
     const original = this.ground.material
     if (!Array.isArray(original)) original.dispose()
     this.ground.material = this.shadow
+    this.renderer.domElement.addEventListener('pointerdown', this.cancelFlight, {capture: true, passive: true})
+    this.renderer.domElement.addEventListener('wheel', this.cancelFlight, {capture: true, passive: true})
   }
 
   protected override viewDirection(view: ViewName) {
@@ -33,31 +51,102 @@ export class CreatorViewport extends AssemblyEngine {
     return super.viewDirection(view)
   }
 
-  private originalColors = new Map<Color,Color>()
+  private originalColors = new Map<Color, Color>()
 
-  private restoreColors(){
-    for(const [color,original] of this.originalColors)color.copy(original)
+  private restoreColors() {
+    for (const [color, original] of this.originalColors) color.copy(original)
     this.originalColors.clear()
   }
 
-  override selectInstance(id:string|null,portId:string|null=null,additive=false,preserve=false){
+  override selectInstance(id: string | null, portId: string | null = null, additive = false, preserve = false) {
     this.restoreColors()
-    super.selectInstance(id,portId,additive,preserve)
-    if(this.selectedIds.length<2)return
-    const selected=new Set(this.selectedIds)
-    const amber=new Color(0xff912a)
-    for(const node of this.content?.children??[]){
-      const active=selected.has(node.userData.instanceId)
-      node.traverse(obj=>{
-        if(!(obj instanceof Mesh))return
-        for(const mat of Array.isArray(obj.material)?obj.material:[obj.material]){
-          if(mat.color instanceof Color&&!this.originalColors.has(mat.color)){
-            this.originalColors.set(mat.color,mat.color.clone())
-            if(active)mat.color.lerp(amber,.46)
+    super.selectInstance(id, portId, additive, preserve)
+    if (this.selectedIds.length < 2) return
+    const selected = new Set(this.selectedIds)
+    const amber = new Color(0xff912a)
+    for (const node of this.content?.children ?? []) {
+      const active = selected.has(node.userData.instanceId)
+      node.traverse(obj => {
+        if (!(obj instanceof Mesh)) return
+        for (const mat of Array.isArray(obj.material) ? obj.material : [obj.material]) {
+          if (mat.color instanceof Color && !this.originalColors.has(mat.color)) {
+            this.originalColors.set(mat.color, mat.color.clone())
+            if (active) mat.color.lerp(amber, .46)
             else mat.color.multiplyScalar(.28)
           }
         }
       })
+    }
+  }
+
+  override fit(view: ViewName = 'perspective') {
+    this.flight = null
+    super.fit(view)
+  }
+
+  fitSmooth(view: ViewName = 'perspective', duration = 420) {
+    if (!this.content || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      this.fit(view)
+      return
+    }
+    const fromPos = this.camera.position.clone()
+    const fromTarget = this.controls.target.clone()
+    this.flight = null
+    super.fit(view)
+    const toPos = this.camera.position.clone()
+    const toTarget = this.controls.target.clone()
+
+    if (fromPos.distanceTo(toPos) < 0.8 && fromTarget.distanceTo(toTarget) < 0.8) return
+
+    const fromOffset = fromPos.clone().sub(fromTarget)
+    const toOffset = toPos.clone().sub(toTarget)
+    const fromDist = Math.max(fromOffset.length(), 1)
+    const toDist = Math.max(toOffset.length(), 1)
+    const fromDir = fromOffset.divideScalar(fromDist)
+    const toDir = toOffset.divideScalar(toDist)
+    const qDelta = fromDir.dot(toDir) < -0.96
+      ? new Quaternion().setFromAxisAngle(new Vector3(0, 1, 0), Math.PI)
+      : new Quaternion().setFromUnitVectors(fromDir, toDir)
+
+    this.controls.target.copy(fromTarget)
+    this.camera.position.copy(fromPos)
+    this.controls.update()
+
+    this.flight = {
+      started: performance.now(),
+      duration,
+      fromTarget,
+      toTarget,
+      fromDir,
+      toDir,
+      fromDist,
+      toDist,
+      qDelta,
+    }
+    this.invalidate()
+  }
+
+  protected override beforeFrame(time: number) {
+    super.beforeFrame(time)
+    const f = this.flight
+    if (!f) return
+    const raw = Math.min(1, Math.max(0, (time - f.started) / f.duration))
+    const ease = 1 - Math.pow(1 - raw, 3.5)
+
+    this.controls.target.lerpVectors(f.fromTarget, f.toTarget, ease)
+    const qStep = new Quaternion().slerpQuaternions(new Quaternion(), f.qDelta, ease)
+    const dir = f.fromDir.clone().applyQuaternion(qStep)
+    if (dir.y < 0.05) dir.y = 0.05
+    dir.normalize()
+    const dist = MathUtils.lerp(f.fromDist, f.toDist, ease)
+    this.camera.position.copy(this.controls.target).addScaledVector(dir, dist)
+
+    if (raw >= 1) {
+      this.controls.target.copy(f.toTarget)
+      this.camera.position.copy(f.toTarget).addScaledVector(f.toDir, f.toDist)
+      this.flight = null
+    } else {
+      this.invalidate()
     }
   }
 
@@ -85,6 +174,10 @@ export class CreatorViewport extends AssemblyEngine {
   }
 
   override dispose() {
+    this.flight = null
+    this.restoreColors()
+    this.renderer.domElement.removeEventListener('pointerdown', this.cancelFlight, {capture: true})
+    this.renderer.domElement.removeEventListener('wheel', this.cancelFlight, {capture: true})
     this.light.dispose()
     this.shadow.dispose()
     this.ground.geometry.dispose()
