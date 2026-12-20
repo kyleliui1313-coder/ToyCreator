@@ -235,20 +235,27 @@ textarea::placeholder{color:var(--muted-ink)}
 .stage-bottom{isolation:isolate}
 .stage-bottom .stage-pill{
  position:absolute;top:0;left:0;z-index:0;pointer-events:none;
+ transform-origin:0 0;
  border-radius:8px;
  background:var(--accent-pale);
- box-shadow:inset 0 0 0 1px var(--accent-ink);
- opacity:0;visibility:hidden;will-change:transform,width,height;
- transition:opacity .16s ease;
+ box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--accent-ink) 88%,transparent);
+ opacity:0;
+ will-change:transform,opacity;
 }
-.stage-bottom .stage-pill[data-active]{opacity:1;visibility:visible}
 .stage-bottom > .button{position:relative;z-index:1}
-.stage-bottom:has(.stage-pill[data-active]) .button:is([aria-pressed=true],[aria-expanded=true]){
+.stage-bottom:has(.stage-pill) .button:is([aria-pressed=true],[aria-expanded=true]){
  background:transparent;
  box-shadow:none;
 }
-.stage-bottom:has(.stage-pill[data-active]) .button:is([aria-pressed=true],[aria-expanded=true]):hover:enabled{
+.stage-bottom:has(.stage-pill) .button:is([aria-pressed=true],[aria-expanded=true]):hover:enabled,
+.stage-bottom:has(.stage-pill) .button:is([aria-pressed=true],[aria-expanded=true]):enabled:active{
  background:transparent;
+ box-shadow:none;
+}
+.stage-bottom:has(.stage-pill) .button:not([aria-pressed=true]):not([aria-expanded=true]):enabled:active{
+ background:var(--hover);
+ color:var(--ink);
+ box-shadow:none;
 }
 
 @media (prefers-reduced-motion:no-preference){
@@ -340,8 +347,10 @@ textarea::placeholder{color:var(--muted-ink)}
 
  /* Stage bottom dock arrival & icon hover */
  .stage-bottom{animation:tc-dock-in .28s var(--tc-spring) both}
- .stage-bottom .button svg{transition:transform .18s var(--tc-spring)}
- .stage-bottom .button:enabled:hover svg{transform:scale(1.08)}
+ .stage-bottom:has(.stage-pill) .button{transition:background-color .18s ease,color .24s var(--tc-expo),transform .16s var(--tc-spring)}
+ .stage-bottom:has(.stage-pill) .button:enabled:active{transform:scale(.97)}
+ .stage-bottom .button svg{transition:transform .2s var(--tc-spring)}
+ .stage-bottom .button:enabled:hover svg{transform:scale(1.07)}
 
  /* BOM right slide-in drawer */
  .bom{animation:tc-bom-in .24s var(--tc-expo) both}
