@@ -1,5 +1,5 @@
 import {videoTiming} from './motion'
-import {useEffect,useMemo,useRef,useState} from 'react';
+import {useCallback,useEffect,useMemo,useRef,useState,type MouseEvent as ReactMouseEvent,type PointerEvent as ReactPointerEvent} from 'react';
 import {
   Box,Database,Download,Film,LoaderCircle,Pause,Play,RotateCcw,SkipBack,SkipForward,Square,Trash2,X,
 } from 'lucide-react';
@@ -70,8 +70,86 @@ export default function TutorialVideo({
   });
   const [notice,setNotice]=useState('');
   const [error,setError]=useState('');
+  const [offset,setOffset]=useState({x:0,y:0});
+  const [dragging,setDragging]=useState(false);
+  const offsetRef=useRef(offset);
+  offsetRef.current=offset;
+  const shellRef=useRef<HTMLDivElement>(null);
+  const headerRef=useRef<HTMLElement>(null);
+  const dragRef=useRef<{
+    pointerId:number;startX:number;startY:number;baseX:number;baseY:number;
+    minX:number;maxX:number;minY:number;maxY:number;
+  }|null>(null);
   const canvasRef=useRef<HTMLCanvasElement>(null);
   const stageRef=useRef<ReturnType<typeof mountTutorialVideoStage>|null>(null);
+
+  const dragBounds=useCallback((cur:{x:number;y:number})=>{
+    const shell=shellRef.current;
+    if(!shell)return null;
+    const rect=shell.getBoundingClientRect();
+    const headerH=headerRef.current?.getBoundingClientRect().height??56;
+    const baseLeft=rect.left-cur.x;
+    const baseTop=rect.top-cur.y;
+    const keepX=Math.min(180,Math.max(80,rect.width*0.35));
+    const minX=keepX-rect.width-baseLeft;
+    const maxX=window.innerWidth-keepX-baseLeft;
+    const minY=8-baseTop;
+    const maxY=Math.max(minY,window.innerHeight-headerH-8-baseTop);
+    return {minX,maxX,minY,maxY};
+  },[]);
+
+  useEffect(()=>{
+    if(!onClose)return;
+    const onResize=()=>{
+      const cur=offsetRef.current;
+      if(!cur.x&&!cur.y)return;
+      const b=dragBounds(cur);
+      if(!b)return;
+      const nx=Math.min(Math.max(cur.x,b.minX),b.maxX);
+      const ny=Math.min(Math.max(cur.y,b.minY),b.maxY);
+      if(nx!==cur.x||ny!==cur.y)setOffset({x:nx,y:ny});
+    };
+    window.addEventListener('resize',onResize);
+    return()=>window.removeEventListener('resize',onResize);
+  },[onClose,dragBounds]);
+
+  function onHeaderPointerDown(e:ReactPointerEvent<HTMLElement>){
+    if(!onClose||e.button!==0)return;
+    const target=e.target as HTMLElement|null;
+    if(target?.closest('button,select,input,textarea,a,[role=button]'))return;
+    const cur=offsetRef.current;
+    const b=dragBounds(cur);
+    if(!b)return;
+    e.preventDefault();
+    e.currentTarget.setPointerCapture(e.pointerId);
+    dragRef.current={pointerId:e.pointerId,startX:e.clientX,startY:e.clientY,baseX:cur.x,baseY:cur.y,...b};
+    setDragging(true);
+  }
+
+  function onHeaderPointerMove(e:ReactPointerEvent<HTMLElement>){
+    const d=dragRef.current;
+    if(!d||d.pointerId!==e.pointerId)return;
+    const x=Math.min(Math.max(d.baseX+(e.clientX-d.startX),d.minX),d.maxX);
+    const y=Math.min(Math.max(d.baseY+(e.clientY-d.startY),d.minY),d.maxY);
+    setOffset({x,y});
+  }
+
+  function endDrag(e:ReactPointerEvent<HTMLElement>){
+    const d=dragRef.current;
+    if(!d||d.pointerId!==e.pointerId)return;
+    dragRef.current=null;
+    if(e.currentTarget.hasPointerCapture(e.pointerId)){
+      e.currentTarget.releasePointerCapture(e.pointerId);
+    }
+    setDragging(false);
+  }
+
+  function onHeaderDoubleClick(e:ReactMouseEvent<HTMLElement>){
+    if(!onClose)return;
+    const target=e.target as HTMLElement|null;
+    if(target?.closest('button,select,input,textarea,a,[role=button]'))return;
+    setOffset({x:0,y:0});
+  }
 
   useEffect(()=>subscribeTutorialVideoCache(()=>setCacheRevision(n=>n+1)),[]);
 
@@ -211,8 +289,17 @@ export default function TutorialVideo({
     return()=>window.removeEventListener('keydown',escape);
   },[onClose,liveActive,playback.phase,playback.recording]);
   const busy=!liveActive||playback.phase!=='ready'||playback.recording;
-  const content=<div className={'tutorial-video-shell'+(onClose?' is-modal':'')}>
-    <header className="tutorial-video-header">
+  const content=<div ref={shellRef}
+    className={'tutorial-video-shell'+(onClose?' is-modal':'')+(dragging?' is-dragging':'')}
+    style={onClose&&(offset.x||offset.y)?{transform:`translate3d(${offset.x}px, ${offset.y}px, 0)`}:undefined}>
+    <header ref={headerRef}
+      className={'tutorial-video-header'+(onClose?' is-draggable':'')}
+      title={onClose?'按住拖动窗口位置，双击居中':undefined}
+      onPointerDown={onHeaderPointerDown}
+      onPointerMove={onHeaderPointerMove}
+      onPointerUp={endDrag}
+      onPointerCancel={endDrag}
+      onDoubleClick={onHeaderDoubleClick}>
       <div className="tutorial-video-title">
         <Film size={20}/>
         <div>
