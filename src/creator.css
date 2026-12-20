@@ -202,3 +202,217 @@ textarea::placeholder{color:var(--muted-ink)}
 .select-rect{position:fixed;z-index:100;pointer-events:none;border:1px solid #ff923f;background:#ff923f26}
 .region-preview strong{padding:0 10px;font-size:13px;white-space:nowrap}
 .region-preview .button.primary{background:var(--accent-fill);color:white}
+
+/* --- Lively TC Micro-Interactions & Frosted Stage HUD --- */
+.workbench-ui{
+ --tc-spring:cubic-bezier(.22,1.18,.36,1);
+ --tc-snap:cubic-bezier(.34,1.38,.64,1);
+ --tc-expo:cubic-bezier(.16,1,.3,1);
+}
+
+/* Smoked matte frosted glass for stage HUD & BOM drawer */
+.camera,.stage-bottom{
+ background:color-mix(in srgb,var(--surface) 84%,transparent);
+ backdrop-filter:blur(14px) saturate(116%);
+ -webkit-backdrop-filter:blur(14px) saturate(116%);
+}
+[data-theme=dark] .camera,[data-theme=dark] .stage-bottom{
+ background:color-mix(in srgb,var(--surface) 78%,transparent);
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 10px 28px rgba(0,0,0,.32);
+}
+.bom{
+ background:color-mix(in srgb,var(--paper) 92%,transparent);
+ backdrop-filter:blur(16px) saturate(112%);
+ -webkit-backdrop-filter:blur(16px) saturate(112%);
+ box-shadow:-8px 0 28px rgba(24,28,36,.09);
+}
+[data-theme=dark] .bom{
+ background:color-mix(in srgb,var(--paper) 88%,transparent);
+ box-shadow:-10px 0 34px rgba(0,0,0,.38);
+}
+
+/* Gliding active highlight pill inside .stage-bottom */
+.stage-bottom{isolation:isolate}
+.stage-bottom .stage-pill{
+ position:absolute;top:0;left:0;z-index:0;pointer-events:none;
+ border-radius:8px;
+ background:var(--accent-pale);
+ box-shadow:inset 0 0 0 1px var(--accent-ink);
+ opacity:0;visibility:hidden;will-change:transform,width,height;
+ transition:opacity .16s ease;
+}
+.stage-bottom .stage-pill[data-active]{opacity:1;visibility:visible}
+.stage-bottom > .button{position:relative;z-index:1}
+.stage-bottom:has(.stage-pill[data-active]) .button:is([aria-pressed=true],[aria-expanded=true]){
+ background:transparent;
+ box-shadow:none;
+}
+.stage-bottom:has(.stage-pill[data-active]) .button:is([aria-pressed=true],[aria-expanded=true]):hover:enabled{
+ background:transparent;
+}
+
+@media (prefers-reduced-motion:no-preference){
+ /* Header tactile press & icon polish */
+ html:not(.theme-revealing) .workbench-header .button,
+ html:not(.theme-revealing) .workbench-header .theme-toggle,
+ html:not(.theme-revealing) .camera .button,
+ html:not(.theme-revealing) .mode-info{
+  transition:background-color .15s,color .15s,border-color .15s,box-shadow .16s,transform .16s var(--tc-spring);
+ }
+ html:not(.theme-revealing) .workbench-header .button:enabled:active,
+ html:not(.theme-revealing) .workbench-header .theme-toggle:active,
+ html:not(.theme-revealing) .camera .button:enabled:active,
+ html:not(.theme-revealing) .mode-info:active{
+  transform:scale(.95);
+ }
+ .workbench-header .theme-toggle svg{transition:transform .22s var(--tc-spring)}
+ .workbench-header .theme-toggle:hover svg{transform:rotate(-16deg) scale(1.08)}
+ .workbench-header .theme-toggle:active svg{transform:rotate(-28deg) scale(.88)}
+ .workbench-header .save-btn[data-saved=true] svg{animation:tc-check-pop .28s var(--tc-snap) both}
+
+ /* Mode info popover smooth open/close */
+ .mode-info svg{transition:transform .2s var(--tc-spring)}
+ .brief-head:has(#mode-details:popover-open) .mode-info svg{transform:rotate(180deg)}
+ #mode-details{
+  opacity:0;transform:translateY(-6px) scale(.97);
+  transition:opacity .18s ease,transform .22s var(--tc-spring),display .18s allow-discrete,overlay .18s allow-discrete;
+ }
+ #mode-details:popover-open{opacity:1;transform:translateY(0) scale(1)}
+ @starting-style{
+  #mode-details:popover-open{opacity:0;transform:translateY(-6px) scale(.97)}
+ }
+
+ /* F1-R example card gentle lift, cover zoom & diagonal arrow nudge */
+ nav .f1-example{
+  transition:transform .2s var(--tc-spring),box-shadow .22s ease,border-color .16s ease,background-color .16s ease;
+ }
+ nav .f1-example:enabled:hover{
+  transform:translateY(-2px);
+  border-color:color-mix(in srgb,var(--accent-fill) 38%,var(--line));
+  box-shadow:0 8px 22px rgba(24,28,36,.11),0 2px 5px rgba(24,28,36,.06);
+ }
+ [data-theme=dark] nav .f1-example:enabled:hover{
+  box-shadow:0 10px 26px rgba(0,0,0,.38);
+ }
+ nav .f1-example:enabled:active{transform:translateY(0) scale(.985)}
+ .f1-example img{transition:transform .26s var(--tc-expo)}
+ nav .f1-example:enabled:hover img{transform:scale(1.06)}
+ .f1-example svg{transition:transform .22s var(--tc-spring),color .16s ease}
+ nav .f1-example:enabled:hover svg{transform:translate(2.5px,-2.5px);color:var(--accent-ink)}
+
+ /* Conversation entries slide gently upward */
+ .conversation article{animation:tc-entry-in .25s var(--tc-expo) both}
+ .conversation article span svg{animation:tc-check-pop .28s var(--tc-snap) .06s both}
+
+ /* Color palette swatches tactile bounce & selection pop */
+ .paints h2 .paint-title,.paints h2 small{animation:tc-fade-up-xs .2s var(--tc-expo) both}
+ .paints button{
+  transition:transform .2s var(--tc-snap),box-shadow .18s ease,background-color .15s ease;
+ }
+ .paints button:enabled:hover{transform:scale(1.14)}
+ .paints button:enabled:active{transform:scale(.91)}
+ .paints button span{transition:transform .2s var(--tc-spring),box-shadow .18s ease}
+ .paints button span svg{animation:tc-check-pop .26s var(--tc-snap) both}
+
+ /* Local edit target bar, attached photo & alerts smooth arrival */
+ .region-actions,.region-hint,.edit-target,.attached{animation:tc-slide-in .2s var(--tc-spring) both}
+ .brief [role=alert]{animation:tc-slide-in .2s var(--tc-expo) both}
+ .brief .actions .button:not(.primary){
+  transition:background-color .15s,color .15s,transform .16s var(--tc-spring);
+ }
+ .brief .actions .button:not(.primary):enabled:active{transform:scale(.94)}
+ .brief .send:enabled:hover svg{transform:translateY(-1.5px)}
+ .brief .send svg{transition:transform .18s var(--tc-spring)}
+
+ /* Stage model info & validation checkmark */
+ .model-info b{animation:tc-fade-up-xs .24s var(--tc-expo) both}
+ .model-info small{animation:tc-fade-up-xs .22s var(--tc-expo) both}
+ .model-info small.is-ready svg{animation:tc-check-pop .3s var(--tc-snap) both}
+
+ /* Camera HUD icon nudges (undo / redo / focus) */
+ .camera button svg{transition:transform .18s var(--tc-spring)}
+ .camera .cam-undo:enabled:hover svg{transform:rotate(-14deg)}
+ .camera .cam-redo:enabled:hover svg{transform:rotate(14deg)}
+ .camera .cam-fit:enabled:hover svg{transform:scale(1.1)}
+ .camera .cam-pulse-undo{animation:tc-undo-kick .34s var(--tc-spring)}
+ .camera .cam-pulse-redo{animation:tc-redo-kick .34s var(--tc-spring)}
+ .camera .cam-pulse-fit{animation:tc-focus-pulse .38s var(--tc-spring)}
+
+ /* Stage bottom dock arrival & icon hover */
+ .stage-bottom{animation:tc-dock-in .28s var(--tc-spring) both}
+ .stage-bottom .button svg{transition:transform .18s var(--tc-spring)}
+ .stage-bottom .button:enabled:hover svg{transform:scale(1.08)}
+
+ /* BOM right slide-in drawer */
+ .bom{animation:tc-bom-in .24s var(--tc-expo) both}
+ .bom > div{transition:background-color .14s ease}
+ .bom > div:not(:first-child){
+  padding-inline:8px;border-radius:7px;
+ }
+ .bom > div:not(:first-child):hover{background:color-mix(in srgb,var(--hover) 62%,transparent)}
+
+ /* Projects gallery shade & modal dialogs */
+ .shade,.modal-backdrop{
+  backdrop-filter:blur(6px);
+  -webkit-backdrop-filter:blur(6px);
+  animation:tc-backdrop-in .18s ease-out both;
+ }
+ .gallery,.modal.sprue-dialog{animation:tc-dialog-spring .24s var(--tc-spring) both}
+ .gallery > button{
+  padding:12px 10px;border-radius:9px;
+  transition:background-color .15s ease,transform .16s var(--tc-spring);
+ }
+ .gallery > button:hover{background:var(--hover)}
+ .gallery > button:active{transform:scale(.988)}
+ .gallery > button img{border-radius:6px;transition:transform .24s var(--tc-expo)}
+ .gallery > button:hover img{transform:scale(1.05)}
+}
+
+@keyframes tc-check-pop{
+ 0%{opacity:0;transform:scale(.4) rotate(-18deg)}
+ 100%{opacity:1;transform:scale(1) rotate(0)}
+}
+@keyframes tc-fade-up-xs{
+ from{opacity:0;transform:translateY(4px)}
+ to{opacity:1;transform:translateY(0)}
+}
+@keyframes tc-entry-in{
+ from{opacity:0;transform:translateY(10px) scale(.985)}
+ to{opacity:1;transform:translateY(0) scale(1)}
+}
+@keyframes tc-slide-in{
+ from{opacity:0;transform:translateY(-6px) scale(.98)}
+ to{opacity:1;transform:translateY(0) scale(1)}
+}
+@keyframes tc-dock-in{
+ from{opacity:0;transform:translate(-50%,12px) scale(.96)}
+ to{opacity:1;transform:translate(-50%,0) scale(1)}
+}
+@keyframes tc-bom-in{
+ from{opacity:0;transform:translateX(26px)}
+ to{opacity:1;transform:translateX(0)}
+}
+@keyframes tc-backdrop-in{
+ from{opacity:0}
+ to{opacity:1}
+}
+@keyframes tc-dialog-spring{
+ from{opacity:0;transform:translateY(10px) scale(.955)}
+ to{opacity:1;transform:translateY(0) scale(1)}
+}
+@keyframes tc-undo-kick{
+ 0%{transform:rotate(0)}
+ 42%{transform:rotate(-26deg) scale(.94)}
+ 100%{transform:rotate(0)}
+}
+@keyframes tc-redo-kick{
+ 0%{transform:rotate(0)}
+ 42%{transform:rotate(26deg) scale(.94)}
+ 100%{transform:rotate(0)}
+}
+@keyframes tc-focus-pulse{
+ 0%{transform:scale(1)}
+ 38%{transform:scale(.76)}
+ 76%{transform:scale(1.12)}
+ 100%{transform:scale(1)}
+}
