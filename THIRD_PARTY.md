@@ -4,7 +4,7 @@ Copyright © 2026 kyleliui1313-coder · [ToyCreator](https://github.com/kyleliui
 
 ## 自有内容
 
-- 程序代码、构建脚本和随程序分发的自有界面资源按 [GNU GPL 第 3 版](LICENSE)（GPL-3.0-only）提供，不附带任何担保。完整对应源码见 [v0.2.3](https://github.com/kyleliui1313-coder/ToyCreator/tree/v0.2.3)。
+- 程序代码、构建脚本和随程序分发的自有界面资源按 [GNU GPL 第 3 版](LICENSE)（GPL-3.0-only）提供，不附带任何担保。完整对应源码见 [v0.2.4](https://github.com/kyleliui1313-coder/ToyCreator/tree/v0.2.4)。
 - TCX F1-R 的自有零件网格、预览图、装配设计，原创摩托车装配设计以及自研打印件（40490、41239 替代梁）采用 [CC BY-SA 4.0](LICENSE-MODELS.txt)。代码中的原创造型数据同样适用。示例署名为“ToyCreator 原创模型 © 2026 kyleliui1313-coder，[项目来源](https://github.com/kyleliui1313-coder/ToyCreator)，[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)”。如有修改，请注明改动，分享改编作品时遵循相同或兼容许可。
 - 以上许可不授予商标权，也不表示项目方为衍生产品背书。下列第三方内容保留各自的许可和署名。
 
