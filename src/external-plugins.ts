@@ -10,8 +10,11 @@ export type ExternalPlugin = {
   sourceRef: string;
   homepage?: string;
   entry?: string;
-  action?: 'tutorial'|'sprue';
+  action?: 'tutorial'|'sprue'|'creator-model';
   prompt?: string;
+  downloadUrl?: string;
+  endpoint?: string;
+  modelFile?: string;
   enabled: boolean;
   installedAt: number;
 };
@@ -108,8 +111,11 @@ export function normalizeManifest(
     sourceRef: fallback.sourceRef,
     homepage,
     entry,
-    action:raw.action==='tutorial'||raw.action==='sprue'?raw.action:undefined,
+    action:raw.action==='tutorial'||raw.action==='sprue'||raw.action==='creator-model'?raw.action:undefined,
     prompt:typeof raw.prompt==='string'?raw.prompt.trim().slice(0,1200):undefined,
+    downloadUrl:typeof raw.downloadUrl==='string'&&raw.downloadUrl.trim()?raw.downloadUrl.trim():undefined,
+    endpoint:typeof raw.endpoint==='string'&&raw.endpoint.trim()?raw.endpoint.trim():undefined,
+    modelFile:typeof raw.modelFile==='string'&&raw.modelFile.trim()?raw.modelFile.trim():undefined,
     enabled:true,
     installedAt: Date.now(),
   };

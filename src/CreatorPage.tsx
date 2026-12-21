@@ -1,7 +1,7 @@
 import {version} from '../package.json'
 import {lazy,Suspense,useEffect,useRef,useState} from 'react'
 import {ArrowUp,ArrowUpRight,Boxes,Check,CheckCircle2,ChevronDown,Film,Focus,FolderOpen,
- ImagePlus,LayoutGrid,List,LoaderCircle,MousePointer2,Puzzle,Redo2,Save,Undo2,X} from 'lucide-react'
+ ImagePlus,LayoutGrid,Layers2,List,LoaderCircle,MousePointer2,Puzzle,Redo2,Save,Sparkles,Undo2,X} from 'lucide-react'
 import Plugins from './Plugins'
 import StagePill from './StagePill'
 import DesktopWindowControls from './DesktopWindowControls'
@@ -18,6 +18,7 @@ import './creator.css'
 
 const Sprue=lazy(()=>import('./sprue/SprueDialog'))
 const Video=lazy(()=>import('./tutorial-video/TutorialVideo'))
+const CreatorModelPanel=lazy(()=>import('./CreatorModelPanel'))
 type Result={doc:AssemblyDocument,plan:Plan,text:string,limited:boolean}
 async function photo(file:File){
  if(file.size>10000000)throw Error('请选择 10 MB 以内的图片')
@@ -46,9 +47,11 @@ export default function Creator({onReady}:{onReady:(failed?:boolean)=>void}){
  const [result,setResult]=useState<Result>(),[history,setHistory]=useState<Result[]>([])
  const [status,setStatus]=useState('正在加载零件…'),[error,setError]=useState(''),[list,setList]=useState(false)
  const [saving,setSaving]=useState(false),[saved,setSaved]=useState('')
+ const [outlined,setOutlined]=useState(true)
  const [camPulse,setCamPulse]=useState({undo:0,redo:0,fit:0})
  const job=useRef<AbortController|null>(null),intent=useRef<Plan|undefined>(undefined)
- const [tool,setTool]=useState<'sprue'|'tutorial'|'plugins'>()
+ const [tool,setTool]=useState<'sprue'|'tutorial'|'plugins'|'creator-model'>()
+ const [activeModelPlugin,setActiveModelPlugin]=useState<import('./external-plugins').ExternalPlugin>()
  const close=()=>setTool(undefined)
  const pending=useRef('')
  const [selection,setSelection]=useState<string[]>([])
@@ -301,6 +304,26 @@ export default function Creator({onReady}:{onReady:(failed?:boolean)=>void}){
   setProjects(undefined)
   void generate(names.f1r,catalog,false,true)
  }
+ async function loadExternalDoc(doc:AssemblyDocument,label:string,primaryColor?:string){
+  const viewer=engine.current
+  if(!viewer||!catalog.length)return
+  job.current?.abort()
+  selectTarget(null);setList(false);setError('');setStatus('正在载入并校验模型…')
+  try{
+   if(!await viewer.sync(doc,catalog))return
+   viewer.fitSmooth()
+   const {issues}=await validateForSave(doc)
+   if(issues.length)throw Error(issues.slice(0,3).map(i=>i.message).join('，'))
+   const nextPlan:Plan={kind:'custom',color:primaryColor||'#ff7919'}
+   intent.current=nextPlan
+   setLimited(false)
+   remember({doc,plan:nextPlan,limited:false,text:label})
+  }catch(e){
+   setError(e instanceof Error?e.message:'模型载入失败')
+   if(result)await viewer.sync(result.doc,catalog)
+   throw e
+  }finally{setStatus('')}
+ }
  const done=result&&saved===result.doc.id
  useEffect(()=>{
   function onKey(e:KeyboardEvent){
@@ -330,6 +353,7 @@ export default function Creator({onReady}:{onReady:(failed?:boolean)=>void}){
   <header className="workbench-header" data-tauri-drag-region>
    <span className="workbench-wordmark" data-tauri-drag-region>ToyCreator <small className="tc-version">{version}</small></span>
    <button className="button" disabled={busy} onClick={()=>void listProjects().then(setProjects).catch(e=>setError(e.message))}><FolderOpen size={16}/>我的作品</button>
+   <button className="button" aria-label="AI 造车" title="内置离线 AI 造车（Creator 1）" disabled={busy||!catalog.length} onClick={()=>{selectTarget(null);setList(false);setActiveModelPlugin(undefined);setTool('creator-model')}}><Sparkles size={16}/>AI 造车</button>
    <span className="project" data-tauri-drag-region/>
    <button className="button" aria-label="插件" title="插件" disabled={busy} onClick={()=>setTool('plugins')}><Puzzle size={16}/>插件</button>
    <ThemeToggle theme={theme} onToggle={toggleTheme}/>
@@ -396,6 +420,7 @@ export default function Creator({onReady}:{onReady:(failed?:boolean)=>void}){
     <div className="camera" role="group" aria-label="画布操作">
      <button className="button cam-undo" title="撤销 (Ctrl+Z)" aria-label="撤销" disabled={!history.length||busy} onClick={()=>{setCamPulse(c=>({...c,undo:c.undo+1}));void stepHistory()}}><Undo2 key={camPulse.undo} className={camPulse.undo?'cam-pulse-undo':undefined} size={18}/></button>
      <button className="button cam-redo" title="重做 (Ctrl+Y)" aria-label="重做" disabled={!future.length||busy} onClick={()=>{setCamPulse(c=>({...c,redo:c.redo+1}));void stepHistory(true)}}><Redo2 key={camPulse.redo} className={camPulse.redo?'cam-pulse-redo':undefined} size={18}/></button>
+     <button className="button cam-outline" aria-label="零件描边" title={outlined?'关闭零件描边':'开启零件描边'} aria-pressed={outlined} onClick={()=>{engine.current?.setOutlines(!outlined);setOutlined(!outlined)}}><Layers2 size={18}/></button>
      <button className="button cam-fit" title="居中" aria-label="居中" onClick={()=>{setCamPulse(c=>({...c,fit:c.fit+1}));engine.current?.fitSmooth()}}><Focus key={camPulse.fit} className={camPulse.fit?'cam-pulse-fit':undefined} size={18}/></button>
     </div>
     {preview&&<div className="stage-bottom region-preview" role="group" aria-label="选区预览">
@@ -424,9 +449,13 @@ export default function Creator({onReady}:{onReady:(failed?:boolean)=>void}){
    {projects.map(p=><button key={p.id} onClick={()=>void openProject(p.draft)}><img src={p.thumbnail} alt=""/>{p.draft.name}<small>{p.draft.instances.length} 件</small></button>)}
   </section></div>}
   {tool==='plugins'&&<Plugins close={close} use={item=>{
-   if(item.action)openTool(item.action)
+   if(item.action==='creator-model'){setActiveModelPlugin(item);selectTarget(null);setList(false);setTool('creator-model')}
+   else if(item.action)openTool(item.action)
    else if(item.prompt){setText(item.prompt);close();requestAnimationFrame(()=>document.querySelector('textarea')?.focus())}
   }}/>}
+  {tool==='creator-model'&&<Suspense fallback={<div className="shade" role="status">加载中…</div>}>
+   <CreatorModelPanel plugin={activeModelPlugin} catalog={catalog} onClose={close} onApplyDoc={loadExternalDoc}/>
+  </Suspense>}
   {result&&<Suspense fallback={<div className="shade" role="status">加载中…</div>}>
    {tool==='sprue'&&<Sprue document={result.doc} parts={catalog} selectedIds={[]} onClose={close}/>}
    {tool==='tutorial'&&<Video catalog={catalog} document={result.doc} onClose={close}/>}

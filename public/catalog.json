@@ -1,1 +1,6439 @@
-[{"id":"32523","name":"3 孔梁","subtitle":"3L · 厚梁","category":"梁","color":"#a7adb5","description":"Technic Beam  3","author":"Tim Gould [timgould]","license":"Licensed under CC BY 4.0 : see CAreadme.txt","source":"https://library.ldraw.org/library/official/parts/32523.dat","model":"/models/parts/32523.mpd","sourceType":"ldraw","dependencies":24,"collection":"starter","origin":"official","usedIn":["42036-1","42063-1","42107-1","10269-1","42058-1"],"aliases":["42036-1","Street Motorcycle","街头摩托车","42063-1","BMW","宝马","R 1200 GS","42107-1","Ducati","杜卡迪","Panigale","10269-1","Harley","哈雷","Fat Boy","42058-1","Stunt Bike","特技摩托"],"modelReferences":["32523.dat"],"code":"TCX-BM-03"},{"id":"32524","name":"7 孔梁","subtitle":"7L · 厚梁","category":"梁","color":"#a7adb5","description":"Technic Beam  7","author":"Philippe Hurbain [Philo]","license":"Licensed under CC BY 4.0 : see CAreadme.txt","source":"https://library.ldraw.org/library/official/parts/32524.dat","model":"/models/parts/32524.mpd","sourceType":"ldraw","dependencies":22,"collection":"starter","origin":"official","usedIn":["42036-1","42063-1","42107-1","10269-1","42058-1"],"aliases":["42036-1","Street Motorcycle","街头摩托车","42063-1","BMW","宝马","R 1200 GS","42107-1","Ducati","杜卡迪","Panigale","10269-1","Harley","哈雷","Fat Boy","42058-1","Stunt Bike","特技摩托"],"modelReferences":["32524.dat"],"code":"TCX-BM-07"},{"id":"32525","name":"11 孔梁","subtitle":"11L · 厚梁","category":"梁","color":"#343a40","description":"Technic Beam 11","author":"Philippe Hurbain [Philo]","license":"Licensed under CC BY 4.0 : see CAreadme.txt","source":"https://library.ldraw.org/library/official/parts/32525.dat","model":"/models/parts/32525.mpd","sourceType":"ldraw","dependencies":22,"collection":"starter","origin":"official","usedIn":["42036-1","42107-1"],"aliases":["64290","42036-1","Street Motorcycle","街头摩托车","42107-1","Ducati","杜卡迪","Panigale"],"modelReferences":["64290.dat","32525.dat"],"code":"TCX-BM-11"},{"id":"2780","name":"摩擦连接销","subtitle":"2L · 带摩擦","category":"销轴","color":"#242a31","description":"Technic Pin with Friction and Slots","author":"Guy Vivan [guyvivan]","license":"Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt","source":"https://library.ldraw.org/library/official/parts/2780.dat","model":"/models/parts/2780.mpd","sourceType":"ldraw","dependencies":14,"collection":"starter","origin":"official","usedIn":["42036-1","42063-1","42107-1","10269-1","42058-1","8208-1","8826-1","8838-1"],"aliases":["42036-1","Street Motorcycle","街头摩托车","42063-1","BMW","宝马","R 1200 GS","42107-1","Ducati","杜卡迪","Panigale","10269-1","Harley","哈雷","Fat Boy","42058-1","Stunt Bike","特技摩托","8208-1","Custom Cruiser","巡航摩托","8826-1","ATX Sport Cycle","运动摩托","8838-1","Shock Cycle","避震摩托"],"modelReferences":["2780.dat"],"code":"TCX-PN-2L"},{"id":"3706","name":"6L 十字轴","subtitle":"6L · 传动轴","category":"销轴","color":"#242a31","description":"Technic Axle  6","author":"James Jessiman","license":"Licensed under CC BY 4.0 : see CAreadme.txt","source":"https://library.ldraw.org/library/official/parts/3706.dat","model":"/models/parts/3706.mpd","sourceType":"ldraw","dependencies":4,"collection":"starter","origin":"official","usedIn":["42063-1","42107-1","10269-1","8208-1","8826-1","8838-1"],"aliases":["42063-1","BMW","宝马","R 1200 GS","42107-1","Ducati","杜卡迪","Panigale","10269-1","Harley","哈雷","Fat Boy","8208-1","Custom Cruiser","巡航摩托","8826-1","ATX Sport Cycle","运动摩托","8838-1","Shock Cycle","避震摩托"],"modelReferences":["3706.dat"],"code":"TCX-AX-6L"},{"id":"3713","name":"双法兰轴套","subtitle":"轴向定位","category":"销轴","color":"#a7adb5","description":"Technic Bush with Two Flanges","author":"James Jessiman","license":"Licensed under CC BY 4.0 : see CAreadme.txt","source":"https://library.ldraw.org/library/official/parts/3713.dat","model":"/models/parts/3713.mpd","sourceType":"ldraw","dependencies":23,"collection":"starter","origin":"official","usedIn":["42036-1","42063-1","42107-1","10269-1","42058-1","8208-1","8826-1","8838-1"],"aliases":["6590","42036-1","Street Motorcycle","街头摩托车","42063-1","BMW","宝马","R 1200 GS","42107-1","Ducati","杜卡迪","Panigale","10269-1","Harley","哈雷","Fat Boy","42058-1","Stunt Bike","特技摩托","8208-1","Custom Cruiser","巡航摩托","8826-1","ATX Sport Cycle","运动摩托","8838-1","Shock Cycle","避震摩托"],"modelReferences":["6590.dat","3713.dat"],"code":"TCX-BS-1L"},{"id":"2903c02","name":"赛车组合轮","subtitle":"轮毂 + 赛车轮胎","category":"车轮","color":"#b7bcc2","description":"Wheel Rim 14 x 62 Motorcycle with Tyre 14 / 66 x 61 Z Racing","author":"Rene Rechthaler [Blechtaler]","license":"Licensed under CC BY 4.0 : see CAreadme.txt","source":"https://library.ldraw.org/library/official/parts/2903c02.dat","model":"/models/parts/2903c02.mpd","sourceType":"ldraw","dependencies":52,"collection":"starter","origin":"official","usedIn":[],"aliases":[],"modelReferences":[],"code":"TCX-WH-102"},{"id":"32316","name":"5 孔梁","subtitle":"梁 · 本车使用","category":"梁","color":"#a7adb5","description":"Technic Beam  5","author":"Philippe Hurbain [Philo]","license":"Licensed under CC BY 4.0 : see CAreadme.txt","source":"https://library.ldraw.org/library/official/parts/32316.dat","model":"/models/parts/32316.mpd","sourceType":"ldraw","dependencies":25,"collection":"motorcycle","origin":"official","usedIn":["42036-1","42063-1","42107-1","10269-1"],"aliases":["42036-1","Street Motorcycle","街头摩托车","42063-1","BMW","宝马","R 1200 GS","42107-1","Ducati","杜卡迪","Panigale","10269-1","Harley","哈雷","Fat Boy"],"modelReferences":["32316.dat"],"component":false,"code":"TCX-BM-05"},{"id":"32333","name":"5 × 3 带孔结构砖","subtitle":"梁 · 本车使用","category":"梁","color":"#a7adb5","description":"Technic Brick  5 x  3 x  1 with  8 Pegholes and  2 Studs","author":"Marc Klein [marckl]","license":"Licensed under CC BY 4.0 : see CAreadme.txt","source":"https://library.ldraw.org/library/official/parts/32333.dat","model":"/models/parts/32333.mpd","sourceType":"ldraw","dependencies":31,"collection":"motorcycle","origin":"official","usedIn":["42036-1","42107-1"],"aliases":["42036-1","Street Motorcycle","街头摩托车","42107-1","Ducati","杜卡迪","Panigale"],"modelReferences":["32333.dat"],"component":false,"code":"TCX-BM-107"},{"id":"41239","name":"13 孔梁","subtitle":"梁 · 本车使用","category":"梁","color":"#a7adb5","description":"Technic Beam 13","author":"Guy Vivan [guyvivan]","license":"Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt","source":"https://library.ldraw.org/library/official/parts/41239.dat","model":"/models/parts/41239.mpd","sourceType":"ldraw","dependencies":22,"collection":"motorcycle","origin":"official","usedIn":["42036-1","42107-1"],"aliases":["42036-1","Street Motorcycle","街头摩托车","42107-1","Ducati","杜卡迪","Panigale"],"modelReferences":["41239.dat"],"component":false,"code":"TCX-BM-13"},{"id":"43857","name":"2 孔厚梁","subtitle":"梁 · 本车使用","category":"梁","color":"#a7adb5","description":"Technic Beam  2","author":"Donald Sutter [technog]","license":"Licensed under CC BY 4.0 : see CAreadme.txt","source":"https://library.ldraw.org/library/official/parts/43857.dat","model":"/models/parts/43857.mpd","sourceType":"ldraw","dependencies":21,"collection":"motorcycle","origin":"official","usedIn":["42036-1","42107-1","10269-1"],"aliases":["42036-1","Street Motorcycle","街头摩托车","42107-1","Ducati","杜卡迪","Panigale","10269-1","Harley","哈雷","Fat Boy"],"modelReferences":["43857.dat"],"component":false,"code":"TCX-BM-02"},{"id":"44294","name":"7L 十字轴","subtitle":"销轴 · 本车使用","category":"销轴","color":"#a7adb5","description":"Technic Axle  7","author":"Magnus Forsberg [MagFors]","license":"Licensed under CC BY 4.0 : see CAreadme.txt","source":"https://library.ldraw.org/library/official/parts/44294.dat","model":"/models/parts/44294.mpd","sourceType":"ldraw","dependencies":4,"collection":"motorcycle","origin":"official","usedIn":["42036-1","42063-1","42107-1","10269-1","42058-1"],"aliases":["42036-1","Street Motorcycle","街头摩托车","42063-1","BMW","宝马","R 1200 GS","42107-1","Ducati","杜卡迪","Panigale","10269-1","Harley","哈雷","Fat Boy","42058-1","Stunt Bike","特技摩托"],"modelReferences":["44294.dat"],"component":false,"code":"TCX-AX-7L"},{"id":"87080","name":"1 号短整流罩","subtitle":"外观 · 本车使用","category":"外观","color":"#a7adb5","description":"Technic Panel Fairing Smooth #1 (Short)","author":"Philippe Hurbain [Philo]","license":"Licensed under CC BY 4.0 : see CAreadme.txt","source":"https://library.ldraw.org/library/official/parts/87080.dat","model":"/models/parts/87080.mpd","sourceType":"ldraw","dependencies":61,"collection":"motorcycle","origin":"official","usedIn":["42036-1","42063-1","42107-1"],"aliases":["42036-1","Street Motorcycle","街头摩托车","42063-1","BMW","宝马","R 1200 GS","42107-1","Ducati","杜卡迪","Panigale"],"modelReferences":["87080.dat"],"component":false,"code":"TCX-BD-110"},{"id":"40490","name":"9 孔梁","subtitle":"扩充 · 9L · 厚梁","category":"梁","color":"#a7adb5","description":"Technic Beam  9\r","author":"Ross Crawford [rosco]","license":"Licensed under CC BY 4.0 : see CAreadme.txt","source":"https://library.ldraw.org/library/official/parts/40490.dat","model":"/models/parts/40490.mpd","sourceType":"ldraw","origin":"official","dependencies":22,"usedIn":["42063-1","42107-1","10269-1","42058-1"],"aliases":["42063-1","BMW","宝马","R 1200 GS","42107-1","Ducati","杜卡迪","Panigale","10269-1","Harley","哈雷","Fat Boy","42058-1","Stunt Bike","特技摩托"],"modelReferences":["40490.dat"],"code":"TCX-BM-09"},{"id":"60485","name":"9L 十字轴","subtitle":"扩充 · 9L · 传动轴","category":"销轴","color":"#242a31","description":"Technic Axle  9\r","author":"Philippe Hurbain [Philo]","license":"Licensed under CC BY 4.0 : see CAreadme.txt","source":"https://library.ldraw.org/library/official/parts/60485.dat","model":"/models/parts/60485.mpd","sourceType":"ldraw","origin":"official","dependencies":4,"usedIn":["42063-1"],"aliases":["42063-1","BMW","宝马","R 1200 GS"],"modelReferences":["60485.dat"],"code":"TCX-AX-9L"},{"id":"32556a","name":"3L 无摩擦长销","subtitle":"扩充 · 3L · 单槽","category":"销轴","color":"#c5a67f","description":"Technic Pin Long without Friction with Single Slot\r","author":"Donald Sutter [technog]","license":"Licensed under CC BY 4.0 : see CAreadme.txt","source":"https://library.ldraw.org/library/official/parts/32556a.dat","model":"/models/parts/32556a.mpd","sourceType":"ldraw","origin":"official","dependencies":26,"usedIn":["42107-1","42058-1"],"aliases":["32556","42107-1","Ducati","杜卡迪","Panigale","42058-1","Stunt Bike","特技摩托"],"modelReferences":["32556.dat"],"code":"TCX-PN-3LF"},{"id":"tcx-std-bm-02","code":"TCX-S-BM02","name":"自研 2 孔直梁","subtitle":"自研标准件 · TCX-S-BM02","category":"梁","color":"#242930","description":"TCX 原创参数化 2 孔直梁，8 mm 模数，倒角增强结构，原生水密可打印。","author":"ToyCreator 原创自研","license":"CC BY-SA 4.0","source":"ToyCreator 自研标准件库 (tcx-std)","model":"/models/f1r/tcx-std-bm-02.glb","format":"glb","sourceType":"self","library":"tcx-std"},{"id":"tcx-std-bm-03","code":"TCX-S-BM03","name":"自研 3 孔直梁","subtitle":"自研标准件 · TCX-S-BM03","category":"梁","color":"#242930","description":"TCX 原创参数化 3 孔直梁，8 mm 模数，原生水密可打印。","author":"ToyCreator 原创自研","license":"CC BY-SA 4.0","source":"ToyCreator 自研标准件库 (tcx-std)","model":"/models/f1r/tcx-std-bm-03.glb","format":"glb","sourceType":"self","library":"tcx-std"},{"id":"tcx-std-bm-05","code":"TCX-S-BM05","name":"自研 5 孔直梁","subtitle":"自研标准件 · TCX-S-BM05","category":"梁","color":"#242930","description":"TCX 原创参数化 5 孔直梁，8 mm 模数，原生水密可打印。","author":"ToyCreator 原创自研","license":"CC BY-SA 4.0","source":"ToyCreator 自研标准件库 (tcx-std)","model":"/models/f1r/tcx-std-bm-05.glb","format":"glb","sourceType":"self","library":"tcx-std"},{"id":"tcx-std-bm-07","code":"TCX-S-BM07","name":"自研 7 孔直梁","subtitle":"自研标准件 · TCX-S-BM07","category":"梁","color":"#7c848e","description":"TCX 原创参数化 7 孔直梁，8 mm 模数，原生水密可打印。","author":"ToyCreator 原创自研","license":"CC BY-SA 4.0","source":"ToyCreator 自研标准件库 (tcx-std)","model":"/models/f1r/tcx-std-bm-07.glb","format":"glb","sourceType":"self","library":"tcx-std"},{"id":"tcx-std-bm-11","code":"TCX-S-BM11","name":"自研 11 孔直梁","subtitle":"自研标准件 · TCX-S-BM11","category":"梁","color":"#7c848e","description":"TCX 原创参数化 11 孔直梁，8 mm 模数，原生水密可打印。","author":"ToyCreator 原创自研","license":"CC BY-SA 4.0","source":"ToyCreator 自研标准件库 (tcx-std)","model":"/models/f1r/tcx-std-bm-11.glb","format":"glb","sourceType":"self","library":"tcx-std"},{"id":"tcx-std-bm-15","code":"TCX-S-BM15","name":"自研 15 孔直梁","subtitle":"自研标准件 · TCX-S-BM15","category":"梁","color":"#7c848e","description":"TCX 原创参数化 15 孔直梁，8 mm 模数，原生水密可打印。","author":"ToyCreator 原创自研","license":"CC BY-SA 4.0","source":"ToyCreator 自研标准件库 (tcx-std)","model":"/models/f1r/tcx-std-bm-15.glb","format":"glb","sourceType":"self","library":"tcx-std"},{"id":"tcx-std-pn-2l","code":"TCX-S-PN2L","name":"自研 2L 摩擦销","subtitle":"自研标准件 · TCX-S-PN2L","category":"销轴","color":"#242930","description":"TCX 原创 2L 对称中环摩擦连接销，原生水密可打印。","author":"ToyCreator 原创自研","license":"CC BY-SA 4.0","source":"ToyCreator 自研标准件库 (tcx-std)","model":"/models/f1r/tcx-std-pn-2l.glb","format":"glb","sourceType":"self","library":"tcx-std"},{"id":"tcx-std-pn-3l","code":"TCX-S-PN3L","name":"自研 3L 长摩擦销","subtitle":"自研标准件 · TCX-S-PN3L","category":"销轴","color":"#1d63b8","description":"TCX 原创 3L（1L+2L）限位环摩擦长销，原生水密可打印。","author":"ToyCreator 原创自研","license":"CC BY-SA 4.0","source":"ToyCreator 自研标准件库 (tcx-std)","model":"/models/f1r/tcx-std-pn-3l.glb","format":"glb","sourceType":"self","library":"tcx-std"},{"id":"tcx-std-pn-perp","code":"TCX-S-PNPP","name":"自研垂直孔摩擦销","subtitle":"自研标准件 · TCX-S-PNPP","category":"销轴","color":"#242930","description":"TCX 原创正交单孔摩擦连接销，原生水密可打印。","author":"ToyCreator 原创自研","license":"CC BY-SA 4.0","source":"ToyCreator 自研标准件库 (tcx-std)","model":"/models/f1r/tcx-std-pn-perp.glb","format":"glb","sourceType":"self","library":"tcx-std"},{"id":"tcx-std-ax-2l","code":"TCX-S-AX2L","name":"自研 2L 带槽十字轴","subtitle":"自研标准件 · TCX-S-AX2L","category":"销轴","color":"#c82428","description":"TCX 原创 2L 无挡环十字插轴，适合双侧外壳外部齐平锁紧。","author":"ToyCreator 原创自研","license":"CC BY-SA 4.0","source":"ToyCreator 自研标准件库 (tcx-std)","model":"/models/f1r/tcx-std-ax-2l.glb","format":"glb","sourceType":"self","library":"tcx-std"},{"id":"tcx-std-ax-6l","code":"TCX-S-AX6L","name":"自研 6L 十字轴","subtitle":"自研标准件 · TCX-S-AX6L","category":"销轴","color":"#242930","description":"TCX 原创 6L 传动十字轴，原生水密可打印。","author":"ToyCreator 原创自研","license":"CC BY-SA 4.0","source":"ToyCreator 自研标准件库 (tcx-std)","model":"/models/f1r/tcx-std-ax-6l.glb","format":"glb","sourceType":"self","library":"tcx-std"},{"id":"tcx-std-ax-14l","code":"TCX-S-AX14","name":"自研 14L 宽轮距十字轴","subtitle":"自研标准件 · TCX-S-AX14","category":"销轴","color":"#242930","description":"TCX 原创 14L 加宽轮距车桥十字轴，原生水密可打印。","author":"ToyCreator 原创自研","license":"CC BY-SA 4.0","source":"ToyCreator 自研标准件库 (tcx-std)","model":"/models/f1r/tcx-std-ax-14l.glb","format":"glb","sourceType":"self","library":"tcx-std"},{"id":"tcx-std-bs-1l","code":"TCX-S-BS1L","name":"自研 1L 双法兰轴套","subtitle":"自研标准件 · TCX-S-BS1L","category":"销轴","color":"#adb5bf","description":"TCX 原创 1L 十字轴限位套，原生水密可打印。","author":"ToyCreator 原创自研","license":"CC BY-SA 4.0","source":"ToyCreator 自研标准件库 (tcx-std)","model":"/models/f1r/tcx-std-bs-1l.glb","format":"glb","sourceType":"self","library":"tcx-std"},{"id":"tcx-std-bs-half","code":"TCX-S-BS05","name":"自研半长光面轴套","subtitle":"自研标准件 · TCX-S-BS05","category":"销轴","color":"#adb5bf","description":"TCX 原创 0.5L 精密限位轴套，原生水密可打印。","author":"ToyCreator 原创自研","license":"CC BY-SA 4.0","source":"ToyCreator 自研标准件库 (tcx-std)","model":"/models/f1r/tcx-std-bs-half.glb","format":"glb","sourceType":"self","library":"tcx-std"},{"id":"tcx-std-gr-8t","code":"TCX-S-GR08","name":"自研 8 齿直齿轮","subtitle":"自研标准件 · TCX-S-GR08","category":"齿轮","color":"#7c848e","description":"TCX 原创 8 齿动力输入直齿轮，原生水密可打印。","author":"ToyCreator 原创自研","license":"CC BY-SA 4.0","source":"ToyCreator 自研标准件库 (tcx-std)","model":"/models/f1r/tcx-std-gr-8t.glb","format":"glb","sourceType":"self","library":"tcx-std"},{"id":"tcx-std-gr-24t","code":"TCX-S-GR24","name":"自研 24 齿直齿轮","subtitle":"自研标准件 · TCX-S-GR24","category":"齿轮","color":"#7c848e","description":"TCX 原创 24 齿带减重孔从动直齿轮，原生水密可打印。","author":"ToyCreator 原创自研","license":"CC BY-SA 4.0","source":"ToyCreator 自研标准件库 (tcx-std)","model":"/models/f1r/tcx-std-gr-24t.glb","format":"glb","sourceType":"self","library":"tcx-std"},{"id":"tcx-std-wh-f1","code":"TCX-S-WH01","name":"自研 F1 十辐竞速轮毂","subtitle":"自研标准件 · TCX-S-WH01","category":"车轮","color":"#adb5bf","description":"TCX 100% 原创十辐内凹单锁止 F1 竞速轮毂，兼容 30×20 mm 赛道胎。","author":"ToyCreator 原创自研","license":"CC BY-SA 4.0","source":"ToyCreator 自研标准件库 (tcx-std)","model":"/models/f1r/tcx-std-wh-f1.glb","format":"glb","sourceType":"self","library":"tcx-std"},{"id":"tcx-std-tr-f1","code":"TCX-S-TR01","name":"自研 F1 三槽赛道宽胎","subtitle":"自研标准件 · TCX-S-TR01","category":"车轮","color":"#1b1f24","description":"TCX 100% 原创三主排水槽+胎肩细纹 F1 宽胎，匹配 TCX-S-WH01 轮毂。","author":"ToyCreator 原创自研","license":"CC BY-SA 4.0","source":"ToyCreator 自研标准件库 (tcx-std)","model":"/models/f1r/tcx-std-tr-f1.glb","format":"glb","sourceType":"self","library":"tcx-std"},{"id":"ap1-f1-front-wing","name":"F1 多层前定风翼","subtitle":"外观资源1 · 4 垂直插销孔 · 132 mm 翼展","category":"外观","color":"#c82428","description":"多层阶梯翼面配端板与导流片；底部 4 个标准 8 mm 节距垂直圆孔（±8/±24 mm），可直接替换或叠加安装于车头横梁。","author":"ToyCreator 外观资源1","license":"CC BY-SA 4.0","source":"外观资源1 · F1 方程式模块化套件","model":"/models/f1r/ap1-f1-front-wing.glb","sourceType":"appearance","library":"appearance-1","format":"glb","preserveMaterials":false},{"id":"ap1-f1-nose-cone","name":"F1 流线针形前鼻锥","subtitle":"外观资源1 · 4 侧向插销孔 · 含镜头荚","category":"外观","color":"#c82428","description":"锥形低阻 F1 车头外壳，带双侧摄像头荚与顶部导流凹槽；两侧 4 个标准圆孔（间距 8×32 mm）跨接双纵梁，前悬避让前轴与前轮。","author":"ToyCreator 外观资源1","license":"CC BY-SA 4.0","source":"外观资源1 · F1 方程式模块化套件","model":"/models/f1r/ap1-f1-nose-cone.glb","sourceType":"appearance","library":"appearance-1","format":"glb","preserveMaterials":false},{"id":"ap1-f1-sidepod-l","name":"F1 气动侧箱（左）","subtitle":"外观资源1 · 4 侧向插销孔 · 下切流线","category":"外观","color":"#c82428","description":"左侧地面效应下切 F1 侧箱，带内凹进气口、顶面散热百叶与可乐瓶尾收；内侧 4 孔（24×16 mm 矩形）四点锁紧标准纵梁。","author":"ToyCreator 外观资源1","license":"CC BY-SA 4.0","source":"外观资源1 · F1 方程式模块化套件","model":"/models/f1r/ap1-f1-sidepod-l.glb","sourceType":"appearance","library":"appearance-1","format":"glb","preserveMaterials":false},{"id":"ap1-f1-sidepod-r","name":"F1 气动侧箱（右）","subtitle":"外观资源1 · 4 侧向插销孔 · 下切流线","category":"外观","color":"#c82428","description":"右侧地面效应下切 F1 侧箱，与左侧箱完全对称，内侧 4 孔（24×16 mm 矩形）四点锁紧标准纵梁。","author":"ToyCreator 外观资源1","license":"CC BY-SA 4.0","source":"外观资源1 · F1 方程式模块化套件","model":"/models/f1r/ap1-f1-sidepod-r.glb","sourceType":"appearance","library":"appearance-1","format":"glb","preserveMaterials":false},{"id":"ap1-f1-bargeboard-l","name":"F1 破风导流翼（左）","subtitle":"外观资源1 · 2 侧向插销孔 · 三叶片","category":"外观","color":"#242930","description":"左侧三片式 F1 破风板与回旋镖上翼片，衔接前轮后方与侧箱进气口；2 个 8 mm 节距圆孔稳固接入侧梁。","author":"ToyCreator 外观资源1","license":"CC BY-SA 4.0","source":"外观资源1 · F1 方程式模块化套件","model":"/models/f1r/ap1-f1-bargeboard-l.glb","sourceType":"appearance","library":"appearance-1","format":"glb","preserveMaterials":false},{"id":"ap1-f1-bargeboard-r","name":"F1 破风导流翼（右）","subtitle":"外观资源1 · 2 侧向插销孔 · 三叶片","category":"外观","color":"#242930","description":"右侧三片式 F1 破风板与回旋镖上翼片，与左件完全对称，2 个 8 mm 节距圆孔稳固接入侧梁。","author":"ToyCreator 外观资源1","license":"CC BY-SA 4.0","source":"外观资源1 · F1 方程式模块化套件","model":"/models/f1r/ap1-f1-bargeboard-r.glb","sourceType":"appearance","library":"appearance-1","format":"glb","preserveMaterials":false},{"id":"ap1-f1-cockpit-halo","name":"F1 座舱围壳与 Halo 架","subtitle":"外观资源1 · 4 侧向插销孔 · 标志性三点防滚环","category":"外观","color":"#242930","description":"包覆式驾驶舱护围、头枕靠背与三点式 F1 Halo 座舱防护架；底部 4 孔（24×32 mm）跨接上层单体壳双纵梁。","author":"ToyCreator 外观资源1","license":"CC BY-SA 4.0","source":"外观资源1 · F1 方程式模块化套件","model":"/models/f1r/ap1-f1-cockpit-halo.glb","sourceType":"appearance","library":"appearance-1","format":"glb","preserveMaterials":false},{"id":"ap1-f1-engine-cover","name":"F1 顶置进气罩与鲨鱼鳍","subtitle":"外观资源1 · 4 侧向插销孔 · 含 T-Cam 镜头","category":"外观","color":"#c82428","description":"F1 水滴形防滚架进气道、鲨鱼鳍背翼与顶置 T-Cam 摄像机架；内部预留动力脊与防滚架横梁避让通道，4 孔（16×32 mm）稳固挂载。","author":"ToyCreator 外观资源1","license":"CC BY-SA 4.0","source":"外观资源1 · F1 方程式模块化套件","model":"/models/f1r/ap1-f1-engine-cover.glb","sourceType":"appearance","library":"appearance-1","format":"glb","preserveMaterials":false},{"id":"ap1-f1-rear-wing","name":"F1 双层高下压力尾翼","subtitle":"外观资源1 · 4 垂直插销孔 · DRS 副翼与端板","category":"外观","color":"#242930","description":"天鹅颈双支柱、勺形主翼、大攻角 DRS 上翼片与镂空散热端板；底部 4 个标准垂直圆孔（±8/±24 mm），可直接替换或叠加于尾翼梁。","author":"ToyCreator 外观资源1","license":"CC BY-SA 4.0","source":"外观资源1 · F1 方程式模块化套件","model":"/models/f1r/ap1-f1-rear-wing.glb","sourceType":"appearance","library":"appearance-1","format":"glb","preserveMaterials":false},{"id":"ap1-f1-rear-diffuser","name":"F1 尾部扩散器与雨灯罩","subtitle":"外观资源1 · 4 侧向插销孔 · 四鳍文丘里通道","category":"外观","color":"#242930","description":"上翘地面效应文丘里扩散器、四片导流立鳍与中央 FIA 尾部防撞灯罩；4 个标准侧向圆孔（16×32 mm）避让后轮与后驱主齿轮。","author":"ToyCreator 外观资源1","license":"CC BY-SA 4.0","source":"外观资源1 · F1 方程式模块化套件","model":"/models/f1r/ap1-f1-rear-diffuser.glb","sourceType":"appearance","library":"appearance-1","format":"glb","preserveMaterials":false},{"id":"ap1-f1-wheel-cover","name":"F1 涡扇气动轮毂罩","subtitle":"外观资源1 · 中心薄十字轴孔 · 通用轮盖","category":"外观","color":"#c8a044","description":"F1 封闭式气动轮盖，带 10 叶片涡扇散热槽与中央单锁六角螺母；中心 4 mm 薄十字轴孔，直接套入标准十字轮轴外端。","author":"ToyCreator 外观资源1","license":"CC BY-SA 4.0","source":"外观资源1 · F1 方程式模块化套件","model":"/models/f1r/ap1-f1-wheel-cover.glb","sourceType":"appearance","library":"appearance-1","format":"glb","preserveMaterials":false},{"id":"ap1-f1-aero-winglet","name":"F1 通用双孔气动小翼","subtitle":"外观资源1 · 2 侧向插销孔 · 任意梁可装","category":"外观","color":"#c8a044","description":"双层后掠气动导流小翼配端板，2 个 8 mm 相邻圆孔（1L 节距），可自由挂载在尾柱、防滚架或任意标准孔梁上作为拓展外观件。","author":"ToyCreator 外观资源1","license":"CC BY-SA 4.0","source":"外观资源1 · F1 方程式模块化套件","model":"/models/f1r/ap1-f1-aero-winglet.glb","sourceType":"appearance","library":"appearance-1","format":"glb","preserveMaterials":false}]
+[
+  {
+    "id": "32523",
+    "name": "3 孔梁",
+    "subtitle": "3L · 厚梁",
+    "category": "梁",
+    "color": "#a7adb5",
+    "description": "Technic Beam  3",
+    "author": "Tim Gould [timgould]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/32523.dat",
+    "model": "/models/parts/32523.mpd",
+    "sourceType": "ldraw",
+    "dependencies": 24,
+    "collection": "starter",
+    "origin": "official",
+    "usedIn": [
+      "42036-1",
+      "42063-1",
+      "42107-1",
+      "10269-1",
+      "42058-1"
+    ],
+    "aliases": [
+      "42036-1",
+      "Street Motorcycle",
+      "街头摩托车",
+      "42063-1",
+      "BMW",
+      "宝马",
+      "R 1200 GS",
+      "42107-1",
+      "Ducati",
+      "杜卡迪",
+      "Panigale",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy",
+      "42058-1",
+      "Stunt Bike",
+      "特技摩托"
+    ],
+    "modelReferences": [
+      "32523.dat"
+    ],
+    "code": "TCX-BM-03"
+  },
+  {
+    "id": "32524",
+    "name": "7 孔梁",
+    "subtitle": "7L · 厚梁",
+    "category": "梁",
+    "color": "#a7adb5",
+    "description": "Technic Beam  7",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/32524.dat",
+    "model": "/models/parts/32524.mpd",
+    "sourceType": "ldraw",
+    "dependencies": 22,
+    "collection": "starter",
+    "origin": "official",
+    "usedIn": [
+      "42036-1",
+      "42063-1",
+      "42107-1",
+      "10269-1",
+      "42058-1"
+    ],
+    "aliases": [
+      "42036-1",
+      "Street Motorcycle",
+      "街头摩托车",
+      "42063-1",
+      "BMW",
+      "宝马",
+      "R 1200 GS",
+      "42107-1",
+      "Ducati",
+      "杜卡迪",
+      "Panigale",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy",
+      "42058-1",
+      "Stunt Bike",
+      "特技摩托"
+    ],
+    "modelReferences": [
+      "32524.dat"
+    ],
+    "code": "TCX-BM-07"
+  },
+  {
+    "id": "32525",
+    "name": "11 孔梁",
+    "subtitle": "11L · 厚梁",
+    "category": "梁",
+    "color": "#343a40",
+    "description": "Technic Beam 11",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/32525.dat",
+    "model": "/models/parts/32525.mpd",
+    "sourceType": "ldraw",
+    "dependencies": 22,
+    "collection": "starter",
+    "origin": "official",
+    "usedIn": [
+      "42036-1",
+      "42107-1"
+    ],
+    "aliases": [
+      "64290",
+      "42036-1",
+      "Street Motorcycle",
+      "街头摩托车",
+      "42107-1",
+      "Ducati",
+      "杜卡迪",
+      "Panigale"
+    ],
+    "modelReferences": [
+      "64290.dat",
+      "32525.dat"
+    ],
+    "code": "TCX-BM-11"
+  },
+  {
+    "id": "2780",
+    "name": "摩擦连接销",
+    "subtitle": "2L · 带摩擦",
+    "category": "销轴",
+    "color": "#242a31",
+    "description": "Technic Pin with Friction and Slots",
+    "author": "Guy Vivan [guyvivan]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/2780.dat",
+    "model": "/models/parts/2780.mpd",
+    "sourceType": "ldraw",
+    "dependencies": 14,
+    "collection": "starter",
+    "origin": "official",
+    "usedIn": [
+      "42036-1",
+      "42063-1",
+      "42107-1",
+      "10269-1",
+      "42058-1",
+      "8208-1",
+      "8826-1",
+      "8838-1"
+    ],
+    "aliases": [
+      "42036-1",
+      "Street Motorcycle",
+      "街头摩托车",
+      "42063-1",
+      "BMW",
+      "宝马",
+      "R 1200 GS",
+      "42107-1",
+      "Ducati",
+      "杜卡迪",
+      "Panigale",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy",
+      "42058-1",
+      "Stunt Bike",
+      "特技摩托",
+      "8208-1",
+      "Custom Cruiser",
+      "巡航摩托",
+      "8826-1",
+      "ATX Sport Cycle",
+      "运动摩托",
+      "8838-1",
+      "Shock Cycle",
+      "避震摩托"
+    ],
+    "modelReferences": [
+      "2780.dat"
+    ],
+    "code": "TCX-PN-2L"
+  },
+  {
+    "id": "3706",
+    "name": "6L 十字轴",
+    "subtitle": "6L · 传动轴",
+    "category": "销轴",
+    "color": "#242a31",
+    "description": "Technic Axle  6",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3706.dat",
+    "model": "/models/parts/3706.mpd",
+    "sourceType": "ldraw",
+    "dependencies": 4,
+    "collection": "starter",
+    "origin": "official",
+    "usedIn": [
+      "42063-1",
+      "42107-1",
+      "10269-1",
+      "8208-1",
+      "8826-1",
+      "8838-1"
+    ],
+    "aliases": [
+      "42063-1",
+      "BMW",
+      "宝马",
+      "R 1200 GS",
+      "42107-1",
+      "Ducati",
+      "杜卡迪",
+      "Panigale",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy",
+      "8208-1",
+      "Custom Cruiser",
+      "巡航摩托",
+      "8826-1",
+      "ATX Sport Cycle",
+      "运动摩托",
+      "8838-1",
+      "Shock Cycle",
+      "避震摩托"
+    ],
+    "modelReferences": [
+      "3706.dat"
+    ],
+    "code": "TCX-AX-6L"
+  },
+  {
+    "id": "3713",
+    "name": "双法兰轴套",
+    "subtitle": "轴向定位",
+    "category": "销轴",
+    "color": "#a7adb5",
+    "description": "Technic Bush with Two Flanges",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3713.dat",
+    "model": "/models/parts/3713.mpd",
+    "sourceType": "ldraw",
+    "dependencies": 23,
+    "collection": "starter",
+    "origin": "official",
+    "usedIn": [
+      "42036-1",
+      "42063-1",
+      "42107-1",
+      "10269-1",
+      "42058-1",
+      "8208-1",
+      "8826-1",
+      "8838-1"
+    ],
+    "aliases": [
+      "6590",
+      "42036-1",
+      "Street Motorcycle",
+      "街头摩托车",
+      "42063-1",
+      "BMW",
+      "宝马",
+      "R 1200 GS",
+      "42107-1",
+      "Ducati",
+      "杜卡迪",
+      "Panigale",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy",
+      "42058-1",
+      "Stunt Bike",
+      "特技摩托",
+      "8208-1",
+      "Custom Cruiser",
+      "巡航摩托",
+      "8826-1",
+      "ATX Sport Cycle",
+      "运动摩托",
+      "8838-1",
+      "Shock Cycle",
+      "避震摩托"
+    ],
+    "modelReferences": [
+      "6590.dat",
+      "3713.dat"
+    ],
+    "code": "TCX-BS-1L"
+  },
+  {
+    "id": "2903c02",
+    "name": "赛车组合轮",
+    "subtitle": "轮毂 + 赛车轮胎",
+    "category": "车轮",
+    "color": "#b7bcc2",
+    "description": "Wheel Rim 14 x 62 Motorcycle with Tyre 14 / 66 x 61 Z Racing",
+    "author": "Rene Rechthaler [Blechtaler]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/2903c02.dat",
+    "model": "/models/parts/2903c02.mpd",
+    "sourceType": "ldraw",
+    "dependencies": 52,
+    "collection": "starter",
+    "origin": "official",
+    "usedIn": [],
+    "aliases": [],
+    "modelReferences": [],
+    "code": "TCX-WH-102"
+  },
+  {
+    "id": "32316",
+    "name": "5 孔梁",
+    "subtitle": "梁 · 本车使用",
+    "category": "梁",
+    "color": "#a7adb5",
+    "description": "Technic Beam  5",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/32316.dat",
+    "model": "/models/parts/32316.mpd",
+    "sourceType": "ldraw",
+    "dependencies": 25,
+    "collection": "motorcycle",
+    "origin": "official",
+    "usedIn": [
+      "42036-1",
+      "42063-1",
+      "42107-1",
+      "10269-1"
+    ],
+    "aliases": [
+      "42036-1",
+      "Street Motorcycle",
+      "街头摩托车",
+      "42063-1",
+      "BMW",
+      "宝马",
+      "R 1200 GS",
+      "42107-1",
+      "Ducati",
+      "杜卡迪",
+      "Panigale",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "modelReferences": [
+      "32316.dat"
+    ],
+    "component": false,
+    "code": "TCX-BM-05"
+  },
+  {
+    "id": "32333",
+    "name": "5 × 3 带孔结构砖",
+    "subtitle": "梁 · 本车使用",
+    "category": "梁",
+    "color": "#a7adb5",
+    "description": "Technic Brick  5 x  3 x  1 with  8 Pegholes and  2 Studs",
+    "author": "Marc Klein [marckl]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/32333.dat",
+    "model": "/models/parts/32333.mpd",
+    "sourceType": "ldraw",
+    "dependencies": 31,
+    "collection": "motorcycle",
+    "origin": "official",
+    "usedIn": [
+      "42036-1",
+      "42107-1"
+    ],
+    "aliases": [
+      "42036-1",
+      "Street Motorcycle",
+      "街头摩托车",
+      "42107-1",
+      "Ducati",
+      "杜卡迪",
+      "Panigale"
+    ],
+    "modelReferences": [
+      "32333.dat"
+    ],
+    "component": false,
+    "code": "TCX-BM-107"
+  },
+  {
+    "id": "41239",
+    "name": "13 孔梁",
+    "subtitle": "梁 · 本车使用",
+    "category": "梁",
+    "color": "#a7adb5",
+    "description": "Technic Beam 13",
+    "author": "Guy Vivan [guyvivan]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/41239.dat",
+    "model": "/models/parts/41239.mpd",
+    "sourceType": "ldraw",
+    "dependencies": 22,
+    "collection": "motorcycle",
+    "origin": "official",
+    "usedIn": [
+      "42036-1",
+      "42107-1"
+    ],
+    "aliases": [
+      "42036-1",
+      "Street Motorcycle",
+      "街头摩托车",
+      "42107-1",
+      "Ducati",
+      "杜卡迪",
+      "Panigale"
+    ],
+    "modelReferences": [
+      "41239.dat"
+    ],
+    "component": false,
+    "code": "TCX-BM-13"
+  },
+  {
+    "id": "43857",
+    "name": "2 孔厚梁",
+    "subtitle": "梁 · 本车使用",
+    "category": "梁",
+    "color": "#a7adb5",
+    "description": "Technic Beam  2",
+    "author": "Donald Sutter [technog]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/43857.dat",
+    "model": "/models/parts/43857.mpd",
+    "sourceType": "ldraw",
+    "dependencies": 21,
+    "collection": "motorcycle",
+    "origin": "official",
+    "usedIn": [
+      "42036-1",
+      "42107-1",
+      "10269-1"
+    ],
+    "aliases": [
+      "42036-1",
+      "Street Motorcycle",
+      "街头摩托车",
+      "42107-1",
+      "Ducati",
+      "杜卡迪",
+      "Panigale",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "modelReferences": [
+      "43857.dat"
+    ],
+    "component": false,
+    "code": "TCX-BM-02"
+  },
+  {
+    "id": "44294",
+    "name": "7L 十字轴",
+    "subtitle": "销轴 · 本车使用",
+    "category": "销轴",
+    "color": "#a7adb5",
+    "description": "Technic Axle  7",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/44294.dat",
+    "model": "/models/parts/44294.mpd",
+    "sourceType": "ldraw",
+    "dependencies": 4,
+    "collection": "motorcycle",
+    "origin": "official",
+    "usedIn": [
+      "42036-1",
+      "42063-1",
+      "42107-1",
+      "10269-1",
+      "42058-1"
+    ],
+    "aliases": [
+      "42036-1",
+      "Street Motorcycle",
+      "街头摩托车",
+      "42063-1",
+      "BMW",
+      "宝马",
+      "R 1200 GS",
+      "42107-1",
+      "Ducati",
+      "杜卡迪",
+      "Panigale",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy",
+      "42058-1",
+      "Stunt Bike",
+      "特技摩托"
+    ],
+    "modelReferences": [
+      "44294.dat"
+    ],
+    "component": false,
+    "code": "TCX-AX-7L"
+  },
+  {
+    "id": "87080",
+    "name": "1 号短整流罩",
+    "subtitle": "外观 · 本车使用",
+    "category": "外观",
+    "color": "#a7adb5",
+    "description": "Technic Panel Fairing Smooth #1 (Short)",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/87080.dat",
+    "model": "/models/parts/87080.mpd",
+    "sourceType": "ldraw",
+    "dependencies": 61,
+    "collection": "motorcycle",
+    "origin": "official",
+    "usedIn": [
+      "42036-1",
+      "42063-1",
+      "42107-1"
+    ],
+    "aliases": [
+      "42036-1",
+      "Street Motorcycle",
+      "街头摩托车",
+      "42063-1",
+      "BMW",
+      "宝马",
+      "R 1200 GS",
+      "42107-1",
+      "Ducati",
+      "杜卡迪",
+      "Panigale"
+    ],
+    "modelReferences": [
+      "87080.dat"
+    ],
+    "component": false,
+    "code": "TCX-BD-110"
+  },
+  {
+    "id": "40490",
+    "name": "9 孔梁",
+    "subtitle": "扩充 · 9L · 厚梁",
+    "category": "梁",
+    "color": "#a7adb5",
+    "description": "Technic Beam  9\r",
+    "author": "Ross Crawford [rosco]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/40490.dat",
+    "model": "/models/parts/40490.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 22,
+    "usedIn": [
+      "42063-1",
+      "42107-1",
+      "10269-1",
+      "42058-1"
+    ],
+    "aliases": [
+      "42063-1",
+      "BMW",
+      "宝马",
+      "R 1200 GS",
+      "42107-1",
+      "Ducati",
+      "杜卡迪",
+      "Panigale",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy",
+      "42058-1",
+      "Stunt Bike",
+      "特技摩托"
+    ],
+    "modelReferences": [
+      "40490.dat"
+    ],
+    "code": "TCX-BM-09"
+  },
+  {
+    "id": "60485",
+    "name": "9L 十字轴",
+    "subtitle": "扩充 · 9L · 传动轴",
+    "category": "销轴",
+    "color": "#242a31",
+    "description": "Technic Axle  9\r",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/60485.dat",
+    "model": "/models/parts/60485.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 4,
+    "usedIn": [
+      "42063-1"
+    ],
+    "aliases": [
+      "42063-1",
+      "BMW",
+      "宝马",
+      "R 1200 GS"
+    ],
+    "modelReferences": [
+      "60485.dat"
+    ],
+    "code": "TCX-AX-9L"
+  },
+  {
+    "id": "32556a",
+    "name": "3L 无摩擦长销",
+    "subtitle": "扩充 · 3L · 单槽",
+    "category": "销轴",
+    "color": "#c5a67f",
+    "description": "Technic Pin Long without Friction with Single Slot\r",
+    "author": "Donald Sutter [technog]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/32556a.dat",
+    "model": "/models/parts/32556a.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 26,
+    "usedIn": [
+      "42107-1",
+      "42058-1"
+    ],
+    "aliases": [
+      "32556",
+      "42107-1",
+      "Ducati",
+      "杜卡迪",
+      "Panigale",
+      "42058-1",
+      "Stunt Bike",
+      "特技摩托"
+    ],
+    "modelReferences": [
+      "32556.dat"
+    ],
+    "code": "TCX-PN-3LF"
+  },
+  {
+    "id": "tcx-std-bm-02",
+    "code": "TCX-S-BM02",
+    "name": "自研 2 孔直梁",
+    "subtitle": "自研标准件 · TCX-S-BM02",
+    "category": "梁",
+    "color": "#242930",
+    "description": "TCX 原创参数化 2 孔直梁，8 mm 模数，倒角增强结构，原生水密可打印。",
+    "author": "ToyCreator 原创自研",
+    "license": "CC BY-SA 4.0",
+    "source": "ToyCreator 自研标准件库 (tcx-std)",
+    "model": "/models/f1r/tcx-std-bm-02.glb",
+    "format": "glb",
+    "sourceType": "self",
+    "library": "tcx-std"
+  },
+  {
+    "id": "tcx-std-bm-03",
+    "code": "TCX-S-BM03",
+    "name": "自研 3 孔直梁",
+    "subtitle": "自研标准件 · TCX-S-BM03",
+    "category": "梁",
+    "color": "#242930",
+    "description": "TCX 原创参数化 3 孔直梁，8 mm 模数，原生水密可打印。",
+    "author": "ToyCreator 原创自研",
+    "license": "CC BY-SA 4.0",
+    "source": "ToyCreator 自研标准件库 (tcx-std)",
+    "model": "/models/f1r/tcx-std-bm-03.glb",
+    "format": "glb",
+    "sourceType": "self",
+    "library": "tcx-std"
+  },
+  {
+    "id": "tcx-std-bm-05",
+    "code": "TCX-S-BM05",
+    "name": "自研 5 孔直梁",
+    "subtitle": "自研标准件 · TCX-S-BM05",
+    "category": "梁",
+    "color": "#242930",
+    "description": "TCX 原创参数化 5 孔直梁，8 mm 模数，原生水密可打印。",
+    "author": "ToyCreator 原创自研",
+    "license": "CC BY-SA 4.0",
+    "source": "ToyCreator 自研标准件库 (tcx-std)",
+    "model": "/models/f1r/tcx-std-bm-05.glb",
+    "format": "glb",
+    "sourceType": "self",
+    "library": "tcx-std"
+  },
+  {
+    "id": "tcx-std-bm-07",
+    "code": "TCX-S-BM07",
+    "name": "自研 7 孔直梁",
+    "subtitle": "自研标准件 · TCX-S-BM07",
+    "category": "梁",
+    "color": "#7c848e",
+    "description": "TCX 原创参数化 7 孔直梁，8 mm 模数，原生水密可打印。",
+    "author": "ToyCreator 原创自研",
+    "license": "CC BY-SA 4.0",
+    "source": "ToyCreator 自研标准件库 (tcx-std)",
+    "model": "/models/f1r/tcx-std-bm-07.glb",
+    "format": "glb",
+    "sourceType": "self",
+    "library": "tcx-std"
+  },
+  {
+    "id": "tcx-std-bm-11",
+    "code": "TCX-S-BM11",
+    "name": "自研 11 孔直梁",
+    "subtitle": "自研标准件 · TCX-S-BM11",
+    "category": "梁",
+    "color": "#7c848e",
+    "description": "TCX 原创参数化 11 孔直梁，8 mm 模数，原生水密可打印。",
+    "author": "ToyCreator 原创自研",
+    "license": "CC BY-SA 4.0",
+    "source": "ToyCreator 自研标准件库 (tcx-std)",
+    "model": "/models/f1r/tcx-std-bm-11.glb",
+    "format": "glb",
+    "sourceType": "self",
+    "library": "tcx-std"
+  },
+  {
+    "id": "tcx-std-bm-15",
+    "code": "TCX-S-BM15",
+    "name": "自研 15 孔直梁",
+    "subtitle": "自研标准件 · TCX-S-BM15",
+    "category": "梁",
+    "color": "#7c848e",
+    "description": "TCX 原创参数化 15 孔直梁，8 mm 模数，原生水密可打印。",
+    "author": "ToyCreator 原创自研",
+    "license": "CC BY-SA 4.0",
+    "source": "ToyCreator 自研标准件库 (tcx-std)",
+    "model": "/models/f1r/tcx-std-bm-15.glb",
+    "format": "glb",
+    "sourceType": "self",
+    "library": "tcx-std"
+  },
+  {
+    "id": "tcx-std-pn-2l",
+    "code": "TCX-S-PN2L",
+    "name": "自研 2L 摩擦销",
+    "subtitle": "自研标准件 · TCX-S-PN2L",
+    "category": "销轴",
+    "color": "#242930",
+    "description": "TCX 原创 2L 对称中环摩擦连接销，原生水密可打印。",
+    "author": "ToyCreator 原创自研",
+    "license": "CC BY-SA 4.0",
+    "source": "ToyCreator 自研标准件库 (tcx-std)",
+    "model": "/models/f1r/tcx-std-pn-2l.glb",
+    "format": "glb",
+    "sourceType": "self",
+    "library": "tcx-std"
+  },
+  {
+    "id": "tcx-std-pn-3l",
+    "code": "TCX-S-PN3L",
+    "name": "自研 3L 长摩擦销",
+    "subtitle": "自研标准件 · TCX-S-PN3L",
+    "category": "销轴",
+    "color": "#1d63b8",
+    "description": "TCX 原创 3L（1L+2L）限位环摩擦长销，原生水密可打印。",
+    "author": "ToyCreator 原创自研",
+    "license": "CC BY-SA 4.0",
+    "source": "ToyCreator 自研标准件库 (tcx-std)",
+    "model": "/models/f1r/tcx-std-pn-3l.glb",
+    "format": "glb",
+    "sourceType": "self",
+    "library": "tcx-std"
+  },
+  {
+    "id": "tcx-std-pn-perp",
+    "code": "TCX-S-PNPP",
+    "name": "自研垂直孔摩擦销",
+    "subtitle": "自研标准件 · TCX-S-PNPP",
+    "category": "销轴",
+    "color": "#242930",
+    "description": "TCX 原创正交单孔摩擦连接销，原生水密可打印。",
+    "author": "ToyCreator 原创自研",
+    "license": "CC BY-SA 4.0",
+    "source": "ToyCreator 自研标准件库 (tcx-std)",
+    "model": "/models/f1r/tcx-std-pn-perp.glb",
+    "format": "glb",
+    "sourceType": "self",
+    "library": "tcx-std"
+  },
+  {
+    "id": "tcx-std-ax-2l",
+    "code": "TCX-S-AX2L",
+    "name": "自研 2L 带槽十字轴",
+    "subtitle": "自研标准件 · TCX-S-AX2L",
+    "category": "销轴",
+    "color": "#c82428",
+    "description": "TCX 原创 2L 无挡环十字插轴，适合双侧外壳外部齐平锁紧。",
+    "author": "ToyCreator 原创自研",
+    "license": "CC BY-SA 4.0",
+    "source": "ToyCreator 自研标准件库 (tcx-std)",
+    "model": "/models/f1r/tcx-std-ax-2l.glb",
+    "format": "glb",
+    "sourceType": "self",
+    "library": "tcx-std"
+  },
+  {
+    "id": "tcx-std-ax-6l",
+    "code": "TCX-S-AX6L",
+    "name": "自研 6L 十字轴",
+    "subtitle": "自研标准件 · TCX-S-AX6L",
+    "category": "销轴",
+    "color": "#242930",
+    "description": "TCX 原创 6L 传动十字轴，原生水密可打印。",
+    "author": "ToyCreator 原创自研",
+    "license": "CC BY-SA 4.0",
+    "source": "ToyCreator 自研标准件库 (tcx-std)",
+    "model": "/models/f1r/tcx-std-ax-6l.glb",
+    "format": "glb",
+    "sourceType": "self",
+    "library": "tcx-std"
+  },
+  {
+    "id": "tcx-std-ax-14l",
+    "code": "TCX-S-AX14",
+    "name": "自研 14L 宽轮距十字轴",
+    "subtitle": "自研标准件 · TCX-S-AX14",
+    "category": "销轴",
+    "color": "#242930",
+    "description": "TCX 原创 14L 加宽轮距车桥十字轴，原生水密可打印。",
+    "author": "ToyCreator 原创自研",
+    "license": "CC BY-SA 4.0",
+    "source": "ToyCreator 自研标准件库 (tcx-std)",
+    "model": "/models/f1r/tcx-std-ax-14l.glb",
+    "format": "glb",
+    "sourceType": "self",
+    "library": "tcx-std"
+  },
+  {
+    "id": "tcx-std-bs-1l",
+    "code": "TCX-S-BS1L",
+    "name": "自研 1L 双法兰轴套",
+    "subtitle": "自研标准件 · TCX-S-BS1L",
+    "category": "销轴",
+    "color": "#adb5bf",
+    "description": "TCX 原创 1L 十字轴限位套，原生水密可打印。",
+    "author": "ToyCreator 原创自研",
+    "license": "CC BY-SA 4.0",
+    "source": "ToyCreator 自研标准件库 (tcx-std)",
+    "model": "/models/f1r/tcx-std-bs-1l.glb",
+    "format": "glb",
+    "sourceType": "self",
+    "library": "tcx-std"
+  },
+  {
+    "id": "tcx-std-bs-half",
+    "code": "TCX-S-BS05",
+    "name": "自研半长光面轴套",
+    "subtitle": "自研标准件 · TCX-S-BS05",
+    "category": "销轴",
+    "color": "#adb5bf",
+    "description": "TCX 原创 0.5L 精密限位轴套，原生水密可打印。",
+    "author": "ToyCreator 原创自研",
+    "license": "CC BY-SA 4.0",
+    "source": "ToyCreator 自研标准件库 (tcx-std)",
+    "model": "/models/f1r/tcx-std-bs-half.glb",
+    "format": "glb",
+    "sourceType": "self",
+    "library": "tcx-std"
+  },
+  {
+    "id": "tcx-std-gr-8t",
+    "code": "TCX-S-GR08",
+    "name": "自研 8 齿直齿轮",
+    "subtitle": "自研标准件 · TCX-S-GR08",
+    "category": "齿轮",
+    "color": "#7c848e",
+    "description": "TCX 原创 8 齿动力输入直齿轮，原生水密可打印。",
+    "author": "ToyCreator 原创自研",
+    "license": "CC BY-SA 4.0",
+    "source": "ToyCreator 自研标准件库 (tcx-std)",
+    "model": "/models/f1r/tcx-std-gr-8t.glb",
+    "format": "glb",
+    "sourceType": "self",
+    "library": "tcx-std"
+  },
+  {
+    "id": "tcx-std-gr-24t",
+    "code": "TCX-S-GR24",
+    "name": "自研 24 齿直齿轮",
+    "subtitle": "自研标准件 · TCX-S-GR24",
+    "category": "齿轮",
+    "color": "#7c848e",
+    "description": "TCX 原创 24 齿带减重孔从动直齿轮，原生水密可打印。",
+    "author": "ToyCreator 原创自研",
+    "license": "CC BY-SA 4.0",
+    "source": "ToyCreator 自研标准件库 (tcx-std)",
+    "model": "/models/f1r/tcx-std-gr-24t.glb",
+    "format": "glb",
+    "sourceType": "self",
+    "library": "tcx-std"
+  },
+  {
+    "id": "tcx-std-wh-f1",
+    "code": "TCX-S-WH01",
+    "name": "自研 F1 十辐竞速轮毂",
+    "subtitle": "自研标准件 · TCX-S-WH01",
+    "category": "车轮",
+    "color": "#adb5bf",
+    "description": "TCX 100% 原创十辐内凹单锁止 F1 竞速轮毂，兼容 30×20 mm 赛道胎。",
+    "author": "ToyCreator 原创自研",
+    "license": "CC BY-SA 4.0",
+    "source": "ToyCreator 自研标准件库 (tcx-std)",
+    "model": "/models/f1r/tcx-std-wh-f1.glb",
+    "format": "glb",
+    "sourceType": "self",
+    "library": "tcx-std"
+  },
+  {
+    "id": "tcx-std-tr-f1",
+    "code": "TCX-S-TR01",
+    "name": "自研 F1 三槽赛道宽胎",
+    "subtitle": "自研标准件 · TCX-S-TR01",
+    "category": "车轮",
+    "color": "#1b1f24",
+    "description": "TCX 100% 原创三主排水槽+胎肩细纹 F1 宽胎，匹配 TCX-S-WH01 轮毂。",
+    "author": "ToyCreator 原创自研",
+    "license": "CC BY-SA 4.0",
+    "source": "ToyCreator 自研标准件库 (tcx-std)",
+    "model": "/models/f1r/tcx-std-tr-f1.glb",
+    "format": "glb",
+    "sourceType": "self",
+    "library": "tcx-std"
+  },
+  {
+    "id": "ap1-f1-front-wing",
+    "name": "F1 多层前定风翼",
+    "subtitle": "外观资源1 · 4 垂直插销孔 · 132 mm 翼展",
+    "category": "外观",
+    "color": "#c82428",
+    "description": "多层阶梯翼面配端板与导流片；底部 4 个标准 8 mm 节距垂直圆孔（±8/±24 mm），可直接替换或叠加安装于车头横梁。",
+    "author": "ToyCreator 外观资源1",
+    "license": "CC BY-SA 4.0",
+    "source": "外观资源1 · F1 方程式模块化套件",
+    "model": "/models/f1r/ap1-f1-front-wing.glb",
+    "sourceType": "appearance",
+    "library": "appearance-1",
+    "format": "glb",
+    "preserveMaterials": false
+  },
+  {
+    "id": "ap1-f1-nose-cone",
+    "name": "F1 流线针形前鼻锥",
+    "subtitle": "外观资源1 · 4 侧向插销孔 · 含镜头荚",
+    "category": "外观",
+    "color": "#c82428",
+    "description": "锥形低阻 F1 车头外壳，带双侧摄像头荚与顶部导流凹槽；两侧 4 个标准圆孔（间距 8×32 mm）跨接双纵梁，前悬避让前轴与前轮。",
+    "author": "ToyCreator 外观资源1",
+    "license": "CC BY-SA 4.0",
+    "source": "外观资源1 · F1 方程式模块化套件",
+    "model": "/models/f1r/ap1-f1-nose-cone.glb",
+    "sourceType": "appearance",
+    "library": "appearance-1",
+    "format": "glb",
+    "preserveMaterials": false
+  },
+  {
+    "id": "ap1-f1-sidepod-l",
+    "name": "F1 气动侧箱（左）",
+    "subtitle": "外观资源1 · 4 侧向插销孔 · 下切流线",
+    "category": "外观",
+    "color": "#c82428",
+    "description": "左侧地面效应下切 F1 侧箱，带内凹进气口、顶面散热百叶与可乐瓶尾收；内侧 4 孔（24×16 mm 矩形）四点锁紧标准纵梁。",
+    "author": "ToyCreator 外观资源1",
+    "license": "CC BY-SA 4.0",
+    "source": "外观资源1 · F1 方程式模块化套件",
+    "model": "/models/f1r/ap1-f1-sidepod-l.glb",
+    "sourceType": "appearance",
+    "library": "appearance-1",
+    "format": "glb",
+    "preserveMaterials": false
+  },
+  {
+    "id": "ap1-f1-sidepod-r",
+    "name": "F1 气动侧箱（右）",
+    "subtitle": "外观资源1 · 4 侧向插销孔 · 下切流线",
+    "category": "外观",
+    "color": "#c82428",
+    "description": "右侧地面效应下切 F1 侧箱，与左侧箱完全对称，内侧 4 孔（24×16 mm 矩形）四点锁紧标准纵梁。",
+    "author": "ToyCreator 外观资源1",
+    "license": "CC BY-SA 4.0",
+    "source": "外观资源1 · F1 方程式模块化套件",
+    "model": "/models/f1r/ap1-f1-sidepod-r.glb",
+    "sourceType": "appearance",
+    "library": "appearance-1",
+    "format": "glb",
+    "preserveMaterials": false
+  },
+  {
+    "id": "ap1-f1-bargeboard-l",
+    "name": "F1 破风导流翼（左）",
+    "subtitle": "外观资源1 · 2 侧向插销孔 · 三叶片",
+    "category": "外观",
+    "color": "#242930",
+    "description": "左侧三片式 F1 破风板与回旋镖上翼片，衔接前轮后方与侧箱进气口；2 个 8 mm 节距圆孔稳固接入侧梁。",
+    "author": "ToyCreator 外观资源1",
+    "license": "CC BY-SA 4.0",
+    "source": "外观资源1 · F1 方程式模块化套件",
+    "model": "/models/f1r/ap1-f1-bargeboard-l.glb",
+    "sourceType": "appearance",
+    "library": "appearance-1",
+    "format": "glb",
+    "preserveMaterials": false
+  },
+  {
+    "id": "ap1-f1-bargeboard-r",
+    "name": "F1 破风导流翼（右）",
+    "subtitle": "外观资源1 · 2 侧向插销孔 · 三叶片",
+    "category": "外观",
+    "color": "#242930",
+    "description": "右侧三片式 F1 破风板与回旋镖上翼片，与左件完全对称，2 个 8 mm 节距圆孔稳固接入侧梁。",
+    "author": "ToyCreator 外观资源1",
+    "license": "CC BY-SA 4.0",
+    "source": "外观资源1 · F1 方程式模块化套件",
+    "model": "/models/f1r/ap1-f1-bargeboard-r.glb",
+    "sourceType": "appearance",
+    "library": "appearance-1",
+    "format": "glb",
+    "preserveMaterials": false
+  },
+  {
+    "id": "ap1-f1-cockpit-halo",
+    "name": "F1 座舱围壳与 Halo 架",
+    "subtitle": "外观资源1 · 4 侧向插销孔 · 标志性三点防滚环",
+    "category": "外观",
+    "color": "#242930",
+    "description": "包覆式驾驶舱护围、头枕靠背与三点式 F1 Halo 座舱防护架；底部 4 孔（24×32 mm）跨接上层单体壳双纵梁。",
+    "author": "ToyCreator 外观资源1",
+    "license": "CC BY-SA 4.0",
+    "source": "外观资源1 · F1 方程式模块化套件",
+    "model": "/models/f1r/ap1-f1-cockpit-halo.glb",
+    "sourceType": "appearance",
+    "library": "appearance-1",
+    "format": "glb",
+    "preserveMaterials": false
+  },
+  {
+    "id": "ap1-f1-engine-cover",
+    "name": "F1 顶置进气罩与鲨鱼鳍",
+    "subtitle": "外观资源1 · 4 侧向插销孔 · 含 T-Cam 镜头",
+    "category": "外观",
+    "color": "#c82428",
+    "description": "F1 水滴形防滚架进气道、鲨鱼鳍背翼与顶置 T-Cam 摄像机架；内部预留动力脊与防滚架横梁避让通道，4 孔（16×32 mm）稳固挂载。",
+    "author": "ToyCreator 外观资源1",
+    "license": "CC BY-SA 4.0",
+    "source": "外观资源1 · F1 方程式模块化套件",
+    "model": "/models/f1r/ap1-f1-engine-cover.glb",
+    "sourceType": "appearance",
+    "library": "appearance-1",
+    "format": "glb",
+    "preserveMaterials": false
+  },
+  {
+    "id": "ap1-f1-rear-wing",
+    "name": "F1 双层高下压力尾翼",
+    "subtitle": "外观资源1 · 4 垂直插销孔 · DRS 副翼与端板",
+    "category": "外观",
+    "color": "#242930",
+    "description": "天鹅颈双支柱、勺形主翼、大攻角 DRS 上翼片与镂空散热端板；底部 4 个标准垂直圆孔（±8/±24 mm），可直接替换或叠加于尾翼梁。",
+    "author": "ToyCreator 外观资源1",
+    "license": "CC BY-SA 4.0",
+    "source": "外观资源1 · F1 方程式模块化套件",
+    "model": "/models/f1r/ap1-f1-rear-wing.glb",
+    "sourceType": "appearance",
+    "library": "appearance-1",
+    "format": "glb",
+    "preserveMaterials": false
+  },
+  {
+    "id": "ap1-f1-rear-diffuser",
+    "name": "F1 尾部扩散器与雨灯罩",
+    "subtitle": "外观资源1 · 4 侧向插销孔 · 四鳍文丘里通道",
+    "category": "外观",
+    "color": "#242930",
+    "description": "上翘地面效应文丘里扩散器、四片导流立鳍与中央 FIA 尾部防撞灯罩；4 个标准侧向圆孔（16×32 mm）避让后轮与后驱主齿轮。",
+    "author": "ToyCreator 外观资源1",
+    "license": "CC BY-SA 4.0",
+    "source": "外观资源1 · F1 方程式模块化套件",
+    "model": "/models/f1r/ap1-f1-rear-diffuser.glb",
+    "sourceType": "appearance",
+    "library": "appearance-1",
+    "format": "glb",
+    "preserveMaterials": false
+  },
+  {
+    "id": "ap1-f1-wheel-cover",
+    "name": "F1 涡扇气动轮毂罩",
+    "subtitle": "外观资源1 · 中心薄十字轴孔 · 通用轮盖",
+    "category": "外观",
+    "color": "#c8a044",
+    "description": "F1 封闭式气动轮盖，带 10 叶片涡扇散热槽与中央单锁六角螺母；中心 4 mm 薄十字轴孔，直接套入标准十字轮轴外端。",
+    "author": "ToyCreator 外观资源1",
+    "license": "CC BY-SA 4.0",
+    "source": "外观资源1 · F1 方程式模块化套件",
+    "model": "/models/f1r/ap1-f1-wheel-cover.glb",
+    "sourceType": "appearance",
+    "library": "appearance-1",
+    "format": "glb",
+    "preserveMaterials": false
+  },
+  {
+    "id": "ap1-f1-aero-winglet",
+    "name": "F1 通用双孔气动小翼",
+    "subtitle": "外观资源1 · 2 侧向插销孔 · 任意梁可装",
+    "category": "外观",
+    "color": "#c8a044",
+    "description": "双层后掠气动导流小翼配端板，2 个 8 mm 相邻圆孔（1L 节距），可自由挂载在尾柱、防滚架或任意标准孔梁上作为拓展外观件。",
+    "author": "ToyCreator 外观资源1",
+    "license": "CC BY-SA 4.0",
+    "source": "外观资源1 · F1 方程式模块化套件",
+    "model": "/models/f1r/ap1-f1-aero-winglet.glb",
+    "sourceType": "appearance",
+    "library": "appearance-1",
+    "format": "glb",
+    "preserveMaterials": false
+  },
+  {
+    "id": "3069b",
+    "name": "光面板 1 x 2 带槽",
+    "subtitle": "摩托车复刻扩充 · 3069b",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Tile  1 x  2 with Groove",
+    "author": "Santeri Piippo [arezey]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3069b.dat",
+    "model": "/ldraw-vehicles/parts/3069b.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 4,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "42063-1",
+      "BMW",
+      "宝马",
+      "R 1200 GS",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy",
+      "8826-1",
+      "ATX Sport Cycle",
+      "运动摩托"
+    ],
+    "usedIn": [
+      "42063-1",
+      "10269-1",
+      "8826-1"
+    ],
+    "modelReferences": [
+      "3069b.dat"
+    ],
+    "sizeMm": [
+      16,
+      3.2,
+      8
+    ],
+    "boundsMm": {
+      "min": [
+        -8,
+        -3.2,
+        -4
+      ],
+      "max": [
+        8,
+        0,
+        4
+      ],
+      "size": [
+        16,
+        3.2,
+        8
+      ]
+    },
+    "code": "TCX-BD-143",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "3023b",
+    "name": "板 1 x 2",
+    "subtitle": "摩托车复刻扩充 · 3023b",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Plate  1 x  2",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3023b.dat",
+    "model": "/ldraw-vehicles/parts/3023b.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 10,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy",
+      "3023",
+      "8826-1",
+      "ATX Sport Cycle",
+      "运动摩托",
+      "8838-1",
+      "Shock Cycle",
+      "避震摩托"
+    ],
+    "usedIn": [
+      "10269-1",
+      "8826-1",
+      "8838-1"
+    ],
+    "modelReferences": [
+      "3023.dat"
+    ],
+    "sizeMm": [
+      16,
+      4.8,
+      8
+    ],
+    "boundsMm": {
+      "min": [
+        -8,
+        -3.2,
+        -4
+      ],
+      "max": [
+        8,
+        1.6,
+        4
+      ],
+      "size": [
+        16,
+        4.8,
+        8
+      ]
+    },
+    "code": "TCX-BD-161",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "2412b",
+    "name": "光面板 1 x 2 Grille 带槽",
+    "subtitle": "摩托车复刻扩充 · 2412b",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Tile  1 x  2 Grille with Groove",
+    "author": "Guy Vivan [guyvivan]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/2412b.dat",
+    "model": "/ldraw-vehicles/parts/2412b.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 6,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy",
+      "8838-1",
+      "Shock Cycle",
+      "避震摩托"
+    ],
+    "usedIn": [
+      "10269-1",
+      "8838-1"
+    ],
+    "modelReferences": [
+      "2412b.dat"
+    ],
+    "sizeMm": [
+      16,
+      3.2,
+      8
+    ],
+    "boundsMm": {
+      "min": [
+        -8,
+        -3.2,
+        -4
+      ],
+      "max": [
+        8,
+        0,
+        4
+      ],
+      "size": [
+        16,
+        3.2,
+        8
+      ]
+    },
+    "code": "TCX-BD-260",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "3024",
+    "name": "板 1 x 1",
+    "subtitle": "摩托车复刻扩充 · 3024",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Plate  1 x  1",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3024.dat",
+    "model": "/ldraw-vehicles/parts/3024.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 8,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy",
+      "8826-1",
+      "ATX Sport Cycle",
+      "运动摩托"
+    ],
+    "usedIn": [
+      "10269-1",
+      "8826-1"
+    ],
+    "modelReferences": [
+      "3024.dat"
+    ],
+    "sizeMm": [
+      8,
+      4.8,
+      8
+    ],
+    "boundsMm": {
+      "min": [
+        -4,
+        -3.2,
+        -4
+      ],
+      "max": [
+        4,
+        1.6,
+        4
+      ],
+      "size": [
+        8,
+        4.8,
+        8
+      ]
+    },
+    "code": "TCX-BD-183",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "3034",
+    "name": "薄板 2×8",
+    "subtitle": "LDraw · 3034",
+    "category": "板件",
+    "color": "#9ba4af",
+    "description": "Plate  2 x  8",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3034.dat",
+    "model": "/ldraw-vehicles/parts/3034.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 7,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 149,
+    "creditKey": "ldraw/parts/3034.dat",
+    "aliases": [
+      "Plate  2 x  8",
+      "Plate 2 x 8",
+      "3034.dat",
+      "板件",
+      "薄板 2×8"
+    ]
+  },
+  {
+    "id": "98138",
+    "name": "光面板 1 x 1 圆形 带槽",
+    "subtitle": "摩托车复刻扩充 · 98138",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Tile  1 x  1 Round with Groove",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/98138.dat",
+    "model": "/ldraw-vehicles/parts/98138.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 12,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "42063-1",
+      "BMW",
+      "宝马",
+      "R 1200 GS",
+      "42107-1",
+      "Ducati",
+      "杜卡迪",
+      "Panigale",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy",
+      "42058-1",
+      "Stunt Bike",
+      "特技摩托"
+    ],
+    "usedIn": [
+      "42063-1",
+      "42107-1",
+      "10269-1",
+      "42058-1"
+    ],
+    "modelReferences": [
+      "98138.dat"
+    ],
+    "sizeMm": [
+      8,
+      3.2,
+      8
+    ],
+    "boundsMm": {
+      "min": [
+        -4,
+        -3.2,
+        -4
+      ],
+      "max": [
+        4,
+        0,
+        4
+      ],
+      "size": [
+        8,
+        3.2,
+        8
+      ]
+    },
+    "code": "TCX-BD-140",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "44728",
+    "name": "支架 1 x 2 - 2 x 2 Down",
+    "subtitle": "摩托车复刻扩充 · 44728",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Bracket  1 x  2 -  2 x  2 Down",
+    "author": "Brent Jackson [bjackson]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/44728.dat",
+    "model": "/ldraw-vehicles/parts/44728.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 15,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "44728.dat"
+    ],
+    "sizeMm": [
+      16,
+      17.6,
+      11.2
+    ],
+    "boundsMm": {
+      "min": [
+        -8,
+        -16,
+        -4.000000000000001
+      ],
+      "max": [
+        8,
+        1.6,
+        7.200000000000001
+      ],
+      "size": [
+        16,
+        17.6,
+        11.2
+      ]
+    },
+    "code": "TCX-BD-206",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "3666",
+    "name": "板 1 x 6",
+    "subtitle": "摩托车复刻扩充 · 3666",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Plate  1 x  6",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3666.dat",
+    "model": "/ldraw-vehicles/parts/3666.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 11,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy",
+      "8838-1",
+      "Shock Cycle",
+      "避震摩托"
+    ],
+    "usedIn": [
+      "10269-1",
+      "8838-1"
+    ],
+    "modelReferences": [
+      "3666.dat"
+    ],
+    "sizeMm": [
+      48,
+      4.8,
+      8
+    ],
+    "boundsMm": {
+      "min": [
+        -24,
+        -3.2,
+        -4
+      ],
+      "max": [
+        24,
+        1.6,
+        4
+      ],
+      "size": [
+        48,
+        4.8,
+        8
+      ]
+    },
+    "code": "TCX-BD-157",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "3020",
+    "name": "板 2 x 4",
+    "subtitle": "摩托车复刻扩充 · 3020",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Plate  2 x  4",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3020.dat",
+    "model": "/ldraw-vehicles/parts/3020.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 8,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "3020.dat"
+    ],
+    "sizeMm": [
+      32,
+      4.8,
+      16
+    ],
+    "boundsMm": {
+      "min": [
+        -16,
+        -3.2,
+        -8
+      ],
+      "max": [
+        16,
+        1.6,
+        8
+      ],
+      "size": [
+        32,
+        4.8,
+        16
+      ]
+    },
+    "code": "TCX-BD-233",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "11477",
+    "name": "弧面砖 2 x 1",
+    "subtitle": "摩托车复刻扩充 · 11477",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Slope Brick Curved  2 x  1",
+    "author": "Owen Burgoyne [C3POwen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/11477.dat",
+    "model": "/ldraw-vehicles/parts/11477.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 16,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "11477.dat"
+    ],
+    "sizeMm": [
+      8,
+      6.4,
+      16
+    ],
+    "boundsMm": {
+      "min": [
+        -4,
+        0,
+        -8
+      ],
+      "max": [
+        4,
+        6.400024391999999,
+        8
+      ],
+      "size": [
+        8,
+        6.4,
+        16
+      ]
+    },
+    "code": "TCX-BD-209",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "3022",
+    "name": "板 2 x 2",
+    "subtitle": "摩托车复刻扩充 · 3022",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Plate  2 x  2",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3022.dat",
+    "model": "/ldraw-vehicles/parts/3022.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 8,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy",
+      "8826-1",
+      "ATX Sport Cycle",
+      "运动摩托",
+      "8838-1",
+      "Shock Cycle",
+      "避震摩托"
+    ],
+    "usedIn": [
+      "10269-1",
+      "8826-1",
+      "8838-1"
+    ],
+    "modelReferences": [
+      "3022.dat"
+    ],
+    "sizeMm": [
+      16,
+      4.8,
+      16
+    ],
+    "boundsMm": {
+      "min": [
+        -8,
+        -3.2,
+        -8
+      ],
+      "max": [
+        8,
+        1.6,
+        8
+      ],
+      "size": [
+        16,
+        4.8,
+        16
+      ]
+    },
+    "code": "TCX-BD-158",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "99207",
+    "name": "支架 1×2 - 2×2 Up",
+    "subtitle": "LDraw · 99207",
+    "category": "连接件",
+    "color": "#9ba4af",
+    "description": "Bracket  1 x  2 -  2 x  2 Up",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/99207.dat",
+    "model": "/ldraw-vehicles/parts/99207.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 21,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 85,
+    "creditKey": "ldraw/parts/99207.dat",
+    "aliases": [
+      "Bracket  1 x  2 -  2 x  2 Up",
+      "Bracket 1 x 2 - 2 x 2 Up",
+      "99207.dat",
+      "连接件",
+      "支架 1×2 - 2×2 Up"
+    ]
+  },
+  {
+    "id": "15068",
+    "name": "弧面砖 2 x 2 x 0.667",
+    "subtitle": "摩托车复刻扩充 · 15068",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Slope Brick Curved  2 x  2 x  0.667",
+    "author": "Owen Burgoyne [C3POwen]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/15068.dat",
+    "model": "/ldraw-vehicles/parts/15068.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 24,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "15068.dat"
+    ],
+    "sizeMm": [
+      16,
+      6.4,
+      16
+    ],
+    "boundsMm": {
+      "min": [
+        -8,
+        0,
+        -8
+      ],
+      "max": [
+        8,
+        6.400024391999999,
+        8
+      ],
+      "size": [
+        16,
+        6.4,
+        16
+      ]
+    },
+    "code": "TCX-BD-210",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "3070b",
+    "name": "光面板 1 x 1 带槽",
+    "subtitle": "摩托车复刻扩充 · 3070b",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Tile  1 x  1 with Groove",
+    "author": "Chris Dee [cwdee]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3070b.dat",
+    "model": "/ldraw-vehicles/parts/3070b.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 4,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "3070b.dat"
+    ],
+    "sizeMm": [
+      8,
+      3.2,
+      8
+    ],
+    "boundsMm": {
+      "min": [
+        -4,
+        -3.2,
+        -4
+      ],
+      "max": [
+        4,
+        0,
+        4
+      ],
+      "size": [
+        8,
+        3.2,
+        8
+      ]
+    },
+    "code": "TCX-BD-218",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "3795",
+    "name": "板 2 x 6",
+    "subtitle": "摩托车复刻扩充 · 3795",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Plate  2 x  6",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3795.dat",
+    "model": "/ldraw-vehicles/parts/3795.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 8,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy",
+      "8826-1",
+      "ATX Sport Cycle",
+      "运动摩托"
+    ],
+    "usedIn": [
+      "10269-1",
+      "8826-1"
+    ],
+    "modelReferences": [
+      "3795.dat"
+    ],
+    "sizeMm": [
+      48,
+      4.8,
+      16
+    ],
+    "boundsMm": {
+      "min": [
+        -24,
+        -3.2,
+        -8
+      ],
+      "max": [
+        24,
+        1.6,
+        8
+      ],
+      "size": [
+        48,
+        4.8,
+        16
+      ]
+    },
+    "code": "TCX-BD-217",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "3004",
+    "name": "砖 1 x 2",
+    "subtitle": "摩托车复刻扩充 · 3004",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Brick  1 x  2",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3004.dat",
+    "model": "/ldraw-vehicles/parts/3004.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 9,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "3004.dat"
+    ],
+    "sizeMm": [
+      16,
+      11.2,
+      8
+    ],
+    "boundsMm": {
+      "min": [
+        -8,
+        -9.600000000000001,
+        -4
+      ],
+      "max": [
+        8,
+        1.6,
+        4
+      ],
+      "size": [
+        16,
+        11.2,
+        8
+      ]
+    },
+    "code": "TCX-BD-160",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "3001",
+    "name": "砖 2 x 4",
+    "subtitle": "摩托车复刻扩充 · 3001",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Brick  2 x  4",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3001.dat",
+    "model": "/ldraw-vehicles/parts/3001.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 10,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "3001.dat"
+    ],
+    "sizeMm": [
+      32,
+      11.2,
+      16
+    ],
+    "boundsMm": {
+      "min": [
+        -16,
+        -9.600000000000001,
+        -8
+      ],
+      "max": [
+        16,
+        1.6,
+        8
+      ],
+      "size": [
+        32,
+        11.2,
+        16
+      ]
+    },
+    "code": "TCX-BD-282",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "18976",
+    "name": "轮毂 11×18 with Vented Disc Brake",
+    "subtitle": "LDraw · 18976",
+    "category": "车轮",
+    "color": "#9ba4af",
+    "description": "Wheel Rim 11 x 18 with Vented Disc Brake",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/18976.dat",
+    "model": "/ldraw-vehicles/parts/18976.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 29,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 12,
+    "creditKey": "ldraw/parts/18976.dat",
+    "aliases": [
+      "Wheel Rim 11 x 18 with Vented Disc Brake",
+      "18976.dat",
+      "车轮",
+      "轮毂 11×18 with Vented Disc Brake"
+    ]
+  },
+  {
+    "id": "18977",
+    "name": "轮胎 11.2/ 28×17.6 Intermediate",
+    "subtitle": "LDraw · 18977",
+    "category": "车轮",
+    "color": "#9ba4af",
+    "description": "Tyre 11.2/ 28 x 17.6 Intermediate",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/18977.dat",
+    "model": "/ldraw-vehicles/parts/18977.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 15,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 20,
+    "creditKey": "ldraw/parts/18977.dat",
+    "aliases": [
+      "Tyre 11.2/ 28 x 17.6 Intermediate",
+      "18977.dat",
+      "车轮",
+      "轮胎 11.2/ 28×17.6 Intermediate"
+    ]
+  },
+  {
+    "id": "18974",
+    "name": "轮拱 4×2.5×2.333",
+    "subtitle": "LDraw · 18974",
+    "category": "外观",
+    "color": "#9ba4af",
+    "description": "Car Mudguard  4 x  2.5 x  2.333",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/18974.dat",
+    "model": "/ldraw-vehicles/parts/18974.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 22,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 16,
+    "creditKey": "ldraw/parts/18974.dat",
+    "aliases": [
+      "Car Mudguard  4 x  2.5 x  2.333",
+      "Car Mudguard 4 x 2.5 x 2.333",
+      "18974.dat",
+      "外观",
+      "轮拱 4×2.5×2.333"
+    ]
+  },
+  {
+    "id": "3005",
+    "name": "砖 1 x 1",
+    "subtitle": "摩托车复刻扩充 · 3005",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Brick  1 x  1",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3005.dat",
+    "model": "/ldraw-vehicles/parts/3005.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 8,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "3005.dat"
+    ],
+    "sizeMm": [
+      8,
+      11.2,
+      8
+    ],
+    "boundsMm": {
+      "min": [
+        -4,
+        -9.600000000000001,
+        -4
+      ],
+      "max": [
+        4,
+        1.6,
+        4
+      ],
+      "size": [
+        8,
+        11.2,
+        8
+      ]
+    },
+    "code": "TCX-BD-214",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "3710",
+    "name": "板 1 x 4",
+    "subtitle": "摩托车复刻扩充 · 3710",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Plate  1 x  4",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3710.dat",
+    "model": "/ldraw-vehicles/parts/3710.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 11,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy",
+      "8838-1",
+      "Shock Cycle",
+      "避震摩托"
+    ],
+    "usedIn": [
+      "10269-1",
+      "8838-1"
+    ],
+    "modelReferences": [
+      "3710.dat"
+    ],
+    "sizeMm": [
+      32,
+      4.8,
+      8
+    ],
+    "boundsMm": {
+      "min": [
+        -16,
+        -3.2,
+        -4
+      ],
+      "max": [
+        16,
+        1.6,
+        4
+      ],
+      "size": [
+        32,
+        4.8,
+        8
+      ]
+    },
+    "code": "TCX-BD-156",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "3031",
+    "name": "板 4 x 4",
+    "subtitle": "摩托车复刻扩充 · 3031",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Plate  4 x  4",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3031.dat",
+    "model": "/ldraw-vehicles/parts/3031.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 8,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "3031.dat"
+    ],
+    "sizeMm": [
+      32,
+      4.8,
+      32
+    ],
+    "boundsMm": {
+      "min": [
+        -16,
+        -3.2,
+        -16
+      ],
+      "max": [
+        16,
+        1.6,
+        16
+      ],
+      "size": [
+        32,
+        4.8,
+        32
+      ]
+    },
+    "code": "TCX-BD-203",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "3460",
+    "name": "板 1 x 8",
+    "subtitle": "摩托车复刻扩充 · 3460",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Plate  1 x  8",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3460.dat",
+    "model": "/ldraw-vehicles/parts/3460.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 11,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy",
+      "8838-1",
+      "Shock Cycle",
+      "避震摩托"
+    ],
+    "usedIn": [
+      "10269-1",
+      "8838-1"
+    ],
+    "modelReferences": [
+      "3460.dat"
+    ],
+    "sizeMm": [
+      64,
+      4.8,
+      8
+    ],
+    "boundsMm": {
+      "min": [
+        -32,
+        -3.2,
+        -4
+      ],
+      "max": [
+        32,
+        1.6,
+        4
+      ],
+      "size": [
+        64,
+        4.8,
+        8
+      ]
+    },
+    "code": "TCX-BD-213",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "3068b",
+    "name": "光面板 2 x 2 带槽",
+    "subtitle": "摩托车复刻扩充 · 3068b",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Tile  2 x  2 with Groove",
+    "author": "Takeshi Takahashi [RainbowDolphin]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3068b.dat",
+    "model": "/ldraw-vehicles/parts/3068b.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 9,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "42063-1",
+      "BMW",
+      "宝马",
+      "R 1200 GS",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "42063-1",
+      "10269-1"
+    ],
+    "modelReferences": [
+      "3068b.dat"
+    ],
+    "sizeMm": [
+      16,
+      3.2,
+      16
+    ],
+    "boundsMm": {
+      "min": [
+        -8,
+        -3.2,
+        -8
+      ],
+      "max": [
+        8,
+        0,
+        8
+      ],
+      "size": [
+        16,
+        3.2,
+        16
+      ]
+    },
+    "code": "TCX-BD-139",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "87079",
+    "name": "2 × 4 光面板",
+    "subtitle": "车壳 · 坐垫候选 · 平直坐面",
+    "category": "外观",
+    "color": "#242a31",
+    "description": "Tile  2 x  4；候选用途：通用光面板，可拼接平直坐垫，需用凸点支架连接；本地 XYZ 尺寸 32 × 3.2 × 16 mm。",
+    "author": "Tim Gould [timgould]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/87079.dat",
+    "model": "/ldraw-vehicles/parts/87079.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 8,
+    "aliases": [
+      "坐垫",
+      "座垫",
+      "座椅",
+      "seat",
+      "saddle",
+      "坐垫候选",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "87079.dat"
+    ],
+    "sizeMm": [
+      32,
+      3.2,
+      16
+    ],
+    "boundsMm": {
+      "min": [
+        -16,
+        -3.2,
+        -8
+      ],
+      "max": [
+        16,
+        0,
+        8
+      ],
+      "size": [
+        32,
+        3.2,
+        16
+      ]
+    },
+    "code": "TCX-BD-138",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "4162",
+    "name": "光面板 1 x 8",
+    "subtitle": "摩托车复刻扩充 · 4162",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Tile  1 x  8",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/4162.dat",
+    "model": "/ldraw-vehicles/parts/4162.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 9,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "4162.dat"
+    ],
+    "sizeMm": [
+      64,
+      3.2,
+      8
+    ],
+    "boundsMm": {
+      "min": [
+        -32,
+        -3.2,
+        -4
+      ],
+      "max": [
+        32,
+        0,
+        4
+      ],
+      "size": [
+        64,
+        3.2,
+        8
+      ]
+    },
+    "code": "TCX-BD-200",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "6636",
+    "name": "光面板 1 x 6",
+    "subtitle": "摩托车复刻扩充 · 6636",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Tile  1 x  6",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/6636.dat",
+    "model": "/ldraw-vehicles/parts/6636.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 9,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "6636.dat"
+    ],
+    "sizeMm": [
+      48,
+      3.2,
+      8
+    ],
+    "boundsMm": {
+      "min": [
+        -24,
+        -3.2,
+        -4
+      ],
+      "max": [
+        24,
+        0,
+        4
+      ],
+      "size": [
+        48,
+        3.2,
+        8
+      ]
+    },
+    "code": "TCX-BD-231",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "6141",
+    "name": "1 × 1 圆板",
+    "subtitle": "外观 · 本车使用",
+    "category": "外观",
+    "color": "#a7adb5",
+    "description": "Plate  1 x  1 Round",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/6141.dat",
+    "model": "/ldraw-vehicles/parts/6141.mpd",
+    "sourceType": "ldraw",
+    "dependencies": 9,
+    "collection": "motorcycle",
+    "origin": "official",
+    "usedIn": [
+      "42036-1",
+      "42063-1",
+      "10269-1",
+      "8826-1"
+    ],
+    "aliases": [
+      "30057",
+      "42036-1",
+      "Street Motorcycle",
+      "街头摩托车",
+      "42063-1",
+      "BMW",
+      "宝马",
+      "R 1200 GS",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy",
+      "8826-1",
+      "ATX Sport Cycle",
+      "运动摩托"
+    ],
+    "modelReferences": [
+      "30057.dat",
+      "6141.dat"
+    ],
+    "component": false,
+    "code": "TCX-BD-102",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "3701",
+    "name": "科技孔砖 1 x 4 带孔",
+    "subtitle": "摩托车复刻扩充 · 3701",
+    "category": "梁",
+    "color": "#a7adb5",
+    "description": "Technic Brick  1 x  4 with Holes",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3701.dat",
+    "model": "/ldraw-vehicles/parts/3701.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 18,
+    "aliases": [
+      "摩托车复刻",
+      "梁",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy",
+      "8826-1",
+      "ATX Sport Cycle",
+      "运动摩托",
+      "8838-1",
+      "Shock Cycle",
+      "避震摩托"
+    ],
+    "usedIn": [
+      "10269-1",
+      "8826-1",
+      "8838-1"
+    ],
+    "modelReferences": [
+      "3701.dat"
+    ],
+    "sizeMm": [
+      32,
+      11.2,
+      8
+    ],
+    "boundsMm": {
+      "min": [
+        -16,
+        -9.600000000000001,
+        -4
+      ],
+      "max": [
+        16,
+        1.6,
+        4
+      ],
+      "size": [
+        32,
+        11.2,
+        8
+      ]
+    },
+    "code": "TCX-BM-135",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "2431",
+    "name": "光面板 1 x 4 带槽",
+    "subtitle": "摩托车复刻扩充 · 2431",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Tile  1 x  4 with Groove",
+    "author": "Santeri Piippo [arezey]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/2431.dat",
+    "model": "/ldraw-vehicles/parts/2431.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 8,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "2431.dat"
+    ],
+    "sizeMm": [
+      32,
+      3.2,
+      8
+    ],
+    "boundsMm": {
+      "min": [
+        -16,
+        -3.2,
+        -4
+      ],
+      "max": [
+        16,
+        0,
+        4
+      ],
+      "size": [
+        32,
+        3.2,
+        8
+      ]
+    },
+    "code": "TCX-BD-204",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "93606",
+    "name": "4 × 2 长弧面件",
+    "subtitle": "车壳 · 坐垫候选 · 光滑弧面",
+    "category": "外观",
+    "color": "#242a31",
+    "description": "Slope Brick Curved  4 x  2；候选用途：通用弧面件，可作为坐垫外形候选，需配底部凸点支架；本地 XYZ 尺寸 16 × 9.6 × 32 mm。",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/93606.dat",
+    "model": "/ldraw-vehicles/parts/93606.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 25,
+    "aliases": [
+      "坐垫",
+      "座垫",
+      "座椅",
+      "seat",
+      "saddle",
+      "坐垫候选",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "93606.dat"
+    ],
+    "sizeMm": [
+      16,
+      9.6,
+      32
+    ],
+    "boundsMm": {
+      "min": [
+        -8,
+        -9.600000000000001,
+        -16
+      ],
+      "max": [
+        8,
+        0,
+        16
+      ],
+      "size": [
+        16,
+        9.6,
+        32
+      ]
+    },
+    "code": "TCX-BD-136",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "54200",
+    "name": "斜面砖 31 1 x 1 x 0.667",
+    "subtitle": "摩托车复刻扩充 · 54200",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Slope Brick 31  1 x  1 x  0.667",
+    "author": "Orion Pobursky [OrionP]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/54200.dat",
+    "model": "/ldraw-vehicles/parts/54200.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 5,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "54200.dat"
+    ],
+    "sizeMm": [
+      8,
+      6.24,
+      8
+    ],
+    "boundsMm": {
+      "min": [
+        -4,
+        0,
+        -4
+      ],
+      "max": [
+        4,
+        6.24,
+        4
+      ],
+      "size": [
+        8,
+        6.24,
+        8
+      ]
+    },
+    "code": "TCX-BD-178",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "50950",
+    "name": "弧面斜砖 3×1",
+    "subtitle": "LDraw · 50950",
+    "category": "外观",
+    "color": "#9ba4af",
+    "description": "Slope Brick Curved  3 x  1",
+    "author": "Orion Pobursky [OrionP]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/50950.dat",
+    "model": "/ldraw-vehicles/parts/50950.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 12,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 184,
+    "creditKey": "ldraw/parts/50950.dat",
+    "aliases": [
+      "Slope Brick Curved  3 x  1",
+      "Slope Brick Curved 3 x 1",
+      "50950.dat",
+      "外观",
+      "弧面斜砖 3×1"
+    ]
+  },
+  {
+    "id": "3007",
+    "name": "积木砖 2×8",
+    "subtitle": "LDraw · 3007",
+    "category": "砖块",
+    "color": "#9ba4af",
+    "description": "Brick  2 x  8",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3007.dat",
+    "model": "/ldraw-vehicles/parts/3007.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 15,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 7,
+    "creditKey": "ldraw/parts/3007.dat",
+    "aliases": [
+      "Brick  2 x  8",
+      "Brick 2 x 8",
+      "3007.dat",
+      "砖块",
+      "积木砖 2×8"
+    ]
+  },
+  {
+    "id": "4477",
+    "name": "薄板 1×10",
+    "subtitle": "LDraw · 4477",
+    "category": "板件",
+    "color": "#9ba4af",
+    "description": "Plate  1 x 10",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/4477.dat",
+    "model": "/ldraw-vehicles/parts/4477.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 6,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 118,
+    "creditKey": "ldraw/parts/4477.dat",
+    "aliases": [
+      "Plate  1 x 10",
+      "Plate 1 x 10",
+      "4477.dat",
+      "板件",
+      "薄板 1×10"
+    ]
+  },
+  {
+    "id": "3832",
+    "name": "板 2 x 10",
+    "subtitle": "摩托车复刻扩充 · 3832",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Plate  2 x 10",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3832.dat",
+    "model": "/ldraw-vehicles/parts/3832.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 8,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "3832.dat"
+    ],
+    "sizeMm": [
+      80,
+      4.8,
+      16
+    ],
+    "boundsMm": {
+      "min": [
+        -40,
+        -3.2,
+        -8
+      ],
+      "max": [
+        40,
+        1.6,
+        8
+      ],
+      "size": [
+        80,
+        4.8,
+        16
+      ]
+    },
+    "code": "TCX-BD-281",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "3009",
+    "name": "积木砖 1×6",
+    "subtitle": "LDraw · 3009",
+    "category": "砖块",
+    "color": "#9ba4af",
+    "description": "Brick  1 x  6",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3009.dat",
+    "model": "/ldraw-vehicles/parts/3009.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 7,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 74,
+    "creditKey": "ldraw/parts/3009.dat",
+    "aliases": [
+      "Brick  1 x  6",
+      "Brick 1 x 6",
+      "3009.dat",
+      "砖块",
+      "积木砖 1×6"
+    ]
+  },
+  {
+    "id": "3035",
+    "name": "薄板 4×8",
+    "subtitle": "LDraw · 3035",
+    "category": "板件",
+    "color": "#9ba4af",
+    "description": "Plate  4 x  8",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3035.dat",
+    "model": "/ldraw-vehicles/parts/3035.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 7,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 28,
+    "creditKey": "ldraw/parts/3035.dat",
+    "aliases": [
+      "Plate  4 x  8",
+      "Plate 4 x 8",
+      "3035.dat",
+      "板件",
+      "薄板 4×8"
+    ]
+  },
+  {
+    "id": "99781",
+    "name": "支架 1×2 - 1×2 Down",
+    "subtitle": "LDraw · 99781",
+    "category": "连接件",
+    "color": "#9ba4af",
+    "description": "Bracket  1 x  2 -  1 x  2 Down",
+    "author": "Tim Gould [timgould]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/99781.dat",
+    "model": "/ldraw-vehicles/parts/99781.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 18,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 24,
+    "creditKey": "ldraw/parts/99781.dat",
+    "aliases": [
+      "Bracket  1 x  2 -  1 x  2 Down",
+      "Bracket 1 x 2 - 1 x 2 Down",
+      "99781.dat",
+      "连接件",
+      "支架 1×2 - 1×2 Down"
+    ]
+  },
+  {
+    "id": "4079",
+    "name": "人仔 Seat 2×2",
+    "subtitle": "LDraw · 4079",
+    "category": "人仔",
+    "color": "#9ba4af",
+    "description": "Minifig Seat  2 x  2",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/4079.dat",
+    "model": "/ldraw-vehicles/parts/4079.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 13,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 5,
+    "creditKey": "ldraw/parts/4079.dat",
+    "aliases": [
+      "Minifig Seat  2 x  2",
+      "Minifig Seat 2 x 2",
+      "4079.dat",
+      "人仔",
+      "人仔 Seat 2×2"
+    ]
+  },
+  {
+    "id": "3707",
+    "name": "8L 十字轴",
+    "subtitle": "扩充 · 8L · 传动轴",
+    "category": "销轴",
+    "color": "#242a31",
+    "description": "Technic Axle  8\r",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3707.dat",
+    "model": "/ldraw-vehicles/parts/3707.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 4,
+    "usedIn": [
+      "42107-1",
+      "10269-1",
+      "8838-1"
+    ],
+    "aliases": [
+      "42107-1",
+      "Ducati",
+      "杜卡迪",
+      "Panigale",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy",
+      "8838-1",
+      "Shock Cycle",
+      "避震摩托"
+    ],
+    "modelReferences": [
+      "3707.dat"
+    ],
+    "code": "TCX-AX-8L",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "63864",
+    "name": "光面板 1 x 3",
+    "subtitle": "摩托车复刻扩充 · 63864",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Tile  1 x  3",
+    "author": "Tim Gould [timgould]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/63864.dat",
+    "model": "/ldraw-vehicles/parts/63864.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 8,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "63864.dat"
+    ],
+    "sizeMm": [
+      24,
+      3.2,
+      8
+    ],
+    "boundsMm": {
+      "min": [
+        -12,
+        -3.2,
+        -4
+      ],
+      "max": [
+        12,
+        0,
+        4
+      ],
+      "size": [
+        24,
+        3.2,
+        8
+      ]
+    },
+    "code": "TCX-BD-175",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "3008",
+    "name": "积木砖 1×8",
+    "subtitle": "LDraw · 3008",
+    "category": "砖块",
+    "color": "#9ba4af",
+    "description": "Brick  1 x  8",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3008.dat",
+    "model": "/ldraw-vehicles/parts/3008.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 10,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 33,
+    "creditKey": "ldraw/parts/3008.dat",
+    "aliases": [
+      "Brick  1 x  8",
+      "Brick 1 x 8",
+      "3008.dat",
+      "砖块",
+      "积木砖 1×8"
+    ]
+  },
+  {
+    "id": "3036",
+    "name": "薄板 6×8",
+    "subtitle": "LDraw · 3036",
+    "category": "板件",
+    "color": "#9ba4af",
+    "description": "Plate  6 x  8",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3036.dat",
+    "model": "/ldraw-vehicles/parts/3036.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 7,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 18,
+    "creditKey": "ldraw/parts/3036.dat",
+    "aliases": [
+      "Plate  6 x  8",
+      "Plate 6 x 8",
+      "3036.dat",
+      "板件",
+      "薄板 6×8"
+    ]
+  },
+  {
+    "id": "3010",
+    "name": "砖 1 x 4",
+    "subtitle": "摩托车复刻扩充 · 3010",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Brick  1 x  4",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3010.dat",
+    "model": "/ldraw-vehicles/parts/3010.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 11,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "3010.dat"
+    ],
+    "sizeMm": [
+      32,
+      11.2,
+      8
+    ],
+    "boundsMm": {
+      "min": [
+        -16,
+        -9.600000000000001,
+        -4
+      ],
+      "max": [
+        16,
+        1.6,
+        4
+      ],
+      "size": [
+        32,
+        11.2,
+        8
+      ]
+    },
+    "code": "TCX-BD-211",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "3829c01",
+    "name": "车身 Steering Stand and Wheel (Complete)",
+    "subtitle": "LDraw · 3829c01",
+    "category": "外观",
+    "color": "#9ba4af",
+    "description": "Car Steering Stand and Wheel (Complete)",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3829c01.dat",
+    "model": "/ldraw-vehicles/parts/3829c01.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 22,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 34,
+    "creditKey": "ldraw/parts/3829c01.dat",
+    "aliases": [
+      "Car Steering Stand and Wheel (Complete)",
+      "3829c01.dat",
+      "外观",
+      "车身 Steering Stand and Wheel (Complete)"
+    ]
+  },
+  {
+    "id": "3021",
+    "name": "板 2 x 3",
+    "subtitle": "摩托车复刻扩充 · 3021",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Plate  2 x  3",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3021.dat",
+    "model": "/ldraw-vehicles/parts/3021.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 8,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy",
+      "8826-1",
+      "ATX Sport Cycle",
+      "运动摩托",
+      "8838-1",
+      "Shock Cycle",
+      "避震摩托"
+    ],
+    "usedIn": [
+      "10269-1",
+      "8826-1",
+      "8838-1"
+    ],
+    "modelReferences": [
+      "3021.dat"
+    ],
+    "sizeMm": [
+      24,
+      4.8,
+      16
+    ],
+    "boundsMm": {
+      "min": [
+        -12,
+        -3.2,
+        -8
+      ],
+      "max": [
+        12,
+        1.6,
+        8
+      ],
+      "size": [
+        24,
+        4.8,
+        16
+      ]
+    },
+    "code": "TCX-BD-207",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "3623",
+    "name": "板 1 x 3",
+    "subtitle": "摩托车复刻扩充 · 3623",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Plate  1 x  3",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3623.dat",
+    "model": "/ldraw-vehicles/parts/3623.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 10,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy",
+      "8838-1",
+      "Shock Cycle",
+      "避震摩托"
+    ],
+    "usedIn": [
+      "10269-1",
+      "8838-1"
+    ],
+    "modelReferences": [
+      "3623.dat"
+    ],
+    "sizeMm": [
+      24,
+      4.8,
+      8
+    ],
+    "boundsMm": {
+      "min": [
+        -12,
+        -3.2,
+        -4
+      ],
+      "max": [
+        12,
+        1.6,
+        4
+      ],
+      "size": [
+        24,
+        4.8,
+        8
+      ]
+    },
+    "code": "TCX-BD-153",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "3003",
+    "name": "砖 2 x 2",
+    "subtitle": "摩托车复刻扩充 · 3003",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Brick  2 x  2",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3003.dat",
+    "model": "/ldraw-vehicles/parts/3003.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 12,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "3003.dat"
+    ],
+    "sizeMm": [
+      16,
+      11.2,
+      16
+    ],
+    "boundsMm": {
+      "min": [
+        -8,
+        -9.600000000000001,
+        -8
+      ],
+      "max": [
+        8,
+        1.6,
+        8
+      ],
+      "size": [
+        16,
+        11.2,
+        16
+      ]
+    },
+    "code": "TCX-BD-205",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "4176",
+    "name": "风挡 2×6×2",
+    "subtitle": "LDraw · 4176",
+    "category": "外观",
+    "color": "#9ba4af",
+    "description": "Windscreen  2 x  6 x  2",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/4176.dat",
+    "model": "/ldraw-vehicles/parts/4176.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 11,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 1,
+    "creditKey": "ldraw/parts/4176.dat",
+    "aliases": [
+      "Windscreen  2 x  6 x  2",
+      "Windscreen 2 x 6 x 2",
+      "4176.dat",
+      "外观",
+      "风挡 2×6×2"
+    ]
+  },
+  {
+    "id": "55982",
+    "name": "轮毂 14×18 with Axlehole",
+    "subtitle": "LDraw · 55982",
+    "category": "车轮",
+    "color": "#9ba4af",
+    "description": "Wheel Rim 14 x 18 with Axlehole",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/55982.dat",
+    "model": "/ldraw-vehicles/parts/55982.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 24,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 36,
+    "creditKey": "ldraw/parts/55982.dat",
+    "aliases": [
+      "Wheel Rim 14 x 18 with Axlehole",
+      "55982.dat",
+      "车轮",
+      "轮毂 14×18 with Axlehole"
+    ]
+  },
+  {
+    "id": "58090",
+    "name": "轮胎 14/ 50×17 VR",
+    "subtitle": "LDraw · 58090",
+    "category": "车轮",
+    "color": "#9ba4af",
+    "description": "Tyre 14/ 50 x 17 VR",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/58090.dat",
+    "model": "/ldraw-vehicles/parts/58090.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 18,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 8,
+    "creditKey": "ldraw/parts/58090.dat",
+    "aliases": [
+      "Tyre 14/ 50 x 17 VR",
+      "58090.dat",
+      "车轮",
+      "轮胎 14/ 50×17 VR"
+    ]
+  },
+  {
+    "id": "61678",
+    "name": "弧面砖 4 x 1",
+    "subtitle": "摩托车复刻扩充 · 61678",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Slope Brick Curved  4 x  1",
+    "author": "Tim Gould [timgould]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/61678.dat",
+    "model": "/ldraw-vehicles/parts/61678.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 12,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "61678.dat"
+    ],
+    "sizeMm": [
+      8,
+      9.6,
+      32
+    ],
+    "boundsMm": {
+      "min": [
+        -4,
+        -9.600000000000001,
+        -16
+      ],
+      "max": [
+        4,
+        0,
+        16
+      ],
+      "size": [
+        8,
+        9.6,
+        32
+      ]
+    },
+    "code": "TCX-BD-173",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "3032",
+    "name": "板 4 x 6",
+    "subtitle": "摩托车复刻扩充 · 3032",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Plate  4 x  6",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3032.dat",
+    "model": "/ldraw-vehicles/parts/3032.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 8,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "3032.dat"
+    ],
+    "sizeMm": [
+      48,
+      4.8,
+      32
+    ],
+    "boundsMm": {
+      "min": [
+        -24,
+        -3.2,
+        -16
+      ],
+      "max": [
+        24,
+        1.6,
+        16
+      ],
+      "size": [
+        48,
+        4.8,
+        32
+      ]
+    },
+    "code": "TCX-BD-152",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "3958",
+    "name": "薄板 6×6",
+    "subtitle": "LDraw · 3958",
+    "category": "板件",
+    "color": "#9ba4af",
+    "description": "Plate  6 x  6",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3958.dat",
+    "model": "/ldraw-vehicles/parts/3958.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 14,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 11,
+    "creditKey": "ldraw/parts/3958.dat",
+    "aliases": [
+      "Plate  6 x  6",
+      "Plate 6 x 6",
+      "3958.dat",
+      "板件",
+      "薄板 6×6"
+    ]
+  },
+  {
+    "id": "62361",
+    "name": "轮拱 6×1.5×1 with Arch",
+    "subtitle": "LDraw · 62361",
+    "category": "外观",
+    "color": "#9ba4af",
+    "description": "Car Mudguard  6 x  1.5 x  1 with Arch",
+    "author": "Kevin Roach [KROACH]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/62361.dat",
+    "model": "/ldraw-vehicles/parts/62361.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 13,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 19,
+    "creditKey": "ldraw/parts/62361.dat",
+    "aliases": [
+      "Car Mudguard  6 x  1.5 x  1 with Arch",
+      "Car Mudguard 6 x 1.5 x 1 with Arch",
+      "62361.dat",
+      "外观",
+      "轮拱 6×1.5×1 with Arch"
+    ]
+  },
+  {
+    "id": "3068bp81",
+    "name": "光面板 2×2 with Black \"1\" Pattern",
+    "subtitle": "LDraw · 3068bp81",
+    "category": "板件",
+    "color": "#9ba4af",
+    "description": "Tile  2 x  2 with Black \"1\" Pattern",
+    "author": "Chris Dee [cwdee]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3068bp81.dat",
+    "model": "/ldraw-vehicles/parts/3068bp81.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 8,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 1,
+    "creditKey": "ldraw/parts/3068bp81.dat",
+    "aliases": [
+      "Tile  2 x  2 with Black \"1\" Pattern",
+      "Tile 2 x 2 with Black \"1\" Pattern",
+      "3068bp81.dat",
+      "板件",
+      "光面板 2×2 with Black \"1\" Pattern"
+    ]
+  },
+  {
+    "id": "2445",
+    "name": "薄板 2×12",
+    "subtitle": "LDraw · 2445",
+    "category": "板件",
+    "color": "#9ba4af",
+    "description": "Plate  2 x 12",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/2445.dat",
+    "model": "/ldraw-vehicles/parts/2445.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 7,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 32,
+    "creditKey": "ldraw/parts/2445.dat",
+    "aliases": [
+      "Plate  2 x 12",
+      "Plate 2 x 12",
+      "2445.dat",
+      "板件",
+      "薄板 2×12"
+    ]
+  },
+  {
+    "id": "3068bp87",
+    "name": "光面板 2 x 2 with Black \"7\" Pattern",
+    "subtitle": "摩托车复刻扩充 · 3068bp87",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Tile  2 x  2 with Black \"7\" Pattern",
+    "author": "Chris Dee [cwdee]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3068bp87.dat",
+    "model": "/ldraw-vehicles/parts/3068bp87.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 9,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "8838-1",
+      "Shock Cycle",
+      "避震摩托"
+    ],
+    "usedIn": [
+      "8838-1"
+    ],
+    "modelReferences": [
+      "3068bp87.dat"
+    ],
+    "sizeMm": [
+      16,
+      3.2,
+      16
+    ],
+    "boundsMm": {
+      "min": [
+        -8,
+        -3.2,
+        -8
+      ],
+      "max": [
+        8,
+        0,
+        8
+      ],
+      "size": [
+        16,
+        3.2,
+        16
+      ]
+    },
+    "code": "TCX-BD-295",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "2437",
+    "name": "风挡 3×4×1.333",
+    "subtitle": "LDraw · 2437",
+    "category": "外观",
+    "color": "#9ba4af",
+    "description": "Windscreen  3 x  4 x  1.333",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/2437.dat",
+    "model": "/ldraw-vehicles/parts/2437.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 20,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 4,
+    "creditKey": "ldraw/parts/2437.dat",
+    "aliases": [
+      "Windscreen  3 x  4 x  1.333",
+      "Windscreen 3 x 4 x 1.333",
+      "2437.dat",
+      "外观",
+      "风挡 3×4×1.333"
+    ]
+  },
+  {
+    "id": "92583",
+    "name": "风挡 3×6×2",
+    "subtitle": "LDraw · 92583",
+    "category": "外观",
+    "color": "#9ba4af",
+    "description": "Windscreen  3 x  6 x  2",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/92583.dat",
+    "model": "/ldraw-vehicles/parts/92583.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 19,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 1,
+    "creditKey": "ldraw/parts/92583.dat",
+    "aliases": [
+      "Windscreen  3 x  6 x  2",
+      "Windscreen 3 x 6 x 2",
+      "92583.dat",
+      "外观",
+      "风挡 3×6×2"
+    ]
+  },
+  {
+    "id": "3039",
+    "name": "斜面砖 45 2 x 2",
+    "subtitle": "摩托车复刻扩充 · 3039",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Slope Brick 45  2 x  2",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3039.dat",
+    "model": "/ldraw-vehicles/parts/3039.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 17,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy",
+      "8826-1",
+      "ATX Sport Cycle",
+      "运动摩托",
+      "8838-1",
+      "Shock Cycle",
+      "避震摩托"
+    ],
+    "usedIn": [
+      "10269-1",
+      "8826-1",
+      "8838-1"
+    ],
+    "modelReferences": [
+      "3039.dat"
+    ],
+    "sizeMm": [
+      16,
+      11.2,
+      16
+    ],
+    "boundsMm": {
+      "min": [
+        -8,
+        -9.600000000000001,
+        -4
+      ],
+      "max": [
+        8,
+        1.6,
+        12
+      ],
+      "size": [
+        16,
+        11.2,
+        16
+      ]
+    },
+    "code": "TCX-BD-255",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "3823",
+    "name": "风挡 2×4×2",
+    "subtitle": "LDraw · 3823",
+    "category": "外观",
+    "color": "#9ba4af",
+    "description": "Windscreen  2 x  4 x  2",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3823.dat",
+    "model": "/ldraw-vehicles/parts/3823.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 10,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 10,
+    "creditKey": "ldraw/parts/3823.dat",
+    "aliases": [
+      "Windscreen  2 x  4 x  2",
+      "Windscreen 2 x 4 x 2",
+      "3823.dat",
+      "外观",
+      "风挡 2×4×2"
+    ]
+  },
+  {
+    "id": "3030",
+    "name": "薄板 4×10",
+    "subtitle": "LDraw · 3030",
+    "category": "板件",
+    "color": "#9ba4af",
+    "description": "Plate  4 x 10",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3030.dat",
+    "model": "/ldraw-vehicles/parts/3030.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 7,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 10,
+    "creditKey": "ldraw/parts/3030.dat",
+    "aliases": [
+      "Plate  4 x 10",
+      "Plate 4 x 10",
+      "3030.dat",
+      "板件",
+      "薄板 4×10"
+    ]
+  },
+  {
+    "id": "99780",
+    "name": "支架 1 x 2 - 1 x 2 Up",
+    "subtitle": "摩托车复刻扩充 · 99780",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Bracket  1 x  2 -  1 x  2 Up",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/99780.dat",
+    "model": "/ldraw-vehicles/parts/99780.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 22,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "99780.dat"
+    ],
+    "sizeMm": [
+      16,
+      8,
+      11.2
+    ],
+    "boundsMm": {
+      "min": [
+        -8,
+        -3.2,
+        -4
+      ],
+      "max": [
+        8,
+        4.800000000000001,
+        7.200000000000001
+      ],
+      "size": [
+        16,
+        8,
+        11.2
+      ]
+    },
+    "code": "TCX-BD-155",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "2456",
+    "name": "积木砖 2×6",
+    "subtitle": "LDraw · 2456",
+    "category": "砖块",
+    "color": "#9ba4af",
+    "description": "Brick  2 x  6",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/2456.dat",
+    "model": "/ldraw-vehicles/parts/2456.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 7,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 7,
+    "creditKey": "ldraw/parts/2456.dat",
+    "aliases": [
+      "Brick  2 x  6",
+      "Brick 2 x 6",
+      "2456.dat",
+      "砖块",
+      "积木砖 2×6"
+    ]
+  },
+  {
+    "id": "41751",
+    "name": "风挡 8×6×2 Curved",
+    "subtitle": "LDraw · 41751",
+    "category": "外观",
+    "color": "#9ba4af",
+    "description": "Windscreen  8 x  6 x  2 Curved",
+    "author": "Guy Vivan [guyvivan]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/41751.dat",
+    "model": "/ldraw-vehicles/parts/41751.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 34,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 2,
+    "creditKey": "ldraw/parts/41751.dat",
+    "aliases": [
+      "Windscreen  8 x  6 x  2 Curved",
+      "Windscreen 8 x 6 x 2 Curved",
+      "41751.dat",
+      "外观",
+      "风挡 8×6×2 Curved"
+    ]
+  },
+  {
+    "id": "62360",
+    "name": "风挡 3×6×1 Curved",
+    "subtitle": "LDraw · 62360",
+    "category": "外观",
+    "color": "#9ba4af",
+    "description": "Windscreen  3 x  6 x  1 Curved",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/62360.dat",
+    "model": "/ldraw-vehicles/parts/62360.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 9,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 2,
+    "creditKey": "ldraw/parts/62360.dat",
+    "aliases": [
+      "Windscreen  3 x  6 x  1 Curved",
+      "Windscreen 3 x 6 x 1 Curved",
+      "62360.dat",
+      "外观",
+      "风挡 3×6×1 Curved"
+    ]
+  },
+  {
+    "id": "14769",
+    "name": "光面板 2 x 2 圆形，带 圆形 Underside Stud",
+    "subtitle": "摩托车复刻扩充 · 14769",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Tile  2 x  2 Round with Round Underside Stud",
+    "author": "Max Martin Richter [MMR1988]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/14769.dat",
+    "model": "/ldraw-vehicles/parts/14769.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 19,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "14769.dat"
+    ],
+    "sizeMm": [
+      16,
+      3.2,
+      16
+    ],
+    "boundsMm": {
+      "min": [
+        -8.000201964,
+        -3.2,
+        -8.000201964
+      ],
+      "max": [
+        8.000201964,
+        0,
+        8.000201964
+      ],
+      "size": [
+        16,
+        3.2,
+        16
+      ]
+    },
+    "code": "TCX-BD-195",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "4070",
+    "name": "头灯支架砖",
+    "subtitle": "车壳 · 前部扩充 · 1 × 1 · 侧向凸点",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Brick  1 x  1 with Headlight；候选用途：头灯支架，可接现有 6141 圆板作灯片，本件不自带发光功能；本地 XYZ 尺寸 8 × 11.2 × 8 mm。",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/4070.dat",
+    "model": "/ldraw-vehicles/parts/4070.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 9,
+    "aliases": [
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "4070.dat"
+    ],
+    "sizeMm": [
+      8,
+      11.2,
+      8
+    ],
+    "boundsMm": {
+      "min": [
+        -4,
+        -9.600000000000001,
+        -4
+      ],
+      "max": [
+        4,
+        1.6,
+        4
+      ],
+      "size": [
+        8,
+        11.2,
+        8
+      ]
+    },
+    "code": "TCX-BD-132",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "3622",
+    "name": "砖 1 x 3",
+    "subtitle": "摩托车复刻扩充 · 3622",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Brick  1 x  3",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3622.dat",
+    "model": "/ldraw-vehicles/parts/3622.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 11,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "3622.dat"
+    ],
+    "sizeMm": [
+      24,
+      11.2,
+      8
+    ],
+    "boundsMm": {
+      "min": [
+        -12,
+        -9.600000000000001,
+        -4
+      ],
+      "max": [
+        12,
+        1.6,
+        4
+      ],
+      "size": [
+        24,
+        11.2,
+        8
+      ]
+    },
+    "code": "TCX-BD-199",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "3028",
+    "name": "薄板 6×12",
+    "subtitle": "LDraw · 3028",
+    "category": "板件",
+    "color": "#9ba4af",
+    "description": "Plate  6 x 12",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3028.dat",
+    "model": "/ldraw-vehicles/parts/3028.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 7,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 7,
+    "creditKey": "ldraw/parts/3028.dat",
+    "aliases": [
+      "Plate  6 x 12",
+      "Plate 6 x 12",
+      "3028.dat",
+      "板件",
+      "薄板 6×12"
+    ]
+  },
+  {
+    "id": "3033",
+    "name": "薄板 6×10",
+    "subtitle": "LDraw · 3033",
+    "category": "板件",
+    "color": "#9ba4af",
+    "description": "Plate  6 x 10",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3033.dat",
+    "model": "/ldraw-vehicles/parts/3033.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 7,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 10,
+    "creditKey": "ldraw/parts/3033.dat",
+    "aliases": [
+      "Plate  6 x 10",
+      "Plate 6 x 10",
+      "3033.dat",
+      "板件",
+      "薄板 6×10"
+    ]
+  },
+  {
+    "id": "18973p01",
+    "name": "风挡 6×4×1.333 Curved with Black Roof and Bright Light Orange Uprights Pattern",
+    "subtitle": "LDraw · 18973p01",
+    "category": "外观",
+    "color": "#9ba4af",
+    "description": "Windscreen  6 x  4 x  1.333 Curved with Black Roof and Bright Light Orange Uprights Pattern",
+    "author": "Massimo Maso [Sirio]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/18973p01.dat",
+    "model": "/ldraw-vehicles/parts/18973p01.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 35,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 1,
+    "creditKey": "ldraw/parts/18973p01.dat",
+    "aliases": [
+      "Windscreen  6 x  4 x  1.333 Curved with Black Roof and Bright Light Orange Uprights Pattern",
+      "Windscreen 6 x 4 x 1.333 Curved with Black Roof and Bright Light Orange Uprights Pattern",
+      "18973p01.dat",
+      "外观",
+      "风挡 6×4×1.333 Curved with Black Roof and Bright Light Orange Uprights Pattern"
+    ]
+  },
+  {
+    "id": "3029",
+    "name": "薄板 4×12",
+    "subtitle": "LDraw · 3029",
+    "category": "板件",
+    "color": "#9ba4af",
+    "description": "Plate  4 x 12",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3029.dat",
+    "model": "/ldraw-vehicles/parts/3029.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 7,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 18,
+    "creditKey": "ldraw/parts/3029.dat",
+    "aliases": [
+      "Plate  4 x 12",
+      "Plate 4 x 12",
+      "3029.dat",
+      "板件",
+      "薄板 4×12"
+    ]
+  },
+  {
+    "id": "2420",
+    "name": "板 2 x 2 转角",
+    "subtitle": "摩托车复刻扩充 · 2420",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Plate  2 x  2 Corner",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/2420.dat",
+    "model": "/ldraw-vehicles/parts/2420.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 7,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy",
+      "8826-1",
+      "ATX Sport Cycle",
+      "运动摩托",
+      "8838-1",
+      "Shock Cycle",
+      "避震摩托"
+    ],
+    "usedIn": [
+      "10269-1",
+      "8826-1",
+      "8838-1"
+    ],
+    "modelReferences": [
+      "2420.dat"
+    ],
+    "sizeMm": [
+      16,
+      4.8,
+      16
+    ],
+    "boundsMm": {
+      "min": [
+        -4,
+        -3.2,
+        -12
+      ],
+      "max": [
+        12,
+        1.6,
+        4
+      ],
+      "size": [
+        16,
+        4.8,
+        16
+      ]
+    },
+    "code": "TCX-BD-187",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "50951",
+    "name": "轮胎 6/ 30×11",
+    "subtitle": "LDraw · 50951",
+    "category": "车轮",
+    "color": "#9ba4af",
+    "description": "Tyre  6/ 30 x 11",
+    "author": "Michael Heidemann [mikeheide]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/50951.dat",
+    "model": "/ldraw-vehicles/parts/50951.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 6,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 176,
+    "creditKey": "ldraw/parts/50951.dat",
+    "aliases": [
+      "Tyre  6/ 30 x 11",
+      "Tyre 6/ 30 x 11",
+      "50951.dat",
+      "车轮",
+      "轮胎 6/ 30×11"
+    ]
+  },
+  {
+    "id": "6157",
+    "name": "薄板 2×2 双轮销",
+    "subtitle": "LDraw · 6157",
+    "category": "板件",
+    "color": "#9ba4af",
+    "description": "Plate  2 x  2 with 2 Wheel Pins Extended without Wishbones",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/6157.dat",
+    "model": "/ldraw-vehicles/parts/6157.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 33,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 162,
+    "creditKey": "ldraw/parts/6157.dat",
+    "aliases": [
+      "Plate  2 x  2 with 2 Wheel Pins Extended without Wishbones",
+      "Plate 2 x 2 with 2 Wheel Pins Extended without Wishbones",
+      "6157.dat",
+      "板件",
+      "薄板 2×2 双轮销"
+    ]
+  },
+  {
+    "id": "2436a",
+    "name": "支架 1 x 2 - 1 x 4 with Square 转角s",
+    "subtitle": "摩托车复刻扩充 · 2436a",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Bracket  1 x  2 -  1 x  4 with Square Corners",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/2436a.dat",
+    "model": "/ldraw-vehicles/parts/2436a.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 13,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "8826-1",
+      "ATX Sport Cycle",
+      "运动摩托"
+    ],
+    "usedIn": [
+      "8826-1"
+    ],
+    "modelReferences": [
+      "2436a.dat"
+    ],
+    "sizeMm": [
+      32,
+      9.6,
+      11.2
+    ],
+    "boundsMm": {
+      "min": [
+        -16,
+        -8,
+        -4
+      ],
+      "max": [
+        16,
+        1.6,
+        7.200000000000001
+      ],
+      "size": [
+        32,
+        9.6,
+        11.2
+      ]
+    },
+    "code": "TCX-BD-285",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "51719",
+    "name": "轮毂 6.4×11 五辐 with Metallic Silver Outline Pattern",
+    "subtitle": "LDraw · 51719",
+    "category": "车轮",
+    "color": "#9ba4af",
+    "description": "=Wheel Rim  6.4 x 11 with  5 Spokes with Metallic Silver Outline Pattern",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/51719.dat",
+    "model": "/ldraw-vehicles/parts/51719.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 25,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 164,
+    "creditKey": "ldraw/parts/51719.dat",
+    "aliases": [
+      "=Wheel Rim  6.4 x 11 with  5 Spokes with Metallic Silver Outline Pattern",
+      "=Wheel Rim 6.4 x 11 with 5 Spokes with Metallic Silver Outline Pattern",
+      "51719.dat",
+      "车轮",
+      "轮毂 6.4×11 五辐 with Metallic Silver Outline Pattern"
+    ]
+  },
+  {
+    "id": "6014b",
+    "name": "轮毂 12×11 with Notched Hole",
+    "subtitle": "LDraw · 6014b",
+    "category": "车轮",
+    "color": "#9ba4af",
+    "description": "Wheel Rim 12 x 11 with Notched Hole",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/6014b.dat",
+    "model": "/ldraw-vehicles/parts/6014b.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 31,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 4,
+    "creditKey": "ldraw/parts/6014b.dat",
+    "aliases": [
+      "Wheel Rim 12 x 11 with Notched Hole",
+      "6014b.dat",
+      "车轮",
+      "轮毂 12×11 with Notched Hole"
+    ]
+  },
+  {
+    "id": "50947",
+    "name": "轮拱 4.5×1×1",
+    "subtitle": "LDraw · 50947",
+    "category": "外观",
+    "color": "#9ba4af",
+    "description": "Car Mudguard  4.5 x  1 x  1",
+    "author": "Michael Heidemann [mikeheide]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/50947.dat",
+    "model": "/ldraw-vehicles/parts/50947.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 6,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 82,
+    "creditKey": "ldraw/parts/50947.dat",
+    "aliases": [
+      "Car Mudguard  4.5 x  1 x  1",
+      "Car Mudguard 4.5 x 1 x 1",
+      "50947.dat",
+      "外观",
+      "轮拱 4.5×1×1"
+    ]
+  },
+  {
+    "id": "85984",
+    "name": "斜面砖 31 1 x 2 x 0.667",
+    "subtitle": "摩托车复刻扩充 · 85984",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Slope Brick 31  1 x  2 x  0.667",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/85984.dat",
+    "model": "/ldraw-vehicles/parts/85984.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 10,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "85984.dat"
+    ],
+    "sizeMm": [
+      16,
+      6.24,
+      8
+    ],
+    "boundsMm": {
+      "min": [
+        -8,
+        0,
+        -4
+      ],
+      "max": [
+        8,
+        6.24,
+        4
+      ],
+      "size": [
+        16,
+        6.24,
+        8
+      ]
+    },
+    "code": "TCX-BD-164",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "30028b",
+    "name": "轮胎 8/ 40×8 Slick Smooth",
+    "subtitle": "LDraw · 30028b",
+    "category": "车轮",
+    "color": "#9ba4af",
+    "description": "Tyre  8/ 40 x  8 Slick Smooth",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/30028b.dat",
+    "model": "/ldraw-vehicles/parts/30028b.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 7,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 82,
+    "creditKey": "ldraw/parts/30028b.dat",
+    "aliases": [
+      "Tyre  8/ 40 x  8 Slick Smooth",
+      "Tyre 8/ 40 x 8 Slick Smooth",
+      "30028b.dat",
+      "车轮",
+      "轮胎 8/ 40×8 Slick Smooth"
+    ]
+  },
+  {
+    "id": "3788",
+    "name": "轮拱 2×4",
+    "subtitle": "LDraw · 3788",
+    "category": "外观",
+    "color": "#9ba4af",
+    "description": "Car Mudguard  2 x  4",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3788.dat",
+    "model": "/ldraw-vehicles/parts/3788.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 14,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 60,
+    "creditKey": "ldraw/parts/3788.dat",
+    "aliases": [
+      "Car Mudguard  2 x  4",
+      "Car Mudguard 2 x 4",
+      "3788.dat",
+      "外观",
+      "轮拱 2×4"
+    ]
+  },
+  {
+    "id": "3062b",
+    "name": "砖 1 x 1 圆形，带 Hollow Stud",
+    "subtitle": "摩托车复刻扩充 · 3062b",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Brick  1 x  1 Round with Hollow Stud",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3062b.dat",
+    "model": "/ldraw-vehicles/parts/3062b.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 10,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "3062b.dat"
+    ],
+    "sizeMm": [
+      8,
+      11.2,
+      8
+    ],
+    "boundsMm": {
+      "min": [
+        -4,
+        -9.600000000000001,
+        -4
+      ],
+      "max": [
+        4,
+        1.6,
+        4
+      ],
+      "size": [
+        8,
+        11.2,
+        8
+      ]
+    },
+    "code": "TCX-BD-163",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "6015",
+    "name": "轮胎 12/ 40×11 Wide",
+    "subtitle": "LDraw · 6015",
+    "category": "车轮",
+    "color": "#9ba4af",
+    "description": "Tyre 12/ 40 x 11 Wide",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/6015.dat",
+    "model": "/ldraw-vehicles/parts/6015.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 8,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 44,
+    "creditKey": "ldraw/parts/6015.dat",
+    "aliases": [
+      "Tyre 12/ 40 x 11 Wide",
+      "6015.dat",
+      "车轮",
+      "轮胎 12/ 40×11 Wide"
+    ]
+  },
+  {
+    "id": "48336",
+    "name": "薄板 1×2 带把手 二型",
+    "subtitle": "LDraw · 48336",
+    "category": "板件",
+    "color": "#9ba4af",
+    "description": "Plate  1 x  2 with Handle Type 2",
+    "author": "Guy Vivan [guyvivan]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/48336.dat",
+    "model": "/ldraw-vehicles/parts/48336.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 25,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 92,
+    "creditKey": "ldraw/parts/48336.dat",
+    "aliases": [
+      "Plate  1 x  2 with Handle Type 2",
+      "Plate 1 x 2 with Handle Type 2",
+      "48336.dat",
+      "板件",
+      "薄板 1×2 带把手 二型"
+    ]
+  },
+  {
+    "id": "3641",
+    "name": "轮胎 6/ 50×8 Offset Tread",
+    "subtitle": "LDraw · 3641",
+    "category": "车轮",
+    "color": "#9ba4af",
+    "description": "Tyre  6/ 50 x  8 Offset Tread",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3641.dat",
+    "model": "/ldraw-vehicles/parts/3641.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 9,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 72,
+    "creditKey": "ldraw/parts/3641.dat",
+    "aliases": [
+      "Tyre  6/ 50 x  8 Offset Tread",
+      "Tyre 6/ 50 x 8 Offset Tread",
+      "3641.dat",
+      "车轮",
+      "轮胎 6/ 50×8 Offset Tread"
+    ]
+  },
+  {
+    "id": "2877",
+    "name": "积木砖 1×2 with Grille",
+    "subtitle": "LDraw · 2877",
+    "category": "砖块",
+    "color": "#9ba4af",
+    "description": "Brick  1 x  2 with Grille",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/2877.dat",
+    "model": "/ldraw-vehicles/parts/2877.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 6,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 52,
+    "creditKey": "ldraw/parts/2877.dat",
+    "aliases": [
+      "Brick  1 x  2 with Grille",
+      "Brick 1 x 2 with Grille",
+      "2877.dat",
+      "砖块",
+      "积木砖 1×2 with Grille"
+    ]
+  },
+  {
+    "id": "3794a",
+    "name": "板 1 x 2 无槽 with 1 Centre Stud",
+    "subtitle": "摩托车复刻扩充 · 3794a",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Plate  1 x  2 without Groove with 1 Centre Stud",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3794a.dat",
+    "model": "/ldraw-vehicles/parts/3794a.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 8,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "8826-1",
+      "ATX Sport Cycle",
+      "运动摩托"
+    ],
+    "usedIn": [
+      "8826-1"
+    ],
+    "modelReferences": [
+      "3794a.dat"
+    ],
+    "sizeMm": [
+      16,
+      4.8,
+      8
+    ],
+    "boundsMm": {
+      "min": [
+        -8,
+        -3.2,
+        -4
+      ],
+      "max": [
+        8,
+        1.6,
+        4
+      ],
+      "size": [
+        16,
+        4.8,
+        8
+      ]
+    },
+    "code": "TCX-BD-288",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "30027a",
+    "name": "轮毂 8×8 Round Hole, for Wheel Holding Pin",
+    "subtitle": "LDraw · 30027a",
+    "category": "车轮",
+    "color": "#9ba4af",
+    "description": "Wheel Rim  8 x  8 Round Hole, for Wheel Holding Pin",
+    "author": "Thomas Burger [grapeape]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/30027a.dat",
+    "model": "/ldraw-vehicles/parts/30027a.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 21,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 72,
+    "creditKey": "ldraw/parts/30027a.dat",
+    "aliases": [
+      "Wheel Rim  8 x  8 Round Hole, for Wheel Holding Pin",
+      "Wheel Rim 8 x 8 Round Hole, for Wheel Holding Pin",
+      "30027a.dat",
+      "车轮",
+      "轮毂 8×8 Round Hole, for Wheel Holding Pin"
+    ]
+  },
+  {
+    "id": "4624",
+    "name": "轮毂 6.4×8",
+    "subtitle": "LDraw · 4624",
+    "category": "车轮",
+    "color": "#9ba4af",
+    "description": "Wheel Rim  6.4 x  8",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/4624.dat",
+    "model": "/ldraw-vehicles/parts/4624.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 20,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 60,
+    "creditKey": "ldraw/parts/4624.dat",
+    "aliases": [
+      "Wheel Rim  6.4 x  8",
+      "Wheel Rim 6.4 x 8",
+      "4624.dat",
+      "车轮",
+      "轮毂 6.4×8"
+    ]
+  },
+  {
+    "id": "32028",
+    "name": "薄板 1×2 带滑轨",
+    "subtitle": "LDraw · 32028",
+    "category": "板件",
+    "color": "#9ba4af",
+    "description": "Plate  1 x  2 with Door Rail",
+    "author": "Remco Braak [remco1974]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/32028.dat",
+    "model": "/ldraw-vehicles/parts/32028.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 10,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 75,
+    "creditKey": "ldraw/parts/32028.dat",
+    "aliases": [
+      "Plate  1 x  2 with Door Rail",
+      "Plate 1 x 2 with Door Rail",
+      "32028.dat",
+      "板件",
+      "薄板 1×2 带滑轨"
+    ]
+  },
+  {
+    "id": "2555",
+    "name": "光面板 1×1 带夹扣",
+    "subtitle": "LDraw · 2555",
+    "category": "板件",
+    "color": "#9ba4af",
+    "description": "Tile  1 x  1 with Clip",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/2555.dat",
+    "model": "/ldraw-vehicles/parts/2555.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 9,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 61,
+    "creditKey": "ldraw/parts/2555.dat",
+    "aliases": [
+      "Tile  1 x  1 with Clip",
+      "Tile 1 x 1 with Clip",
+      "2555.dat",
+      "板件",
+      "光面板 1×1 带夹扣"
+    ]
+  },
+  {
+    "id": "6231",
+    "name": "面板 1 x 1 x 1 转角 with 圆形ed 转角s",
+    "subtitle": "摩托车复刻扩充 · 6231",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Panel  1 x  1 x  1 Corner with Rounded Corners",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/6231.dat",
+    "model": "/ldraw-vehicles/parts/6231.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 6,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "6231.dat"
+    ],
+    "sizeMm": [
+      8,
+      9.6,
+      8
+    ],
+    "boundsMm": {
+      "min": [
+        -4,
+        -9.600000000000001,
+        -4
+      ],
+      "max": [
+        4,
+        0,
+        4
+      ],
+      "size": [
+        8,
+        9.6,
+        8
+      ]
+    },
+    "code": "TCX-BD-208",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "3794b",
+    "name": "薄板 1×2 带槽 with 1 Centre Stud",
+    "subtitle": "LDraw · 3794b",
+    "category": "板件",
+    "color": "#9ba4af",
+    "description": "Plate  1 x  2 with Groove with 1 Centre Stud",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3794b.dat",
+    "model": "/ldraw-vehicles/parts/3794b.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 8,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 57,
+    "creditKey": "ldraw/parts/3794b.dat",
+    "aliases": [
+      "Plate  1 x  2 with Groove with 1 Centre Stud",
+      "Plate 1 x 2 with Groove with 1 Centre Stud",
+      "3794b.dat",
+      "板件",
+      "薄板 1×2 带槽 with 1 Centre Stud"
+    ]
+  },
+  {
+    "id": "3937",
+    "name": "铰链 1×2 底座",
+    "subtitle": "LDraw · 3937",
+    "category": "连接件",
+    "color": "#9ba4af",
+    "description": "Hinge  1 x  2 Base",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3937.dat",
+    "model": "/ldraw-vehicles/parts/3937.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 24,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 95,
+    "creditKey": "ldraw/parts/3937.dat",
+    "aliases": [
+      "Hinge  1 x  2 Base",
+      "Hinge 1 x 2 Base",
+      "3937.dat",
+      "连接件",
+      "铰链 1×2 底座"
+    ]
+  },
+  {
+    "id": "4081b",
+    "name": "板 1 x 1 with Clip Light 型 2",
+    "subtitle": "摩托车复刻扩充 · 4081b",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Plate  1 x  1 with Clip Light Type 2",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/4081b.dat",
+    "model": "/ldraw-vehicles/parts/4081b.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 25,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "4081b.dat"
+    ],
+    "sizeMm": [
+      8,
+      6.4,
+      15.2
+    ],
+    "boundsMm": {
+      "min": [
+        -4,
+        -4,
+        -4
+      ],
+      "max": [
+        4,
+        2.4000000000000004,
+        11.2
+      ],
+      "size": [
+        8,
+        6.4,
+        15.2
+      ]
+    },
+    "code": "TCX-BD-274",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "3040b",
+    "name": "斜面砖 45 2 x 1",
+    "subtitle": "摩托车复刻扩充 · 3040b",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Slope Brick 45  2 x  1",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3040b.dat",
+    "model": "/ldraw-vehicles/parts/3040b.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 10,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "3040b.dat"
+    ],
+    "sizeMm": [
+      8,
+      11.2,
+      16
+    ],
+    "boundsMm": {
+      "min": [
+        -4,
+        -9.600000000000001,
+        -4
+      ],
+      "max": [
+        4,
+        1.6,
+        12
+      ],
+      "size": [
+        8,
+        11.2,
+        16
+      ]
+    },
+    "code": "TCX-BD-244",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "93593",
+    "name": "轮毂 6.4×11 with 8 Straight Spokes",
+    "subtitle": "LDraw · 93593",
+    "category": "车轮",
+    "color": "#9ba4af",
+    "description": "Wheel Rim  6.4 x 11 with 8 Straight Spokes",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/93593.dat",
+    "model": "/ldraw-vehicles/parts/93593.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 37,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 12,
+    "creditKey": "ldraw/parts/93593.dat",
+    "aliases": [
+      "Wheel Rim  6.4 x 11 with 8 Straight Spokes",
+      "Wheel Rim 6.4 x 11 with 8 Straight Spokes",
+      "93593.dat",
+      "车轮",
+      "轮毂 6.4×11 with 8 Straight Spokes"
+    ]
+  },
+  {
+    "id": "3665a",
+    "name": "斜面砖 45 2 x 1 倒置 无内止挡环",
+    "subtitle": "摩托车复刻扩充 · 3665a",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Slope Brick 45  2 x  1 Inverted without Inner Stopper Ring",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3665a.dat",
+    "model": "/ldraw-vehicles/parts/3665a.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 14,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "8838-1",
+      "Shock Cycle",
+      "避震摩托"
+    ],
+    "usedIn": [
+      "8838-1"
+    ],
+    "modelReferences": [
+      "8838 - 3665a.dat"
+    ],
+    "sizeMm": [
+      8,
+      11.2,
+      16
+    ],
+    "boundsMm": {
+      "min": [
+        -4,
+        -9.600000000000001,
+        -4
+      ],
+      "max": [
+        4,
+        1.6,
+        12
+      ],
+      "size": [
+        8,
+        11.2,
+        16
+      ]
+    },
+    "code": "TCX-BD-292",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "55981",
+    "name": "轮毂 14×18 with Holes on Both Sides (Needs Work)",
+    "subtitle": "LDraw · 55981",
+    "category": "车轮",
+    "color": "#9ba4af",
+    "description": "Wheel Rim 14 x 18 with Holes on Both Sides (Needs Work)",
+    "author": "Michael Heidemann [mikeheide]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/55981.dat",
+    "model": "/ldraw-vehicles/parts/55981.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 16,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 25,
+    "creditKey": "ldraw/parts/55981.dat",
+    "aliases": [
+      "Wheel Rim 14 x 18 with Holes on Both Sides (Needs Work)",
+      "55981.dat",
+      "车轮",
+      "轮毂 14×18 with Holes on Both Sides (Needs Work)"
+    ]
+  },
+  {
+    "id": "87087",
+    "name": "砖 1 x 1 with Stud on 1 Side",
+    "subtitle": "摩托车复刻扩充 · 87087",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Brick  1 x  1 with Stud on 1 Side",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/87087.dat",
+    "model": "/ldraw-vehicles/parts/87087.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 9,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "87087.dat"
+    ],
+    "sizeMm": [
+      8,
+      11.2,
+      9.6
+    ],
+    "boundsMm": {
+      "min": [
+        -4,
+        -9.600000000000001,
+        -4
+      ],
+      "max": [
+        4,
+        1.6,
+        5.6
+      ],
+      "size": [
+        8,
+        11.2,
+        9.6
+      ]
+    },
+    "code": "TCX-BD-215",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "2540",
+    "name": "板 1 x 2 with Handle",
+    "subtitle": "摩托车复刻扩充 · 2540",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Plate  1 x  2 with Handle",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/2540.dat",
+    "model": "/ldraw-vehicles/parts/2540.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 25,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "2540.dat"
+    ],
+    "sizeMm": [
+      16,
+      4.8,
+      14.4
+    ],
+    "boundsMm": {
+      "min": [
+        -8,
+        -3.2,
+        -4
+      ],
+      "max": [
+        8,
+        1.6000000000000003,
+        10.4
+      ],
+      "size": [
+        16,
+        4.8,
+        14.4
+      ]
+    },
+    "code": "TCX-BD-267",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "99206",
+    "name": "板 2 x 2 x 0.667 with Two Studs On Side and Two Raised with Closed Understud",
+    "subtitle": "摩托车复刻扩充 · 99206",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Plate  2 x  2 x  0.667 with Two Studs On Side and Two Raised with Closed Understud",
+    "author": "J.C. Tchang [tchang]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/99206.dat",
+    "model": "/ldraw-vehicles/parts/99206.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 20,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "99206.dat"
+    ],
+    "sizeMm": [
+      16,
+      8,
+      17.6
+    ],
+    "boundsMm": {
+      "min": [
+        -8,
+        -6.4,
+        -12
+      ],
+      "max": [
+        8,
+        1.6,
+        5.6
+      ],
+      "size": [
+        16,
+        8,
+        17.6
+      ]
+    },
+    "code": "TCX-BD-229",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "6019",
+    "name": "板 1 x 1 with Clip Horizontal (Thick U-Clip)",
+    "subtitle": "摩托车复刻扩充 · 6019",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Plate  1 x  1 with Clip Horizontal (Thick U-Clip)",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/6019.dat",
+    "model": "/ldraw-vehicles/parts/6019.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 19,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "6019.dat"
+    ],
+    "sizeMm": [
+      8,
+      6.4,
+      13.6
+    ],
+    "boundsMm": {
+      "min": [
+        -4,
+        -4,
+        -4
+      ],
+      "max": [
+        4,
+        2.4000000000000004,
+        9.6
+      ],
+      "size": [
+        8,
+        6.4,
+        13.6
+      ]
+    },
+    "code": "TCX-BD-176",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "61409",
+    "name": "斜面砖 18 2 x 1 x 0.667 Grille （历史型号）",
+    "subtitle": "摩托车复刻扩充 · 61409",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "~Slope Brick 18  2 x  1 x  0.667 Grille (Obsolete)",
+    "author": "Tim Gould [timgould]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/61409.dat",
+    "model": "/ldraw-vehicles/parts/61409.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 4,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "61409.dat"
+    ],
+    "sizeMm": [
+      8,
+      6.192,
+      16
+    ],
+    "boundsMm": {
+      "min": [
+        -4,
+        0,
+        -8
+      ],
+      "max": [
+        4,
+        6.192,
+        8
+      ],
+      "size": [
+        8,
+        6.192,
+        16
+      ]
+    },
+    "code": "TCX-BD-162",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "92280",
+    "name": "板 1 x 2 with Single Clip on Top",
+    "subtitle": "摩托车复刻扩充 · 92280",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Plate  1 x  2 with Single Clip on Top",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/92280.dat",
+    "model": "/ldraw-vehicles/parts/92280.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 26,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "92280.dat"
+    ],
+    "sizeMm": [
+      16,
+      7.2,
+      8
+    ],
+    "boundsMm": {
+      "min": [
+        -8,
+        -3.2,
+        -4
+      ],
+      "max": [
+        8,
+        4,
+        4
+      ],
+      "size": [
+        16,
+        7.2,
+        8
+      ]
+    },
+    "code": "TCX-BD-177",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "30414",
+    "name": "砖 1 x 4 带侧凸点",
+    "subtitle": "摩托车复刻扩充 · 30414",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Brick  1 x  4 with Studs on Side",
+    "author": "R. M. Rodinsky [dublar]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/30414.dat",
+    "model": "/ldraw-vehicles/parts/30414.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 9,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "30414.dat"
+    ],
+    "sizeMm": [
+      32,
+      11.2,
+      9.6
+    ],
+    "boundsMm": {
+      "min": [
+        -16,
+        -9.600000000000001,
+        -4
+      ],
+      "max": [
+        16,
+        1.6,
+        5.6
+      ],
+      "size": [
+        32,
+        11.2,
+        9.6
+      ]
+    },
+    "code": "TCX-BD-216",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "3660a",
+    "name": "斜面砖 45 2 x 2 倒置 无内止挡环 （历史型号）",
+    "subtitle": "摩托车复刻扩充 · 3660a",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "~Slope Brick 45  2 x  2 Inverted without Inner Stopper Ring (Obsolete)",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3660a.dat",
+    "model": "/ldraw-vehicles/parts/3660a.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 16,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "8838-1",
+      "Shock Cycle",
+      "避震摩托",
+      "3660"
+    ],
+    "usedIn": [
+      "8838-1"
+    ],
+    "modelReferences": [
+      "3660.dat"
+    ],
+    "sizeMm": [
+      16,
+      11.2,
+      16
+    ],
+    "boundsMm": {
+      "min": [
+        -8,
+        -9.600000000000001,
+        -4
+      ],
+      "max": [
+        8,
+        1.6,
+        12
+      ],
+      "size": [
+        16,
+        11.2,
+        16
+      ]
+    },
+    "code": "TCX-BD-291",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "30602",
+    "name": "弧面斜砖 上盖 2×2×1",
+    "subtitle": "LDraw · 30602",
+    "category": "外观",
+    "color": "#9ba4af",
+    "description": "Slope Brick Curved Top  2 x  2 x  1",
+    "author": "Chris Dee [cwdee]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/30602.dat",
+    "model": "/ldraw-vehicles/parts/30602.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 12,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 46,
+    "creditKey": "ldraw/parts/30602.dat",
+    "aliases": [
+      "Slope Brick Curved Top  2 x  2 x  1",
+      "Slope Brick Curved Top 2 x 2 x 1",
+      "30602.dat",
+      "外观",
+      "弧面斜砖 上盖 2×2×1"
+    ]
+  },
+  {
+    "id": "3002",
+    "name": "积木砖 2×3",
+    "subtitle": "LDraw · 3002",
+    "category": "砖块",
+    "color": "#9ba4af",
+    "description": "Brick  2 x  3",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3002.dat",
+    "model": "/ldraw-vehicles/parts/3002.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 8,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 51,
+    "creditKey": "ldraw/parts/3002.dat",
+    "aliases": [
+      "Brick  2 x  3",
+      "Brick 2 x 3",
+      "3002.dat",
+      "砖块",
+      "积木砖 2×3"
+    ]
+  },
+  {
+    "id": "93595",
+    "name": "轮毂 6.4×11 with 8 Y-Shaped Spokes",
+    "subtitle": "LDraw · 93595",
+    "category": "车轮",
+    "color": "#9ba4af",
+    "description": "Wheel Rim  6.4 x 11 with  8 Y-Shaped Spokes",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/93595.dat",
+    "model": "/ldraw-vehicles/parts/93595.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 38,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 12,
+    "creditKey": "ldraw/parts/93595.dat",
+    "aliases": [
+      "Wheel Rim  6.4 x 11 with  8 Y-Shaped Spokes",
+      "Wheel Rim 6.4 x 11 with 8 Y-Shaped Spokes",
+      "93595.dat",
+      "车轮",
+      "轮毂 6.4×11 with 8 Y-Shaped Spokes"
+    ]
+  },
+  {
+    "id": "2458",
+    "name": "积木砖 1×2 with Pin",
+    "subtitle": "LDraw · 2458",
+    "category": "砖块",
+    "color": "#9ba4af",
+    "description": "Brick  1 x  2 with Pin",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/2458.dat",
+    "model": "/ldraw-vehicles/parts/2458.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 18,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 24,
+    "creditKey": "ldraw/parts/2458.dat",
+    "aliases": [
+      "Brick  1 x  2 with Pin",
+      "Brick 1 x 2 with Pin",
+      "2458.dat",
+      "砖块",
+      "积木砖 1×2 with Pin"
+    ]
+  },
+  {
+    "id": "60700",
+    "name": "轮胎 12/ 40×11 Wide",
+    "subtitle": "LDraw · 60700",
+    "category": "车轮",
+    "color": "#9ba4af",
+    "description": "=Tyre 12/ 40 x 11 Wide",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/60700.dat",
+    "model": "/ldraw-vehicles/parts/60700.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 9,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 24,
+    "creditKey": "ldraw/parts/60700.dat",
+    "aliases": [
+      "=Tyre 12/ 40 x 11 Wide",
+      "60700.dat",
+      "车轮",
+      "轮胎 12/ 40×11 Wide"
+    ]
+  },
+  {
+    "id": "4600",
+    "name": "薄板 2×2 with 2 Wheel Pins",
+    "subtitle": "LDraw · 4600",
+    "category": "板件",
+    "color": "#9ba4af",
+    "description": "Plate  2 x  2 with 2 Wheel Pins",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/4600.dat",
+    "model": "/ldraw-vehicles/parts/4600.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 31,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 28,
+    "creditKey": "ldraw/parts/4600.dat",
+    "aliases": [
+      "Plate  2 x  2 with 2 Wheel Pins",
+      "Plate 2 x 2 with 2 Wheel Pins",
+      "4600.dat",
+      "板件",
+      "薄板 2×2 with 2 Wheel Pins"
+    ]
+  },
+  {
+    "id": "87697",
+    "name": "轮胎 12/ 40×11 Wide with Centre Band",
+    "subtitle": "LDraw · 87697",
+    "category": "车轮",
+    "color": "#9ba4af",
+    "description": "Tyre 12/ 40 x 11 Wide with Centre Band",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/87697.dat",
+    "model": "/ldraw-vehicles/parts/87697.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 10,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 24,
+    "creditKey": "ldraw/parts/87697.dat",
+    "aliases": [
+      "Tyre 12/ 40 x 11 Wide with Centre Band",
+      "87697.dat",
+      "车轮",
+      "轮胎 12/ 40×11 Wide with Centre Band"
+    ]
+  },
+  {
+    "id": "30648",
+    "name": "轮胎 14/ 25×17 Shallow Staggered Treads",
+    "subtitle": "LDraw · 30648",
+    "category": "车轮",
+    "color": "#9ba4af",
+    "description": "Tyre 14/ 25 x 17 Shallow Staggered Treads",
+    "author": "Rene Rechthaler [Blechtaler]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/30648.dat",
+    "model": "/ldraw-vehicles/parts/30648.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 11,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 24,
+    "creditKey": "ldraw/parts/30648.dat",
+    "aliases": [
+      "Tyre 14/ 25 x 17 Shallow Staggered Treads",
+      "30648.dat",
+      "车轮",
+      "轮胎 14/ 25×17 Shallow Staggered Treads"
+    ]
+  },
+  {
+    "id": "4589",
+    "name": "锥体 1×1",
+    "subtitle": "LDraw · 4589",
+    "category": "外观",
+    "color": "#9ba4af",
+    "description": "Cone  1 x  1",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/4589.dat",
+    "model": "/ldraw-vehicles/parts/4589.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 18,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 35,
+    "creditKey": "ldraw/parts/4589.dat",
+    "aliases": [
+      "Cone  1 x  1",
+      "Cone 1 x 1",
+      "4589.dat",
+      "外观",
+      "锥体 1×1"
+    ]
+  },
+  {
+    "id": "6091",
+    "name": "积木砖 2×1×1.333 弧面",
+    "subtitle": "LDraw · 6091",
+    "category": "砖块",
+    "color": "#9ba4af",
+    "description": "Brick  2 x  1 x  1.333 with Curved Top",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/6091.dat",
+    "model": "/ldraw-vehicles/parts/6091.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 13,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 149,
+    "creditKey": "ldraw/parts/6091.dat",
+    "aliases": [
+      "Brick  2 x  1 x  1.333 with Curved Top",
+      "Brick 2 x 1 x 1.333 with Curved Top",
+      "6091.dat",
+      "砖块",
+      "积木砖 2×1×1.333 弧面"
+    ]
+  },
+  {
+    "id": "44674",
+    "name": "轮拱 3×4 Overhanging",
+    "subtitle": "LDraw · 44674",
+    "category": "外观",
+    "color": "#9ba4af",
+    "description": "Car Mudguard  3 x  4 Overhanging",
+    "author": "Michael Heidemann [mikeheide]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/44674.dat",
+    "model": "/ldraw-vehicles/parts/44674.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 10,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 34,
+    "creditKey": "ldraw/parts/44674.dat",
+    "aliases": [
+      "Car Mudguard  3 x  4 Overhanging",
+      "Car Mudguard 3 x 4 Overhanging",
+      "44674.dat",
+      "外观",
+      "轮拱 3×4 Overhanging"
+    ]
+  },
+  {
+    "id": "3938",
+    "name": "铰链 1×2 上盖",
+    "subtitle": "LDraw · 3938",
+    "category": "连接件",
+    "color": "#9ba4af",
+    "description": "Hinge  1 x  2 Top",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3938.dat",
+    "model": "/ldraw-vehicles/parts/3938.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 20,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 58,
+    "creditKey": "ldraw/parts/3938.dat",
+    "aliases": [
+      "Hinge  1 x  2 Top",
+      "Hinge 1 x 2 Top",
+      "3938.dat",
+      "连接件",
+      "铰链 1×2 上盖"
+    ]
+  },
+  {
+    "id": "15712",
+    "name": "光面板 1×1 带夹扣 (Thick C-Clip)",
+    "subtitle": "LDraw · 15712",
+    "category": "板件",
+    "color": "#9ba4af",
+    "description": "Tile  1 x  1 with Clip (Thick C-Clip)",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/15712.dat",
+    "model": "/ldraw-vehicles/parts/15712.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 13,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 57,
+    "creditKey": "ldraw/parts/15712.dat",
+    "aliases": [
+      "Tile  1 x  1 with Clip (Thick C-Clip)",
+      "Tile 1 x 1 with Clip (Thick C-Clip)",
+      "15712.dat",
+      "板件",
+      "光面板 1×1 带夹扣 (Thick C-Clip)"
+    ]
+  },
+  {
+    "id": "60470a",
+    "name": "薄板 1×2 with 2 Clips Horizontal (Thick U-Clips)",
+    "subtitle": "LDraw · 60470a",
+    "category": "板件",
+    "color": "#9ba4af",
+    "description": "Plate  1 x  2 with  2 Clips Horizontal (Thick U-Clips)",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/60470a.dat",
+    "model": "/ldraw-vehicles/parts/60470a.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 19,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 20,
+    "creditKey": "ldraw/parts/60470a.dat",
+    "aliases": [
+      "Plate  1 x  2 with  2 Clips Horizontal (Thick U-Clips)",
+      "Plate 1 x 2 with 2 Clips Horizontal (Thick U-Clips)",
+      "60470a.dat",
+      "板件",
+      "薄板 1×2 with 2 Clips Horizontal (Thick U-Clips)"
+    ]
+  },
+  {
+    "id": "30155",
+    "name": "轮毂 8×18 with 12 Spokes and Peghole",
+    "subtitle": "LDraw · 30155",
+    "category": "车轮",
+    "color": "#9ba4af",
+    "description": "Wheel Rim  8 x 18 with 12 Spokes and Peghole",
+    "author": "C.L.Rasmussen [johnny-thunder]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/30155.dat",
+    "model": "/ldraw-vehicles/parts/30155.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 10,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 4,
+    "creditKey": "ldraw/parts/30155.dat",
+    "aliases": [
+      "Wheel Rim  8 x 18 with 12 Spokes and Peghole",
+      "Wheel Rim 8 x 18 with 12 Spokes and Peghole",
+      "30155.dat",
+      "车轮",
+      "轮毂 8×18 with 12 Spokes and Peghole"
+    ]
+  },
+  {
+    "id": "50861",
+    "name": "轮胎 6/ 58×14 Offset Tread",
+    "subtitle": "LDraw · 50861",
+    "category": "车轮",
+    "color": "#9ba4af",
+    "description": "Tyre  6/ 58 x 14 Offset Tread",
+    "author": "Tim Gould [timgould]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/50861.dat",
+    "model": "/ldraw-vehicles/parts/50861.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 4,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 4,
+    "creditKey": "ldraw/parts/50861.dat",
+    "aliases": [
+      "Tyre  6/ 58 x 14 Offset Tread",
+      "Tyre 6/ 58 x 14 Offset Tread",
+      "50861.dat",
+      "车轮",
+      "轮胎 6/ 58×14 Offset Tread"
+    ]
+  },
+  {
+    "id": "29119",
+    "name": "弧面砖 2 x 1 带缺口 右",
+    "subtitle": "摩托车复刻扩充 · 29119",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Slope Brick Curved  2 x  1 with Cutout Right",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/29119.dat",
+    "model": "/ldraw-vehicles/parts/29119.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 11,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "29119.dat"
+    ],
+    "sizeMm": [
+      8,
+      6.4,
+      14.8
+    ],
+    "boundsMm": {
+      "min": [
+        -4,
+        0,
+        -8
+      ],
+      "max": [
+        4,
+        6.4,
+        6.800000000000001
+      ],
+      "size": [
+        8,
+        6.4,
+        14.8
+      ]
+    },
+    "code": "TCX-BD-234",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "29120",
+    "name": "弧面砖 2 x 1 带缺口 左",
+    "subtitle": "摩托车复刻扩充 · 29120",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Slope Brick Curved  2 x  1 with Cutout Left",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/29120.dat",
+    "model": "/ldraw-vehicles/parts/29120.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 10,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "29120.dat"
+    ],
+    "sizeMm": [
+      8,
+      6.4,
+      14.8
+    ],
+    "boundsMm": {
+      "min": [
+        -4,
+        0,
+        -8
+      ],
+      "max": [
+        4,
+        6.4,
+        6.800000000000001
+      ],
+      "size": [
+        8,
+        6.4,
+        14.8
+      ]
+    },
+    "code": "TCX-BD-235",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  },
+  {
+    "id": "24299",
+    "name": "翼板 2×2 Left",
+    "subtitle": "LDraw · 24299",
+    "category": "外观",
+    "color": "#9ba4af",
+    "description": "Wing  2 x  2 Left",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/24299.dat",
+    "model": "/ldraw-vehicles/parts/24299.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 18,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 16,
+    "creditKey": "ldraw/parts/24299.dat",
+    "aliases": [
+      "Wing  2 x  2 Left",
+      "Wing 2 x 2 Left",
+      "24299.dat",
+      "外观",
+      "翼板 2×2 Left"
+    ]
+  },
+  {
+    "id": "24307",
+    "name": "翼板 2×2 Right",
+    "subtitle": "LDraw · 24307",
+    "category": "外观",
+    "color": "#9ba4af",
+    "description": "Wing  2 x  2 Right",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/24307.dat",
+    "model": "/ldraw-vehicles/parts/24307.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 18,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 16,
+    "creditKey": "ldraw/parts/24307.dat",
+    "aliases": [
+      "Wing  2 x  2 Right",
+      "Wing 2 x 2 Right",
+      "24307.dat",
+      "外观",
+      "翼板 2×2 Right"
+    ]
+  },
+  {
+    "id": "36840",
+    "name": "支架 1 x 1 - 1 x 1 Up",
+    "subtitle": "摩托车复刻扩充 · 36840",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Bracket  1 x  1 -  1 x  1 Up",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/36840.dat",
+    "model": "/ldraw-vehicles/parts/36840.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 17,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "36840.dat"
+    ],
+    "sizeMm": [
+      8,
+      8,
+      11.2
+    ],
+    "boundsMm": {
+      "min": [
+        -4,
+        -3.2,
+        -4
+      ],
+      "max": [
+        4,
+        4.800000000000001,
+        7.200000000000001
+      ],
+      "size": [
+        8,
+        8,
+        11.2
+      ]
+    },
+    "code": "TCX-BD-245",
+    "library": "ldraw-vehicles",
+    "format": "mpd"
+  }
+]

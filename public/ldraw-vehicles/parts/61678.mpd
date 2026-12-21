@@ -1,0 +1,384 @@
+0 FILE 61678.dat
+0 Slope Brick Curved  4 x  1
+0 Name: 61678.dat
+0 Author: Tim Gould [timgould]
+0 !LDRAW_ORG Part UPDATE 2014-01
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !KEYWORDS curve, wedge
+
+0 !HISTORY 2009-09-03 [PTadmin] Official Update 2009-02
+0 !HISTORY 2013-12-31 [Philo] Subparted for patterns, used curved primitive for top, improved bottom details
+0 !HISTORY 2014-06-21 [PTadmin] Official Update 2014-01
+
+
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\61678s01.dat
+1 16 10 149.253 40 0 -20 0 -149.253 0 0 0 0 -160 48\1-12cyli.dat
+0 FILE 48/1-12chrd.dat
+0 Hi-Res Chord 0.0833
+0 Name: 48\1-12chrd.dat
+0 Author: Willy Tschager [Holly-Wood]
+0 !LDRAW_ORG 48_Primitive UPDATE 2024-01
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
+0 !HISTORY 2024-01-09 [Holly-Wood] Complete re-write, original by westrate
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+4 16 .866 0 .5 1 0 0 .9914 0 .1305 .9239 0 .3827
+3 16 .9239 0 .3827 .9914 0 .1305 .9659 0 .2588
+0 // Build by LDPartEditor (PrimGen 2.X)
+0 FILE 48/1-12cyli.dat
+0 Hi-Res Cylinder 0.0833
+0 Name: 48\1-12cyli.dat
+0 Author: Willy Tschager [Holly-Wood]
+0 !LDRAW_ORG 48_Primitive UPDATE 2024-01
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
+0 !HISTORY 2024-01-08 [Holly-Wood] Complete regeneration, original by westrate
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+4 16 0.9914 0 0.1305 1 0 0 1 1 0 0.9914 1 0.1305
+4 16 0.9659 0 0.2588 0.9914 0 0.1305 0.9914 1 0.1305 0.9659 1 0.2588
+4 16 0.9239 0 0.3827 0.9659 0 0.2588 0.9659 1 0.2588 0.9239 1 0.3827
+4 16 0.866 0 0.5 0.9239 0 0.3827 0.9239 1 0.3827 0.866 1 0.5
+0 // conditional lines
+5 24 1 1 0 1 0 0 1 1 -0.1317 0.9914 1 0.1305
+5 24 0.9914 1 0.1305 0.9914 0 0.1305 1 1 0 0.9659 1 0.2588
+5 24 0.9659 1 0.2588 0.9659 0 0.2588 0.9914 1 0.1305 0.9239 1 0.3827
+5 24 0.9239 1 0.3827 0.9239 0 0.3827 0.9659 1 0.2588 0.866 1 0.5
+5 24 0.866 1 0.5 0.866 0 0.5 0.9239 1 0.3827 0.8002 1 0.614
+0 // Build by LDPartEditor (PrimGen 2.X)
+0 FILE 48/1-12edge.dat
+0 Hi-Res Circle 0.0833
+0 Name: 48\1-12edge.dat
+0 Author: Willy Tschager [Holly-Wood]
+0 !LDRAW_ORG 48_Primitive UPDATE 2024-01
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
+0 !HISTORY 2024-01-07 [Holly-Wood] Complete regeneration, original by westrate
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+2 24 1 0 0 0.9914 0 0.1305
+2 24 0.9914 0 0.1305 0.9659 0 0.2588
+2 24 0.9659 0 0.2588 0.9239 0 0.3827
+2 24 0.9239 0 0.3827 0.866 0 0.5
+0 // Build by LDPartEditor (PrimGen 2.X)
+0 FILE box2-5.dat
+0 Box with 2 Faces without 5 Edges
+0 Name: box2-5.dat
+0 Author: Steffen [Steffen]
+0 !LDRAW_ORG Primitive UPDATE 2003-03
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 2003-12-19 [PTadmin] Official Update 2003-03
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+
+
+2 24 1 1 1 -1 1 1
+2 24 1 1 -1 -1 1 -1
+2 24 1 -1 1 -1 -1 1
+2 24 -1 -1 1 -1 1 1
+2 24 1 -1 1 1 1 1
+2 24 -1 1 -1 -1 1 1
+2 24 1 1 -1 1 1 1
+4 16 1 1 1 1 1 -1 -1 1 -1 -1 1 1
+4 16 1 1 1 -1 1 1 -1 -1 1 1 -1 1
+0
+0 FILE box4-1.dat
+0 Box with 4 Faces without 1 Edge
+0 Name: box4-1.dat
+0 Author: Tore Eriksson [Tore_Eriksson]
+0 !LDRAW_ORG Primitive UPDATE 2012-01
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 1998-07-15 [PTadmin] Official Update 1998-07
+0 !HISTORY 2002-04-05 [hafhead] Made BFC compliant
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+
+2 24 1 1 1 -1 1 1
+2 24 -1 1 1 -1 1 -1
+2 24 -1 1 -1 1 1 -1
+2 24 1 1 -1 1 1 1
+2 24 1 0 1 -1 0 1
+2 24 -1 0 1 -1 0 -1
+2 24 1 0 -1 1 0 1
+2 24 1 0 1 1 1 1
+2 24 -1 0 1 -1 1 1
+2 24 1 0 -1 1 1 -1
+2 24 -1 0 -1 -1 1 -1
+4 16 -1 1 1 1 1 1 1 1 -1 -1 1 -1
+4 16 -1 1 1 -1 0 1 1 0 1 1 1 1
+4 16 -1 1 -1 -1 0 -1 -1 0 1 -1 1 1
+4 16 1 1 1 1 0 1 1 0 -1 1 1 -1
+0 FILE box5-1.dat
+0 Box with 5 Faces without 1 Edge
+0 Name: box5-1.dat
+0 Author: J.C. Tchang [tchang]
+0 !LDRAW_ORG Primitive UPDATE 2014-01
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 2014-06-21 [PTadmin] Official Update 2014-01
+
+
+2 24 1 1 1 -1 1 1
+2 24 -1 1 1 -1 1 -1
+2 24 -1 1 -1 1 1 -1
+2 24 1 1 -1 1 1 1
+2 24 1 0 1 -1 0 1
+2 24 -1 0 1 -1 0 -1
+2 24 1 0 -1 1 0 1
+2 24 1 0 1 1 1 1
+2 24 -1 0 1 -1 1 1
+2 24 1 0 -1 1 1 -1
+2 24 -1 0 -1 -1 1 -1
+4 16 -1 1 1 1 1 1 1 1 -1 -1 1 -1
+4 16 -1 1 1 -1 0 1 1 0 1 1 1 1
+4 16 -1 1 -1 -1 0 -1 -1 0 1 -1 1 1
+4 16 1 1 -1 1 0 -1 -1 0 -1 -1 1 -1
+4 16 1 1 1 1 0 1 1 0 -1 1 1 -1
+0 FILE rect.dat
+0 Rectangle
+0 Name: rect.dat
+0 Author: James Jessiman
+0 !LDRAW_ORG Primitive UPDATE 2010-01
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 2002-04-05 [hafhead] Added BFC statement
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2010-01-17 [mikeheide] changed winding to CCW
+0 !HISTORY 2010-04-05 [PTadmin] Official Update 2010-01
+
+
+2 24 1 0 1 -1 0 1
+2 24 -1 0 1 -1 0 -1
+2 24 -1 0 -1 1 0 -1
+2 24 1 0 -1 1 0 1
+4 16 -1 0 1 -1 0 -1 1 0 -1 1 0 1
+0
+0 FILE rect1.dat
+0 Rectangle with 1 Edge
+0 Name: rect1.dat
+0 Author: Chris Dee [cwdee]
+0 !LDRAW_ORG Primitive UPDATE 2010-01
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 2003-12-19 [PTadmin] Official Update 2003-03
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2010-01-17 [mikeheide] changed winding to CCW
+0 !HISTORY 2010-04-05 [PTadmin] Official Update 2010-01
+
+
+2 24 1 0 -1 1 0 1
+4 16 -1 0 1 -1 0 -1 1 0 -1 1 0 1
+0
+0 FILE rect2p.dat
+0 Rectangle with 2 Parallel Edges
+0 Name: rect2p.dat
+0 Author: Donald Sutter [technog]
+0 !LDRAW_ORG Primitive UPDATE 2010-01
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 2003-08-01 [PTadmin] Official Update 2003-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2010-01-17 [mikeheide] changed winding to CCW
+0 !HISTORY 2010-04-05 [PTadmin] Official Update 2010-01
+
+
+2 24 1 0 1 -1 0 1
+2 24 -1 0 -1 1 0 -1
+4 16 -1 0 1 -1 0 -1 1 0 -1 1 0 1
+0
+0 FILE rect3.dat
+0 Rectangle with 3 Edges
+0 Name: rect3.dat
+0 Author: Mark Kennedy [mkennedy]
+0 !LDRAW_ORG Primitive UPDATE 2010-01
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 2003-08-01 [PTadmin] Official Update 2003-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2010-01-17 [mikeheide] Change winding to CCW
+0 !HISTORY 2010-04-05 [PTadmin] Official Update 2010-01
+
+
+2 24 1 0 1 -1 0 1
+2 24 1 0 1 1 0 -1
+2 24 -1 0 1 -1 0 -1
+4 16 -1 0 1 -1 0 -1 1 0 -1 1 0 1
+0 //
+0 FILE s/61678s01.dat
+0 ~Slope Brick Curved  4 x  1 without Top Surface
+0 Name: s\61678s01.dat
+0 Author: Philippe Hurbain [Philo]
+0 !LDRAW_ORG Subpart UPDATE 2014-01
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 2014-06-21 [PTadmin] Official Update 2014-01
+
+
+1 16 0 22 -40 -10 0 0 0 0 2 0 1 0 rect.dat
+1 16 0 4 40 10 0 0 0 0 4 0 -1 0 rect.dat
+4 16 -10 24 -40 -6 24 -36 6 24 -36 10 24 -40
+4 16 10 24 0 6 24 -4 -6 24 -4 -10 24 0
+4 16 -10 24 -40 -10 24 0 -6 24 -4 -6 24 -36
+4 16 10 24 0 10 24 -40 6 24 -36 6 24 -4
+2 24 10 24 0 -10 24 0
+2 24 -10 24 0 -10 16 0
+2 24 6 16 0 10 16 0
+2 24 -10 16 0 -6 16 0
+2 24 10 16 0 10 24 0
+4 16 -10 24 0 -6 16 0 6 16 0 10 24 0
+3 16 -10 24 0 -10 16 0 -6 16 0
+3 16 6 16 0 10 16 0 10 24 0
+4 16 10 16 20 6 16 16 -6 16 16 -10 16 20
+4 16 -10 16 0 -10 16 20 -6 16 16 -6 16 0
+4 16 10 16 0 6 16 0 6 16 16 10 16 20
+2 24 10 16 20 -10 16 20
+2 24 -10 16 20 -10 8 20
+2 24 6 8 20 10 8 20
+2 24 -10 8 20 -6 8 20
+2 24 10 8 20 10 16 20
+4 16 -10 16 20 -6 8 20 6 8 20 10 16 20
+3 16 -10 16 20 -10 8 20 -6 8 20
+3 16 6 8 20 10 8 20 10 16 20
+4 16 10 8 40 6 8 36 -6 8 36 -10 8 40
+4 16 -10 8 20 -10 8 40 -6 8 36 -6 8 20
+4 16 10 8 20 6 8 20 6 8 36 10 8 40
+0 BFC INVERTNEXT
+1 16 0 22 -34 6 0 0 0 -2 0 0 0 -2 box2-5.dat
+0 BFC INVERTNEXT
+1 16 0 8 28 -6 0 0 0 -4 0 0 0 8 box5-1.dat
+1 16 0 7.5 8 0 0 6 -1.5 -4 0 8 0 0 rect2p.dat
+4 16 -6 9 0 -6 16 0 -6 16 16 -6 6 16
+4 16 6 9 0 6 6 16 6 16 16 6 16 0
+2 24 -6 16 16 -6 16 0
+2 24 6 16 16 6 16 0
+1 16 0 11 16 6 0 0 0 0 -5 0 1 0 rect.dat
+1 16 0 12.5 0 -6 0 0 0 0 -3.5 0 -1 0 rect3.dat
+4 16 6 12 -4 6 16 -20 -6 16 -20 -6 12 -4
+4 16 6 16 -20 6 20 -32 -6 20 -32 -6 16 -20
+4 16 -6 12 -4 -6 16 -20 -6 24 -20 -6 24 -4
+4 16 6 12 -4 6 24 -4 6 24 -20 6 16 -20
+2 24 -6 12 -4 -6 16 -20
+2 24 6 12 -4 6 16 -20
+4 16 -6 16 -20 -6 20 -32 -6 24 -32 -6 24 -20
+4 16 6 16 -20 6 24 -20 6 24 -32 6 20 -32
+2 24 -6 16 -20 -6 20 -32
+2 24 6 16 -20 6 20 -32
+4 16 -6 20 -36 -6 24 -36 -6 24 -32 -6 20 -32
+4 16 6 20 -36 6 20 -32 6 24 -32 6 24 -36
+1 16 0 18 -4 6 0 0 0 0 -6 0 1 0 rect.dat
+2 24 -6 24 -36 -6 24 -4
+2 24 6 24 -36 6 24 -4
+2 24 -10 24 -40 -10 24 0
+2 24 10 24 -40 10 24 0
+2 24 -10 16 0 -10 16 20
+2 24 10 16 0 10 16 20
+2 24 -10 8 20 -10 8 40
+2 24 10 8 20 10 8 40
+5 24 6 16 -20 -6 16 -20 -6 12 -4 6 20 -32
+1 16 -10 149.254 40 0 1 0 -149.254 0 0 0 0 -159.993 48\1-12edge.dat
+1 16 -10 149.254 40 0 1 0 -149.254 0 0 0 0 -159.993 48\1-12chrd.dat
+1 16 10 149.254 40 0 -1 0 -149.254 0 0 0 0 -159.993 48\1-12edge.dat
+1 16 10 149.254 40 0 -1 0 -149.254 0 0 0 0 -159.993 48\1-12chrd.dat
+4 16 -10 16 0 -10 24 0 -10 24 -40 -10 20 -40
+3 16 -10 20 -40 -10 8 20 -10 16 0
+3 16 -10 16 0 -10 8 20 -10 16 20
+3 16 -10 8 20 -10 0 40 -10 8 40
+3 16 -10 20 -40 -10 0 40 -10 8 20
+4 16 10 20 -40 10 24 -40 10 24 0 10 16 0
+3 16 10 16 0 10 8 20 10 20 -40
+3 16 10 16 20 10 8 20 10 16 0
+3 16 10 8 40 10 0 40 10 8 20
+3 16 10 8 20 10 0 40 10 20 -40
+2 24 5 23.8 -16.5 3.5 23.8 -15
+2 24 5 23.8 -13.5 3.5 23.8 -15
+2 24 5 23.8 -26.5 3.5 23.8 -25
+2 24 5 23.8 -23.5 3.5 23.8 -25
+1 16 5.5 19.0875 -13.5 -0.5 0 0 0 0 -4.7125 0 -1 0 rect.dat
+4 16 5 23.8 -13.5 3.5 23.8 -15 3.5 14.75 -15 5 14.375 -13.5
+4 16 3.5 23.8 -15 5 23.8 -16.5 5 15.125 -16.5 3.5 14.75 -15
+1 16 5.5 19.4625 -16.5 0.5 0 0 0 0 -4.3375 0 1 0 rect.dat
+1 16 5.5 20.48335 -23.5 -0.5 0 0 0 0 -3.31665 0 -1 0 rect.dat
+4 16 5 23.8 -23.5 3.5 23.8 -25 3.5 17.6667 -25 5 17.1667 -23.5
+4 16 3.5 23.8 -25 5 23.8 -26.5 5 18.1667 -26.5 3.5 17.6667 -25
+1 16 5.5 20.98335 -26.5 0.5 0 0 0 0 -2.81665 0 1 0 rect.dat
+2 24 3.5 14.75 -15 3.5 23.8 -15
+2 24 3.5 17.6667 -25 3.5 23.8 -25
+2 24 5 15.125 -16.5 3.5 14.75 -15
+2 24 5 14.375 -13.5 3.5 14.75 -15
+2 24 5 18.1667 -26.5 3.5 17.6667 -25
+2 24 5 17.1667 -23.5 3.5 17.6667 -25
+1 16 5.5 23.8 -25 0.5 0 0 0 -1 0 0 0 -1.5 rect1.dat
+3 16 5 23.8 -23.5 5 23.8 -26.5 3.5 23.8 -25
+3 16 5 23.8 -13.5 5 23.8 -16.5 3.5 23.8 -15
+1 16 5.5 23.8 -15 0.5 0 0 0 -1 0 0 0 -1.5 rect1.dat
+2 24 -5 23.8 -16.5 -3.5 23.8 -15
+2 24 -5 23.8 -13.5 -3.5 23.8 -15
+2 24 -5 23.8 -26.5 -3.5 23.8 -25
+2 24 -5 23.8 -23.5 -3.5 23.8 -25
+1 16 -5.5 19.0875 -13.5 0.5 0 0 0 0 4.7125 0 -1 0 rect.dat
+4 16 -5 14.375 -13.5 -3.5 14.75 -15 -3.5 23.8 -15 -5 23.8 -13.5
+4 16 -3.5 14.75 -15 -5 15.125 -16.5 -5 23.8 -16.5 -3.5 23.8 -15
+1 16 -5.5 19.4625 -16.5 -0.5 0 0 0 0 4.3375 0 1 0 rect.dat
+1 16 -5.5 20.48335 -23.5 0.5 0 0 0 0 3.31665 0 -1 0 rect.dat
+4 16 -5 17.1667 -23.5 -3.5 17.6667 -25 -3.5 23.8 -25 -5 23.8 -23.5
+4 16 -3.5 17.6667 -25 -5 18.1667 -26.5 -5 23.8 -26.5 -3.5 23.8 -25
+1 16 -5.5 20.98335 -26.5 -0.5 0 0 0 0 2.81665 0 1 0 rect.dat
+2 24 -3.5 14.75 -15 -3.5 23.8 -15
+2 24 -3.5 17.6667 -25 -3.5 23.8 -25
+2 24 -5 15.125 -16.5 -3.5 14.75 -15
+2 24 -5 14.375 -13.5 -3.5 14.75 -15
+2 24 -5 18.1667 -26.5 -3.5 17.6667 -25
+2 24 -5 17.1667 -23.5 -3.5 17.6667 -25
+1 16 -5.5 23.8 -25 -0.5 0 0 0 -1 0 0 0 1.5 rect1.dat
+3 16 -3.5 23.8 -25 -5 23.8 -26.5 -5 23.8 -23.5
+3 16 -3.5 23.8 -15 -5 23.8 -16.5 -5 23.8 -13.5
+1 16 -5.5 23.8 -15 -0.5 0 0 0 -1 0 0 0 1.5 rect1.dat
+1 16 0 4 22 1.5 0 0 0 4 0 0 0 2 box4-1.dat
+1 16 0 16 2 1.5 0 0 0 -1 0 0 0 2 rect.dat
+4 16 1.5 16 0 1.5 16 4 1.5 8.25 4 1.5 9 0
+1 16 0 12.125 4 -1.5 0 0 0 0 -3.875 0 -1 0 rect3.dat
+4 16 -1.5 16 4 -1.5 16 0 -1.5 9 0 -1.5 8.25 4
+2 24 -1.5 9 0 -1.5 16 0
+2 24 1.5 9 0 1.5 16 0
+2 24 -1.5 8.25 4 -1.5 9 0
+2 24 1.5 9 0 1.5 8.25 4
