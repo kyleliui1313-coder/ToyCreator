@@ -1,4 +1,5 @@
 import {Box3, Color, DirectionalLight, MathUtils, Mesh, Quaternion, ShadowMaterial, Vector3, VSMShadowMap} from 'three'
+import {PartOutlines} from './part-outlines'
 import {AssemblyEngine} from './assembly-engine'
 import type {AssemblyDocument} from './assembly'
 import type {Part, ViewName} from './types'
@@ -20,6 +21,19 @@ export class CreatorViewport extends AssemblyEngine {
   private readonly light = new DirectionalLight(0xffffff, .55)
   private readonly shadow = new ShadowMaterial({opacity: .24, depthWrite: false})
   private isCar = false
+  private readonly outlines = new PartOutlines()
+  private showOutlines = true
+
+  setOutlines(enabled: boolean) {
+    this.showOutlines = enabled
+    this.invalidate()
+  }
+
+  protected override renderFrame() {
+    super.renderFrame()
+    if (this.showOutlines) this.outlines.draw(this.renderer, this.camera)
+  }
+
   private flight: CameraFlight | null = null
   private readonly cancelFlight = () => {
     this.flight = null
@@ -153,6 +167,7 @@ export class CreatorViewport extends AssemblyEngine {
   override async sync(doc: AssemblyDocument, catalog: Part[]) {
     this.restoreColors()
     if (!await super.sync(doc, catalog)) return false
+    this.outlines.sync(this.content!)
     this.isCar = doc.instances.some(part => part.partId === 'ap1-f1-front-wing')
     this.renderer.domElement.classList.toggle('car-preview', this.isCar)
     const box = new Box3().setFromObject(this.content!)
@@ -178,6 +193,7 @@ export class CreatorViewport extends AssemblyEngine {
     this.restoreColors()
     this.renderer.domElement.removeEventListener('pointerdown', this.cancelFlight, {capture: true})
     this.renderer.domElement.removeEventListener('wheel', this.cancelFlight, {capture: true})
+    this.outlines.dispose()
     this.light.dispose()
     this.shadow.dispose()
     this.ground.geometry.dispose()

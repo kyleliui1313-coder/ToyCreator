@@ -10,7 +10,7 @@ function parse(text:string,ref:string,github=false){
  try{data=JSON.parse(text)}catch{throw Error('插件清单不是有效 JSON')}
  if(!data||typeof data.name!=='string'||!data.name.trim())throw Error('清单缺少插件名称 name')
  const plugin=normalizeManifest(data,{id:ref,name:data.name,sourceType:github?'github':'local',sourceRef:ref})
- if(!plugin.action&&!plugin.prompt)throw Error('仅支持带 prompt 或 action（sprue、tutorial）的插件清单')
+ if(!plugin.action&&!plugin.prompt)throw Error('仅支持带 prompt 或 action（sprue、tutorial、creator-model）的插件清单')
  return plugin
 }
 export async function fromFile(file:File){

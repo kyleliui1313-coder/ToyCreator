@@ -171,7 +171,7 @@ export class WorkshopEngine{
     this.beforeFrame(time);
     this.controls.update();
     this.selection?.update();
-    this.renderer.render(this.scene,this.camera);
+    this.renderFrame();
     if(this.controls.autoRotate||this.tail>0){this.tail=Math.max(0,this.tail-1);this.invalidate()}
   };
   async load(part:Part|null){
@@ -237,7 +237,8 @@ export class WorkshopEngine{
     const content=this.content.clone(true);const lines:THREE.Object3D[]=[];content.traverse(o=>{if(o instanceof THREE.LineSegments)lines.push(o)});for(const line of lines)line.removeFromParent();root.add(content);
     return await new GLTFExporter().parseAsync(root,{binary:true,onlyVisible:true}) as ArrayBuffer;
   }
-  screenshot(){this.renderer.render(this.scene,this.camera);return this.renderer.domElement.toDataURL('image/png')}
+  protected renderFrame(){this.renderer.render(this.scene,this.camera)}
+  screenshot(){this.renderFrame();return this.renderer.domElement.toDataURL('image/png')}
   async projectThumbnail(){
     if(this.destroyed)return;
     const source=this.renderer.domElement;
@@ -248,7 +249,7 @@ export class WorkshopEngine{
     preview.height=Math.max(1,Math.round(source.height*scale));
     const context=preview.getContext('2d');
     if(!context)return;
-    this.renderer.render(this.scene,this.camera);
+    this.renderFrame();
     context.drawImage(source,0,0,preview.width,preview.height);
     const blob=await new Promise<Blob|null>(resolve=>preview.toBlob(resolve,'image/webp',.82));
     if(!blob)return;
