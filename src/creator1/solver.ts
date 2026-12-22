@@ -55,17 +55,22 @@ const SNOT_HOST_PARTS = new Set(['44728','99207','99780','99781','99206','2436a'
 const SMOOTH_SKIN_PARTS = new Set([
   '3069b','3068b','3070b','2431','6636','63864','4162','2412b','98138',
   '11477','15068','93606','50950','93273','85984','54200','3040b','3039',
-  '3068bp81','3068bp87',
+  '3068bp81','3068bp87','44126','4150p01','50943','43712','98281',
 ]);
 const SEAT_PARTS = new Set(['4079']);
-const LONGITUDINAL_CURVED = new Set(['11477','15068','93606','50950','93273','54200','85984','3040b','3039']);
+const STEERING_PARTS = new Set(['3829c01']);
+const INTERIOR_PARTS = new Set(['4079', '3829c01']);
+const LONGITUDINAL_CURVED = new Set(['11477','15068','93606','50950','93273','54200','85984','3040b','3039','44126']);
 
 const COLOR_WORDS: readonly [string,string][] = [
   ['珊瑚','#e87a5a'],['coral','#e87a5a'],
   ['橙','#e85d19'],['橘','#e85d19'],['orange','#e85d19'],
   ['红','#c82428'],['red','#c82428'],
   ['黄','#e8a317'],['金','#d4a017'],['yellow','#e8a317'],
+  ['青','#287c78'],['蒂芙尼','#287c78'],['teal','#287c78'],
+  ['深蓝','#173352'],['海蓝','#173352'],['navy','#173352'],
   ['蓝','#2563a8'],['blue','#2563a8'],
+  ['米','#e5d5b5'],['沙','#d8c29d'],['tan','#d8c29d'],
   ['白','#f2f4f7'],['white','#f2f4f7'],
   ['黑','#22262e'],['black','#22262e'],
   ['绿','#2d8a5b'],['green','#2d8a5b'],
@@ -74,14 +79,29 @@ const COLOR_WORDS: readonly [string,string][] = [
   ['银','#9ba3ae'],['灰','#707885'],['silver','#9ba3ae'],
 ];
 
-export type Creator1Preset = 'gt' | 'rally' | 'spyder' | 'coupe6';
+const FREE_PALETTES: readonly [string, string][] = [
+  ['#c82428', '#f2f4f7'], // Rosso Corsa Red + White
+  ['#e85d19', '#22262e'], // Papaya Orange + Stealth Black
+  ['#2563a8', '#f2f4f7'], // Classic Racing Blue + White
+  ['#2d8a5b', '#e5d5b5'], // British Racing Green + Tan
+  ['#e8a317', '#22262e'], // Canary Yellow + Black
+  ['#f2f4f7', '#c82428'], // Pearl White + Racing Red
+  ['#287c78', '#e5d5b5'], // Teal + Sand
+  ['#22262e', '#e85d19'], // Stealth Black + Orange
+  ['#e87a5a', '#5c1b29'], // Coral + Burgundy
+  ['#7a49a5', '#f2f4f7'], // Metallic Purple + White
+];
+
+export type Creator1Preset = 'free' | 'gt' | 'rally' | 'spyder' | 'coupe6';
 
 export type Creator1Request = {
   prompt: string;
   preset?: Creator1Preset;
-  width?: 6 | 8;
+  width?: 'auto' | 6 | 8;
   seed?: number;
   imageColor?: string;
+  minParts?: number;
+  maxParts?: number;
 };
 
 export type LocalBoxDef = [Vec3, Vec3]; // [center, halfExtents]
@@ -96,11 +116,28 @@ export type SeedTemplate = {
   connections: Mate[];
 };
 
+export type MinedSnotMotifChild = {
+  part_id: string;
+  rel_rot_idx: number;
+  rel_pos_mm: [number, number, number];
+};
+
+export type MinedSnotMotif = {
+  host_part: string;
+  children: MinedSnotMotifChild[];
+  example_car?: string;
+  count: number;
+};
+
 export type Creator1Meta = {
   version: string;
   params: string;
+  styleDim?: number;
+  styleBankMu?: number[][];
+  styleBankSpecs?: number[][];
   vocab: string[];
   maxHistLen: number;
+  motifs?: MinedSnotMotif[];
   geomTableShape: [number, number, number];
   geomTableF32B64: string;
   cubeRots: number[][]; // 24 x 9 row-major
@@ -112,7 +149,7 @@ export type Creator1Meta = {
 };
 
 export type Creator1Backend = {
-  runPlanner: (specVec: Float32Array) => Promise<{topH: Float32Array; sideW: Float32Array}>;
+  runPlanner: (specVec: Float32Array, styleZ: Float32Array) => Promise<{topH: Float32Array; sideW: Float32Array}>;
   runRanker: (inputs: {
     specVec: Float32Array;
     curPhase: number;
@@ -182,7 +219,7 @@ function decodeBase64F32(b64: string): Float32Array {
 }
 
 function mulberry32(seed: number): () => number {
-  let a = seed >>> 0;
+  let a = Math.imul((seed >>> 0) ^ 0x9e3779b9, 0x85ebca6b) >>> 0;
   return () => {
     a |= 0;
     a = (a + 0x6d2b79f5) | 0;
@@ -190,6 +227,80 @@ function mulberry32(seed: number): () => number {
     t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
     return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
   };
+}
+
+function randNormal(rng: () => number): number {
+  const u1 = Math.max(1e-7, rng());
+  const u2 = rng();
+  return Math.sqrt(-2.0 * Math.log(u1)) * Math.cos(2.0 * Math.PI * u2);
+}
+
+function sampleStyleZ(
+  rng: () => number,
+  specVec: Float32Array,
+  styleDim: number,
+  bankMu?: number[][],
+  bankSpecs?: number[][],
+  freeMode = false,
+): Float32Array {
+  const z = new Float32Array(styleDim);
+  if (bankMu && bankMu.length >= 2 && bankSpecs && bankSpecs.length === bankMu.length) {
+    const want8w = specVec[0] >= 0.82;
+    const wantOpen = specVec[6] > 0.5;
+    let pool: number[] = [];
+    for (let i = 0; i < bankSpecs.length; i++) {
+      const sp = bankSpecs[i];
+      const is8 = sp[0] >= 0.82;
+      const isOp = sp[6] > 0.5;
+      // Match standard 4-wheel wheelbase & length so specialty dragsters/6-wheelers don't distort standard GT/Spyder hulls
+      const wbOk = Math.abs(sp[3] - specVec[3]) <= 0.14 && sp[0] <= 0.98;
+      if (is8 === want8w && wbOk && (wantOpen || freeMode ? true : !isOp)) pool.push(i);
+    }
+    if (pool.length < 3) pool = bankMu.map((_, i) => i);
+    const idxA = pool[Math.floor(rng() * pool.length)];
+    let idxB = pool[Math.floor(rng() * pool.length)];
+    if (pool.length > 1 && idxB === idxA) idxB = pool[(pool.indexOf(idxA) + 1 + Math.floor(rng() * (pool.length - 1))) % pool.length];
+    const alpha = 0.25 + 0.50 * rng();
+    const a = bankMu[idxA], b = bankMu[idxB];
+    const noiseScale = freeMode ? 0.55 : 0.45;
+    for (let d = 0; d < styleDim; d++) {
+      z[d] = alpha * a[d] + (1 - alpha) * b[d] + noiseScale * randNormal(rng);
+    }
+    return z;
+  }
+  for (let d = 0; d < styleDim; d++) z[d] = 0.9 * randNormal(rng);
+  return z;
+}
+
+function reorderWithTempSample(
+  ranked: number[],
+  scores: Float32Array | number[],
+  rng: () => number,
+  temp: number,
+  topK: number,
+): void {
+  if (temp <= 0.03 || ranked.length <= 1) return;
+  const maxS = scores[ranked[0]];
+  const tk = Math.min(topK, ranked.length);
+  const probs: number[] = [];
+  let sumP = 0;
+  for (let k = 0; k < tk; k++) {
+    const gap = scores[ranked[k]] - maxS;
+    const p = gap < -3.5 ? 0 : Math.exp(gap / temp);
+    probs.push(p);
+    sumP += p;
+  }
+  if (sumP <= 0) return;
+  let u = rng() * sumP;
+  let pickPos = 0;
+  for (let k = 0; k < tk; k++) {
+    u -= probs[k];
+    if (u <= 0) { pickPos = k; break; }
+  }
+  if (pickPos > 0) {
+    const [chosen] = ranked.splice(pickPos, 1);
+    ranked.unshift(chosen);
+  }
 }
 
 function rotMat3(rotDeg: Vec3): [number,number,number,number,number,number,number,number,number] {
@@ -386,35 +497,85 @@ class FastCollisionSnapshot {
   }
 }
 
-export function parseCreator1Prompt(req: Creator1Request) {
+export function parseCreator1Prompt(req: Creator1Request, rng?: () => number) {
   const text = (req.prompt ?? '').trim();
   const low = text.toLowerCase();
   const preset: Creator1Preset = req.preset ?? 'gt';
+  const isFree = preset === 'free';
+  const rand = rng ?? mulberry32((req.seed ?? 300) ^ 0x51a7c3);
 
+  // 1. Width keyword encoding (prompt > explicit width selector > free seed roll > preset default)
   let chassisMode: 'low8_sc' | 'low6_sc';
-  if (req.width === 6 || /6\s*格|6w|6-?stud|紧凑|保时捷|911/.test(low)) {
+  if (/6\s*格|6w|6-?stud|紧凑|保时捷|911/.test(low)) {
     chassisMode = 'low6_sc';
-  } else if (req.width === 8 || /8\s*格|8w|8-?stud|宽体/.test(low)) {
+  } else if (/8\s*格|8w|8-?stud|宽体/.test(low)) {
     chassisMode = 'low8_sc';
+  } else if (req.width === 6) {
+    chassisMode = 'low6_sc';
+  } else if (req.width === 8) {
+    chassisMode = 'low8_sc';
+  } else if (isFree || req.width === 'auto') {
+    chassisMode = rand() < 0.72 ? 'low8_sc' : 'low6_sc';
   } else {
     chassisMode = preset === 'coupe6' ? 'low6_sc' : 'low8_sc';
   }
 
-  const openTop = /敞篷|无顶|spyder|roadster|cabrio|barchetta/.test(low) || preset === 'spyder';
-  const isRally = /拉力|rally|越野|达喀尔/.test(low) || preset === 'rally';
-  const hasWing = !/无尾翼|不要尾翼|no wing/.test(low) && (
-    /尾翼|gt|赛车|超跑|wing|spoiler|lm/.test(low) || preset === 'gt' || preset === 'rally'
+  // 2. Body architecture keyword encoding (explicit keywords override; unspecified dims in free mode roll from seed!)
+  const explicitOpen = /敞篷|无顶|spyder|roadster|cabrio|barchetta/.test(low);
+  const explicitClosed = /硬顶|闭顶|封闭|coupe/.test(low);
+  const openTop = explicitOpen ? true : (explicitClosed ? false : (isFree ? rand() < 0.25 : preset === 'spyder'));
+
+  const explicitRally = /拉力|rally|越野|达喀尔/.test(low);
+  const isRally = explicitRally ? true : (isFree ? (!openTop && rand() < 0.22) : preset === 'rally');
+
+  const explicitTall = /高顶|suv|皮卡|货车|肌肉|muscle/.test(low);
+  const explicitLow = /低趴|超跑|gt|f1|赛用|流线/.test(low);
+  const isTall = explicitTall ? true : (explicitLow ? false : isRally);
+
+  const explicitNoWing = /无尾翼|不要尾翼|no wing/.test(low);
+  const explicitWing = /尾翼|大尾翼|gt|赛车|超跑|wing|spoiler|lm/.test(low);
+  const hasWing = explicitNoWing ? false : (
+    explicitWing ? !openTop : (isFree ? (!openTop && rand() < 0.55) : (!openTop && (preset === 'gt' || preset === 'rally')))
   );
 
+  // 3. Canopy preference keyword encoding
   let preferredCanopies: string[];
-  if (openTop) preferredCanopies = ['3823'];
-  else if (isRally) preferredCanopies = ['92583', '4176', '3823'];
-  else if (chassisMode === 'low6_sc') preferredCanopies = ['3823', '4176', '62360'];
-  else preferredCanopies = ['41751', '62360', '4176', '3823'];
+  if (/气泡|全玻璃|泡泡|bubble/.test(low) && chassisMode === 'low8_sc') {
+    preferredCanopies = ['41751', '4176', '62360', '3823'];
+  } else if (/斜风挡|拉力风挡/.test(low)) {
+    preferredCanopies = ['92583', '4176', '3823'];
+  } else if (/低风挡|小风挡/.test(low) || openTop) {
+    preferredCanopies = ['3823'];
+  } else if (isFree) {
+    const pool = chassisMode === 'low8_sc'
+      ? ['41751', '4176', '62360', '92583', '3823']
+      : ['3823', '4176', '62360', '92583'];
+    for (let i = pool.length - 1; i > 0; i--) {
+      const j = Math.floor(rand() * (i + 1));
+      [pool[i], pool[j]] = [pool[j], pool[i]];
+    }
+    preferredCanopies = pool;
+  } else if (isRally) {
+    preferredCanopies = ['92583', '4176', '3823'];
+  } else if (chassisMode === 'low6_sc') {
+    preferredCanopies = ['3823', '4176', '62360'];
+  } else {
+    preferredCanopies = ['41751', '4176', '62360', '3823'];
+  }
 
-  const foundColors: string[] = [];
+  // 4. Detail/smoothness keyword bias
+  const detailBias = /精细|丰富|赛化|复杂|细节/.test(low) ? 1 : (/简约|极简|轻巧|简洁/.test(low) ? -1 : 0);
+
+  // 5. Color keyword encoding (ordered by position in prompt; free mode draws from curated Speed Champions palettes!)
+  const colorHits: [number, string][] = [];
   for (const [kw, hx] of COLOR_WORDS) {
-    if (low.includes(kw) && !foundColors.includes(hx)) foundColors.push(hx);
+    const pos = low.indexOf(kw);
+    if (pos >= 0) colorHits.push([pos, hx]);
+  }
+  colorHits.sort((a, b) => a[0] - b[0]);
+  const foundColors: string[] = [];
+  for (const [, hx] of colorHits) {
+    if (!foundColors.includes(hx)) foundColors.push(hx);
   }
   let primaryHex: string;
   let accentHex: string;
@@ -424,8 +585,10 @@ export function parseCreator1Prompt(req: Creator1Request) {
   } else if (req.imageColor && /^#[0-9a-fA-F]{6}$/.test(req.imageColor)) {
     primaryHex = req.imageColor.toLowerCase();
     accentHex = '#f2f4f7';
+  } else if (isFree) {
+    [primaryHex, accentHex] = FREE_PALETTES[Math.floor(rand() * FREE_PALETTES.length)];
   } else {
-    const defaults: Record<Creator1Preset, [string, string]> = {
+    const defaults: Record<Exclude<Creator1Preset, 'free'>, [string, string]> = {
       gt: ['#e85d19', '#f2f4f7'],
       rally: ['#f2f4f7', '#e87e17'],
       spyder: ['#e87a5a', '#5c1b29'],
@@ -434,28 +597,58 @@ export function parseCreator1Prompt(req: Creator1Request) {
     [primaryHex, accentHex] = defaults[preset] ?? defaults.gt;
   }
 
+  // 6. Part count range (explicit UI range > inline prompt range like "120-200件" > auto)
+  let rawMin = typeof req.minParts === 'number' && Number.isFinite(req.minParts) && req.minParts > 0 ? Math.round(req.minParts) : undefined;
+  let rawMax = typeof req.maxParts === 'number' && Number.isFinite(req.maxParts) && req.maxParts > 0 ? Math.round(req.maxParts) : undefined;
+  if (rawMin === undefined && rawMax === undefined) {
+    const rangeM = low.match(/(\d{2,3})\s*[-~～到至]\s*(\d{2,3})\s*件?/);
+    if (rangeM) {
+      rawMin = Number(rangeM[1]);
+      rawMax = Number(rangeM[2]);
+    } else {
+      const singleM = low.match(/(\d{2,3})\s*件/);
+      if (singleM) {
+        const v = Number(singleM[1]);
+        rawMin = Math.max(70, v - 15);
+        rawMax = Math.min(310, v + 15);
+      }
+    }
+  }
+  if (rawMin !== undefined && rawMax !== undefined && rawMin > rawMax) {
+    [rawMin, rawMax] = [rawMax, rawMin];
+  }
+  const hardMaxParts = rawMax !== undefined ? Math.max(75, Math.min(310, rawMax)) : 310;
+  const targetMinParts = rawMin !== undefined ? Math.max(60, Math.min(hardMaxParts, rawMin)) : 0;
+
   const is8w = chassisMode === 'low8_sc';
+  const heightNorm = openTop ? 0.52 : (isTall ? 0.76 : (isRally ? 0.72 : (isFree ? 0.62 + 0.10 * rand() : 0.66)));
+  const smoothTarget = Math.max(0.28, Math.min(0.46, 0.36 + 0.04 * detailBias));
+  const snotTarget = Math.max(0.50, Math.min(0.95, 0.74 + 0.12 * detailBias));
   const specVec = new Float32Array([
     is8w ? 0.85 : 0.78,
     is8w ? 0.76 : 0.58,
-    openTop ? 0.52 : (isRally ? 0.72 : 0.66),
+    heightNorm,
     is8w ? 0.75 : 0.625,
     is8w ? 0.95 : 0.70,
     openTop ? 0.0 : 1.0,
     openTop ? 1.0 : 0.0,
     hasWing ? 1.0 : 0.0,
-    0.36,
-    0.74,
+    smoothTarget,
+    snotTarget,
     0.0,
-    0.52,
+    isTall ? 0.58 : 0.52,
   ]);
 
-  const titleBase = preset === 'rally' ? 'Creator 1 拉力车'
+  const titleBase = isFree ? 'Creator 1 自由设计'
+    : preset === 'rally' ? 'Creator 1 拉力车'
     : preset === 'spyder' ? 'Creator 1 敞篷跑车'
     : preset === 'coupe6' ? 'Creator 1 6格复古跑车'
     : 'Creator 1 GT 超跑';
 
-  return {chassisMode, primaryHex, accentHex, preferredCanopies, openTop, specVec, titleBase};
+  return {
+    chassisMode, primaryHex, accentHex, preferredCanopies, openTop, hasWing,
+    isFree, detailBias, targetMinParts, hardMaxParts, specVec, titleBase,
+  };
 }
 
 function v3RoleColor(
@@ -470,6 +663,7 @@ function v3RoleColor(
   const [x, y, z] = pos;
   if (CANOPY_PARTS.has(pid)) return '#274c6e';
   if (SEAT_PARTS.has(pid)) return '#b81d24';
+  if (STEERING_PARTS.has(pid)) return '#1c2026';
   if (SNOT_HOST_PARTS.has(pid)) return '#1c2026';
   if (phaseId === 4) {
     if (faceDir === 'front') {
@@ -487,12 +681,12 @@ function v3RoleColor(
       return primaryHex;
     }
     if (pid === '3068bp81' || pid === '3068bp87') return '#f2f4f7';
-    return y < 22.0 ? accentHex : primaryHex;
+    return y <= 17.5 ? accentHex : primaryHex;
   }
   if (pid === '3068bp81' || pid === '3068bp87') return '#f2f4f7';
   if (pid === '2412b') return '#2a2f38';
-  if (phaseId === 1 && y <= 14.5 && Math.abs(z) >= 18.0) return accentHex;
-  if (x <= -carHalfX + 28.0 && y >= 42.0) return '#1b1f24';
+  if (phaseId === 1 && y <= 14.5 && Math.abs(z) >= 18.0) return '#1b1f24';
+  if (x <= -carHalfX + 28.0 && y >= 40.0) return '#1b1f24';
   return primaryHex;
 }
 
@@ -779,15 +973,24 @@ function enumerateUprightMoves(params: {
   cockpitXRange: [number, number];
   cockpitHalfZ: number;
   cockpitYRange: [number, number];
+  canopyBox: [Vec3, Vec3] | null;
+  canopyIsBubble: boolean;
+  openTop: boolean;
+  beltlineY: number;
+  chassisYMm: number;
   snotHostMode: boolean;
   canopyOnly: boolean;
+  interiorMode?: boolean;
+  wingMode?: 'pylon' | 'deck' | 'blade' | null;
+  fineDensity?: boolean;
   maxCandidates: number;
 }): LegalMove[] {
   const {
     stepTag, phaseId, candPartIndices, vocab, cubeRots, sidewaysFlags, geomTable, partBoxes,
     insts, conns, boxLo, boxHi, carHalfX, carHalfZ, wheelXAbs, primaryHex, accentHex,
     curTopH, tgtTopH, curSideW, tgtSideW, cockpitXRange, cockpitHalfZ, cockpitYRange,
-    snotHostMode, canopyOnly, maxCandidates,
+    canopyBox, canopyIsBubble, openTop, beltlineY, chassisYMm,
+    snotHostMode, canopyOnly, interiorMode, wingMode, fineDensity, maxCandidates,
   } = params;
 
   const byId = new Map(insts.map(i => [i.id, i]));
@@ -826,7 +1029,7 @@ function enumerateUprightMoves(params: {
   }
   if (!anchorStuds.length) return [];
 
-  let maxAnchors = 44;
+  let maxAnchors = fineDensity ? 88 : 44;
   if (canopyOnly) {
     anchorStuds.sort((a, b) =>
       (Math.round(b.wp.y * 10) - Math.round(a.wp.y * 10)) ||
@@ -840,14 +1043,15 @@ function enumerateUprightMoves(params: {
       const sb = Math.max(Math.abs(b.wp.x) - (carHalfX - 24), Math.abs(b.wp.z) - (carHalfZ - 12));
       return (sb - sa) || (Math.round(a.wp.y * 10) - Math.round(b.wp.y * 10));
     });
-    maxAnchors = 48;
+    maxAnchors = fineDensity ? 84 : 48;
   } else if (phaseId === 3) {
+    // Include BOTH roof/deck AND lower front-hood/nose exposed studs so the hood is never left unskinned!
     anchorStuds.sort((a, b) =>
+      (b.wp.x - a.wp.x) ||
       (Math.round(b.wp.y * 10) - Math.round(a.wp.y * 10)) ||
-      (Math.abs(a.wp.z) - Math.abs(b.wp.z)) ||
-      (a.wp.x - b.wp.x),
+      (Math.abs(a.wp.z) - Math.abs(b.wp.z)),
     );
-    maxAnchors = 64;
+    maxAnchors = fineDensity ? 180 : 128;
   } else {
     anchorStuds.sort((a, b) =>
       (Math.round(a.wp.y * 10) - Math.round(b.wp.y * 10)) ||
@@ -875,11 +1079,17 @@ function enumerateUprightMoves(params: {
     if (!studHoles.length) continue;
     const isCanopy = CANOPY_PARTS.has(pid);
     const isSeat = SEAT_PARTS.has(pid);
+    const isSteer = STEERING_PARTS.has(pid);
+    const isInterior = INTERIOR_PARTS.has(pid);
     const isSnotHost = SNOT_HOST_PARTS.has(pid);
 
     let probeHoles: ConnectionPort[];
-    if (isCanopy || canopyOnly) {
+    if (isCanopy || canopyOnly || isInterior || wingMode) {
       probeHoles = studHoles;
+    } else if (phaseId === 2) {
+      // Roof bridge plates need edge/corner holes so they snap cleanly onto 2-stud windshields (92583/3823) & rear C-pillars!
+      const stride = Math.max(1, Math.floor(studHoles.length / 8));
+      probeHoles = studHoles.filter((_, idx) => idx % stride === 0).slice(0, 8);
     } else {
       probeHoles = [studHoles[0]];
       if (studHoles.length >= 3) probeHoles.push(studHoles[Math.floor(studHoles.length / 2)]);
@@ -905,14 +1115,36 @@ function enumerateUprightMoves(params: {
 
           if (isCanopy) {
             if (Math.abs(pS[2]) > 1.5) continue;
-            if ((pid === '41751' || pid === '62360' || pid === '4176' || pid === '3823') && R[2] < 0.90) continue;
-            if (pid === '92583' && R[2] > -0.90) continue;
+            // All 6 LDraw front windshields (41751/62360/4176/3823/92583/2437) slope forward (+X) at rotY=+90 deg (R[0,2] >= 0.90)!
+            if (R[2] < 0.90) continue;
             const minCx = pid === '41751' ? -34.0 : -16.0;
             if (pS[0] < minCx || pS[0] > wheelXAbs - 8.0) continue;
           }
           if (isSeat) {
-            if (pS[0] < cockpitXRange[0] + 4 || pS[0] > cockpitXRange[1] - 4) continue;
-            if (Math.abs(pS[2]) > cockpitHalfZ + 2.0) continue;
+            if (R[2] < 0.90) continue; // Face forward (+X) matching Vista50/Cars50 canonical [0, 90, 0]
+            // Position seats close behind the windshield (1-2 studs gap for steering wheel & driver legroom!)
+            const maxSeatX = canopyBox ? canopyBox[0][0] - 6.0 : cockpitXRange[1] - 8.0;
+            const minSeatX = canopyBox ? Math.max(cockpitXRange[0] - 4.0, canopyBox[0][0] - 26.0) : cockpitXRange[0];
+            if (pS[0] < minSeatX || pS[0] > maxSeatX) continue;
+            if (pS[1] > chassisYMm + 13.5) continue; // Keep seats low on the cabin floor!
+            if (Math.abs(pS[2]) > cockpitHalfZ + 1.0) continue;
+            // Exact 2 side-by-side seats in 8w, exact 1 centered seat in 6w!
+            if (carHalfZ >= 30.0 && Math.abs(pS[2]) < 4.0) continue;
+            if (carHalfZ < 30.0 && Math.abs(pS[2]) > 1.5) continue;
+          }
+          if (isSteer) {
+            if (R[2] < 0.90) continue; // Face driver (-X) matching Vista50 canonical [0, 90, 0]
+            const maxSteerX = canopyBox ? canopyBox[0][0] + 4.0 : Math.min(12.0, cockpitXRange[1] - 4.0);
+            const minSteerX = canopyBox ? Math.max(cockpitXRange[0] + 4.0, canopyBox[0][0] - 14.0) : cockpitXRange[0] + 4.0;
+            if (pS[0] < minSteerX || pS[0] > maxSteerX) continue;
+            if (pS[1] > chassisYMm + 13.5) continue;
+            if (pS[2] < -0.5 || pS[2] > cockpitHalfZ + 1.0) continue;
+          }
+          if (wingMode === 'pylon') {
+            if (pS[0] > -wheelXAbs - 6.0 || pS[2] < 6.0 || pS[2] > carHalfZ - 4.0) continue;
+          }
+          if (wingMode === 'deck' || wingMode === 'blade') {
+            if (Math.abs(pS[2]) > 1.5 || pS[0] > -wheelXAbs - 4.0) continue;
           }
           if (isSnotHost) {
             const sideStud = partPorts.find(pp => pp.kind === 'stud' && Math.abs(pp.normal[1]) < 0.3);
@@ -933,7 +1165,7 @@ function enumerateUprightMoves(params: {
           const sig = `${pIdx},${rIdx},${iy},${ix},${iz}`;
           if (seenSigs.has(sig)) continue;
 
-          const colHex = v3RoleColor(pid, phaseId, pS, carHalfX, primaryHex, accentHex);
+          const colHex = (wingMode ? '#1b1f24' : v3RoleColor(pid, phaseId, pS, carHalfX, primaryHex, accentHex));
           const candInst: PartInstance = {id: `${stepTag}-p`, partId: pid, position: pS, rotation: rS, color: colHex, visible: true};
           const obb = collSnap.worldOuter(candInst);
           if (
@@ -943,6 +1175,10 @@ function enumerateUprightMoves(params: {
             obb.maxY > boxHi[1] + 5
           ) continue;
 
+          if (wingMode === 'deck' || wingMode === 'blade') {
+            const extX = obb.maxX - obb.minX, extZ = obb.maxZ - obb.minZ;
+            if (extZ <= extX + 8.0) continue; // Wing blade/deck must span laterally across the car!
+          }
           if (isCanopy) {
             const extX = obb.maxX - obb.minX, extZ = obb.maxZ - obb.minZ;
             if ((pid === '4176' || pid === '3823' || pid === '92583') && extZ <= extX) continue;
@@ -951,22 +1187,85 @@ function enumerateUprightMoves(params: {
           if (LONGITUDINAL_CURVED.has(pid)) {
             const extX = obb.maxX - obb.minX, extZ = obb.maxZ - obb.minZ;
             if (Math.abs(extX - extZ) > 2.0 && extZ > extX) continue;
+            // Anti-shingle guard: never stack curved slopes on high flat roof!
+            if (obb.minY >= beltlineY + 11.0 && Math.abs(0.5 * (obb.minX + obb.maxX)) < wheelXAbs - 10.0) continue;
           }
-          if (!isCanopy && !isSeat && phaseId !== 2) {
+          // Pre-canopy front hood & nose structural sub-deck discipline:
+          // Keep structural plates 1-2 plates lower than the final sightline ceiling so smooth curved slopes
+          // (11477/15068) and front SNOT headlight/grille brackets always fit cleanly!
+          if (!isCanopy && !isInterior && !wingMode && !canopyBox) {
             const cxMid = 0.5 * (obb.minX + obb.maxX);
-            const cyMid = 0.5 * (obb.minY + obb.maxY);
             const czMid = 0.5 * (obb.minZ + obb.maxZ);
+            if (cxMid >= 56.0 && obb.maxY > (snotHostMode ? 29.5 : 25.8)) continue;
+            if (cxMid >= 28.0 && Math.abs(czMid) <= 22.0) {
+              const subDeckCap = (snotHostMode ? 29.5 : 26.0) - 0.06 * Math.max(0, cxMid - 28.0);
+              if (obb.maxY > subDeckCap) continue;
+            }
+            if (cxMid < 4.0 && obb.maxY > beltlineY - 2.0) continue;
+          }
+          // HARD Forward Windshield Sightline Cone & Open-Top Spyder Clearance Guard!
+          // Leaves 6.4mm skinning headroom for sleek curved hood/nose cladding while guaranteeing >= 9.6-16mm clear glass!
+          if (!isCanopy && !isInterior && !wingMode && canopyBox) {
+            const [cLo, cHi] = canopyBox;
+            const cxMid = 0.5 * (obb.minX + obb.maxX);
+            const czMid = 0.5 * (obb.minZ + obb.maxZ);
+            const overlapsCanopyZ = obb.minZ < cHi[2] + 1.5 && obb.maxZ > cLo[2] - 1.5;
+            const isRoofBridgeBehind = phaseId === 2 && obb.minY >= cHi[1] - 2.0 && obb.maxX <= cLo[0] + 10.0;
+            const glassH = cHi[1] - cLo[1];
+            const minClearGlass = glassH >= 16.0 ? 11.2 : 8.4;
+            const glassBaseCap = Math.min(cLo[1] + 7.2, cHi[1] - minClearGlass);
+            // 0) Front nose ahead of front axle stays sleek & sculpted (allows curved nose slopes up to ~29-31mm)
+            if (cxMid >= 56.0 && obb.maxY > Math.min(31.5, cHi[1] - minClearGlass)) continue;
+            // 1) Full forward sightline cone from windshield front all the way to the tip of the nose (+carHalfX)
+            if (obb.maxX > cLo[0] + 2.0 && overlapsCanopyZ && !isRoofBridgeBehind) {
+              const dxFwd = Math.max(0, cxMid - cHi[0]);
+              const sightlineMaxY = Math.max(chassisYMm + 16.0, glassBaseCap - 0.08 * dxFwd);
+              if (obb.maxY > sightlineMaxY) continue;
+            }
+            // 2) Bubble canopy (41751) already forms the sleek roof -> never cap opaque bricks on top of glass!
             if (
-              cxMid >= cockpitXRange[0] && cxMid <= cockpitXRange[1] &&
-              Math.abs(czMid) < cockpitHalfZ - 1.0 &&
-              cyMid >= cockpitYRange[0] && cyMid <= cockpitYRange[1]
-            ) continue;
+              canopyIsBubble &&
+              obb.maxX > cLo[0] + 2.0 && obb.minX < cHi[0] - 2.0 &&
+              overlapsCanopyZ &&
+              obb.maxY > cLo[1] + 2.0
+            ) {
+              continue;
+            }
+            // 3) Open-top Spyder: keep cockpit behind windscreen completely open to the sky!
+            if (
+              openTop &&
+              cxMid >= cLo[0] - 26.0 && cxMid <= cHi[0] + 2.0 &&
+              Math.abs(czMid) <= cockpitHalfZ + 1.5 &&
+              obb.maxY > cockpitYRange[0] + 2.0
+            ) {
+              continue;
+            }
+          }
+          // STRICT 3D AABB Hollow Cockpit Cabin Guard (ALL phases including roof_bridge & skin!):
+          // Guarantees an empty, sittable driver cabin above the chassis floor up to the thin roof lid!
+          if (!isCanopy && !isInterior && !wingMode) {
+            const cabMinX = canopyBox
+              ? Math.max(-wheelXAbs + 14.0, canopyBox[0][0] - 28.0)
+              : cockpitXRange[0];
+            const cabMaxX = canopyBox
+              ? canopyBox[0][0] + 1.0
+              : cockpitXRange[1];
+            const cabHalfZ = carHalfZ >= 30.0 ? 15.5 : 9.5;
+            const cabMinY = chassisYMm + 3.4; // Chassis floor plate stays exposed for seats & steering wheel!
+            const cabMaxY = openTop
+              ? beltlineY + 42.0
+              : (canopyBox ? canopyBox[1][1] - 2.2 : beltlineY + 24.0);
+            const overlapsCabX = obb.maxX > cabMinX + 1.0 && obb.minX < cabMaxX - 1.0;
+            const overlapsCabZ = obb.maxZ > -cabHalfZ + 0.8 && obb.minZ < cabHalfZ - 0.8;
+            const overlapsCabY = obb.maxY > cabMinY + 0.6 && obb.minY < cabMaxY - 0.6;
+            if (overlapsCabX && overlapsCabZ && overlapsCabY) continue;
           }
 
           const pm: Mate = {id: `${stepTag}-m0`, a: {instanceId: candInst.id, portId: sp.id}, b: {instanceId: anc.inst.id, portId: anc.port.id}};
           const extra = fastSecondaryMatesSpatial(candInst, partPorts, pm, freePortGrid, usedGroups, stepTag);
           const nSupp = 1 + extra.length;
-          if (studHoles.length >= 2 && nSupp < 2 && !isSnotHost) continue;
+          if (studHoles.length >= 2 && nSupp < 2 && !isSnotHost && !isSteer && !wingMode) continue;
+          if (wingMode === 'deck' && nSupp < 2) continue;
 
           const matedIds = new Set([pm.b.instanceId, ...extra.map(m => m.b.instanceId)]);
           if (collSnap.collidesWithNew(candInst, matedIds, [], 0.18)) continue;
@@ -976,7 +1275,7 @@ function enumerateUprightMoves(params: {
           const boxes: [Vec3, Vec3][] = [[[obb.minX, obb.minY, obb.minZ], [obb.maxX, obb.maxY, obb.maxZ]]];
           let isMir = 0;
 
-          if (Math.abs(pS[2]) >= 2.0) {
+          if (Math.abs(pS[2]) >= 2.0 && !isSteer) {
             const expMirPts = partPorts.map(pp => {
               const p = portWorld(pp, candInst).position;
               return new Vector3(p.x, p.y, -p.z);
@@ -1142,6 +1441,7 @@ function pruneRedundantLeaves(
   conns: Mate[],
   seedIds: Set<string>,
   partBoxes: Record<string, PartBoxEntry>,
+  minParts = 0,
 ): {insts: PartInstance[]; conns: Mate[]; removed: number} {
   let curI = [...insts];
   let curC = [...conns];
@@ -1151,11 +1451,12 @@ function pruneRedundantLeaves(
   const tested = new Set<string>();
 
   for (let idx = curI.length - 1; idx >= 0; idx--) {
+    if (minParts > 0 && curI.length <= minParts) break;
     const x = curI[idx];
     if (
       seedIds.has(x.id) || tested.has(x.id) ||
-      CANOPY_PARTS.has(x.partId) || SNOT_HOST_PARTS.has(x.partId) || SMOOTH_SKIN_PARTS.has(x.partId) ||
-      x.id.startsWith('v3-snot-')
+      CANOPY_PARTS.has(x.partId) || INTERIOR_PARTS.has(x.partId) || SNOT_HOST_PARTS.has(x.partId) || SMOOTH_SKIN_PARTS.has(x.partId) ||
+      x.id.startsWith('v3-snot-') || x.id.startsWith('v3-motif-') || x.id.startsWith('v3-wing_')
     ) continue;
     const pairIds = new Set<string>([x.id]);
     if (x.id.endsWith('-pm')) {
@@ -1195,11 +1496,15 @@ export async function generateCreator1Car(
   backend: Creator1Backend,
 ): Promise<Creator1Output> {
   const t0 = performance.now();
-  const opts = parseCreator1Prompt(req);
-  const {chassisMode, primaryHex, accentHex, preferredCanopies, openTop, specVec, titleBase} = opts;
   const seed = req.seed ?? 300;
   const rng = mulberry32(seed);
-  const sampleTemp = req.preset === 'rally' || req.preset === 'spyder' ? 0.12 : 0.06;
+  const opts = parseCreator1Prompt(req, rng);
+  const {
+    chassisMode, primaryHex, accentHex, preferredCanopies, openTop, hasWing,
+    isFree, detailBias, targetMinParts, hardMaxParts, specVec, titleBase,
+  } = opts;
+  const styleDim = meta.styleDim ?? 12;
+  const styleZ = sampleStyleZ(rng, specVec, styleDim, meta.styleBankMu, meta.styleBankSpecs, isFree);
 
   const vocab = meta.vocab;
   const partToIdx = new Map(vocab.map((p, i) => [p, i]));
@@ -1209,7 +1514,7 @@ export async function generateCreator1Car(
   for (let i = 0; i < 24; i++) sidewaysFlags[i] = Math.abs(cubeRots[i][4]) < 0.25 ? 1.0 : 0.0;
 
   backend.onProgress?.('规划 3.2 mm 多视图车身轮廓…', 5, 0);
-  const {topH: tgtTopH, sideW: tgtSideW} = await backend.runPlanner(specVec);
+  const {topH: tgtTopH, sideW: tgtSideW} = await backend.runPlanner(specVec, styleZ);
   if (backend.isAborted?.()) throw Error('已取消生成');
 
   // Instantiate pre-verified low-slung chassis seed with primary body color on wheel arches
@@ -1251,154 +1556,543 @@ export async function generateCreator1Car(
     }
   }
 
-  const cockpitXRange: [number, number] = [-wheelXAbs + 16.0, wheelXAbs - 18.0];
-  const cockpitHalfZ = Math.max(10.0, carHalfZ - 14.0);
-  const cockpitYRange: [number, number] = [chassisYMm + 4.0, beltlineY + 12.0];
+  const cockpitXRange: [number, number] = [-wheelXAbs + 18.0, wheelXAbs - 22.0];
+  const cockpitHalfZ = is8w ? 16.0 : 10.0;
+  const cockpitYRange: [number, number] = [chassisYMm + 3.4, beltlineY + 24.0];
 
   const poolOf = (pids: string[]) => pids.map(p => partToIdx.get(p)).filter((v): v is number => v !== undefined);
-  const structPool = poolOf(['3034','3031','3035','3020','3021','3022','3023b','3710','3795','3666','3460','3623','3004','3010','3007','3009','3001','3005','4079']);
-  const snotHostPool = poolOf(['44728','99207','99780','99781','4070']);
+  const fineDensity = targetMinParts >= 170;
+  // In high-part-count mode (>=170), switch to finer modular Speed Champions bricks/tiles (1x2, 1x3, 1x4, 2x2, 1x1)
+  // so the exact same sleek silhouette carries rich multi-piece panel lines, vents & SNOT details instead of giant 4x8 slabs!
+  const structPool = poolOf(
+    fineDensity
+      ? ['3022','3023b','3710','3623','3020','3021','3024','3004','3005','3666','3795','3010','87087','4070']
+      : ['60479','3034','3031','3035','3020','3021','3022','3023b','3710','3795','3666','3460','3623','3004','3010','3007','3009','3001','3005'],
+  );
+  const interiorPool = poolOf(['4079','3829c01']);
+  const snotHostPool = poolOf(fineDensity ? ['99207','44728','99780','99781','87087','4070'] : ['44728','99207','99780','99781','4070']);
   const canopyPool = poolOf(preferredCanopies);
-  const roofPool = poolOf(['3031','3032','3034','3020','3795','3021','3023b','3710']);
-  const skinLargePool = poolOf(['11477','15068','93606','50950','6636','2431','63864','3068b','3069b','2412b','3068bp87']);
-  const skinDetailPool = poolOf(['3069b','3068b','63864','2431','11477','15068','3070b','98138','54200','2412b']);
+  const roofPool = poolOf(['3958','3036','3031','3032','3034','3020','3795','3021','3023b','3710']);
+  const wingPylonPool = poolOf(['3004','3005','3023b']);
+  const wingDeckPool = poolOf(['3034','3460','3795','3666']);
+  const wingBladePool = poolOf(['4162','6636','2431']);
+  const skinLargePool = poolOf(
+    fineDensity
+      ? ['11477','3069b','2412b','3070b','98138','54200','2431','3068b','15068','50950','44126','4150p01']
+      : ['11477','15068','93606','50950','44126','50943','6636','2431','63864','3068b','3069b','2412b','3068bp87'],
+  );
+  const skinDetailPool = poolOf(['3070b','98138','3069b','2412b','54200','6141','3068b','2431','11477','15068','4150p01']);
+  const skinMicroPool = poolOf(['3070b','98138','54200','6141','2412b','3069b','4150p01']);
+
+  const defaultParts = is8w ? 155 : 108;
+  const hasCustomMax = hardMaxParts < 310;
+  const targetMid = targetMinParts > 0 && hasCustomMax
+    ? 0.5 * (targetMinParts + hardMaxParts)
+    : (hasCustomMax ? hardMaxParts : (targetMinParts > 0 ? Math.min(295, targetMinParts + 25) : defaultParts + detailBias * 25));
+  const budgetScale = Math.max(0.48, Math.min(1.85, targetMid / defaultParts));
+  const stepCap = (base: number, minS = 1) => Math.max(minS, Math.round(base * budgetScale));
+  const structPartCap = Math.min(hardMaxParts, Math.max(52, Math.round(hardMaxParts * 0.46)));
+  const snotHostCap = Math.min(hardMaxParts, structPartCap + (fineDensity ? 22 : 12));
+  const midPartCap = Math.min(hardMaxParts, Math.max(68, Math.round(hardMaxParts * 0.72)));
 
   type PhaseSpec = {
     name: string; label: string; phaseId: number; pool: number[];
-    boxLo: Vec3; boxHi: Vec3; maxSteps: number; snotHostMode: boolean; canopyOnly: boolean; pctRange: [number, number];
+    boxLo: Vec3; boxHi: Vec3; maxSteps: number; partCap: number; snotHostMode: boolean; canopyOnly: boolean;
+    interiorMode?: boolean; wingMode?: 'pylon' | 'deck' | 'blade' | null;
+    pctRange: [number, number];
   };
   const phases: PhaseSpec[] = [
-    {name:'beltline',label:'搭建底盘与车身腰线',phaseId:1,pool:structPool,boxLo:[-carHalfX,chassisYMm-3.2,-carHalfZ],boxHi:[carHalfX,beltlineY-1.5,carHalfZ],maxSteps:is8w?28:20,snotHostMode:false,canopyOnly:false,pctRange:[10,30]},
-    {name:'snot_hosts',label:'布置侧向 SNOT 支座',phaseId:1,pool:snotHostPool,boxLo:[-carHalfX,chassisYMm-3.2,-carHalfZ],boxHi:[carHalfX,beltlineY+2.0,carHalfZ],maxSteps:is8w?10:8,snotHostMode:true,canopyOnly:false,pctRange:[30,40]},
+    {name:'beltline',label:'搭建底盘与连续腰线',phaseId:1,pool:structPool,boxLo:[-carHalfX,chassisYMm-3.2,-carHalfZ],boxHi:[carHalfX,beltlineY+3.5,carHalfZ],maxSteps:stepCap(is8w?26:18,8)+(fineDensity?16:0),partCap:structPartCap,snotHostMode:false,canopyOnly:false,pctRange:[10,28]},
+    {name:'snot_hosts',label:'布置侧向 SNOT 支座',phaseId:1,pool:snotHostPool,boxLo:[-carHalfX,chassisYMm-3.2,-carHalfZ],boxHi:[carHalfX,beltlineY+(fineDensity?2.5:1.0),carHalfZ],maxSteps:stepCap(is8w?12:9,4)+(fineDensity?8:0),partCap:snotHostCap,snotHostMode:true,canopyOnly:false,pctRange:[28,36]},
   ];
-  if (!openTop && canopyPool.length) {
-    phases.push({name:'canopy',label:'装配座舱玻璃与风挡',phaseId:2,pool:canopyPool,boxLo:[-wheelXAbs+4,chassisYMm+4,-carHalfZ+4],boxHi:[wheelXAbs-4,beltlineY+28,carHalfZ-4],maxSteps:2,snotHostMode:false,canopyOnly:true,pctRange:[40,46]});
+  // Always install sleek windshield (low 3823 windscreen for open-top Spyder, full canopies for coupe/GT/rally!)
+  if (canopyPool.length) {
+    phases.push({name:'canopy',label:openTop?'装配敞篷低风挡':'装配座舱玻璃与风挡',phaseId:2,pool:canopyPool,boxLo:[-wheelXAbs+4,chassisYMm+4,-carHalfZ+4],boxHi:[wheelXAbs-4,beltlineY+30,carHalfZ-4],maxSteps:2,partCap:midPartCap,snotHostMode:false,canopyOnly:true,pctRange:[36,42]});
   }
-  phases.push({name:'rear_struct',label:'加固后侧围与 C 柱',phaseId:1,pool:structPool,boxLo:[-carHalfX,beltlineY-4,-carHalfZ],boxHi:[-wheelXAbs+20,beltlineY+12,carHalfZ],maxSteps:is8w?8:6,snotHostMode:false,canopyOnly:false,pctRange:[46,52]});
+  // Place racing seat(s) & steering wheel AFTER canopy so steering wheel sits strictly INSIDE the cockpit behind the windshield!
+  if (interiorPool.length) {
+    phases.push({name:'cockpit_interior',label:'装配座舱座椅与方向盘',phaseId:1,pool:interiorPool,boxLo:[cockpitXRange[0]-6,chassisYMm-2,-cockpitHalfZ-4],boxHi:[cockpitXRange[1]+10,beltlineY+8,cockpitHalfZ+4],maxSteps:2,partCap:midPartCap,snotHostMode:false,canopyOnly:false,interiorMode:true,pctRange:[42,46]});
+  }
+  phases.push({name:'rear_struct',label:'加固后侧围与 C 柱',phaseId:1,pool:structPool,boxLo:[-carHalfX,beltlineY-4,-carHalfZ],boxHi:[-wheelXAbs+24,beltlineY+(openTop?6.5:26.0),carHalfZ],maxSteps:stepCap(is8w?(openTop?5:9):(openTop?4:6),2),partCap:midPartCap,snotHostMode:false,canopyOnly:false,pctRange:[46,52]});
   if (!openTop) {
-    phases.push({name:'roof_bridge',label:'桥接车顶结构',phaseId:2,pool:roofPool,boxLo:[-wheelXAbs+8,beltlineY+4,-carHalfZ+6],boxHi:[wheelXAbs-6,beltlineY+24,carHalfZ-6],maxSteps:is8w?10:8,snotHostMode:false,canopyOnly:false,pctRange:[52,60]});
+    phases.push({name:'roof_bridge',label:'桥接薄壁车顶结构',phaseId:2,pool:roofPool,boxLo:[-wheelXAbs+8,beltlineY+10,-carHalfZ+4],boxHi:[wheelXAbs-4,beltlineY+36,carHalfZ-4],maxSteps:is8w?3:2,partCap:midPartCap,snotHostMode:false,canopyOnly:false,pctRange:[52,58]});
   }
-  phases.push({name:'skin_large',label:'贴合光滑外壳与弧面',phaseId:3,pool:skinLargePool,boxLo:[-carHalfX,chassisYMm+4,-carHalfZ],boxHi:[carHalfX,beltlineY+30,carHalfZ],maxSteps:is8w?44:34,snotHostMode:false,canopyOnly:false,pctRange:[60,78]});
-  phases.push({name:'skin_fine',label:'收口顶面精细光板',phaseId:3,pool:skinDetailPool,boxLo:[-carHalfX,chassisYMm+4,-carHalfZ],boxHi:[carHalfX,beltlineY+30,carHalfZ],maxSteps:is8w?24:18,snotHostMode:false,canopyOnly:false,pctRange:[78,86]});
+  if (hasWing && !openTop && wingPylonPool.length && wingDeckPool.length) {
+    phases.push({name:'wing_pylon',label:'安装GT尾翼双立柱',phaseId:1,pool:wingPylonPool,boxLo:[-carHalfX,beltlineY-2,-carHalfZ],boxHi:[-wheelXAbs-6,beltlineY+22,carHalfZ],maxSteps:1,partCap:midPartCap,snotHostMode:false,canopyOnly:false,wingMode:'pylon',pctRange:[58,60]});
+    phases.push({name:'wing_deck',label:'搭接GT尾翼主翼面',phaseId:2,pool:wingDeckPool,boxLo:[-carHalfX,beltlineY+4,-carHalfZ],boxHi:[-wheelXAbs-4,beltlineY+28,carHalfZ],maxSteps:1,partCap:midPartCap,snotHostMode:false,canopyOnly:false,wingMode:'deck',pctRange:[60,62]});
+    if (wingBladePool.length) {
+      phases.push({name:'wing_blade',label:'光板收口GT尾翼',phaseId:3,pool:wingBladePool,boxLo:[-carHalfX,beltlineY+6,-carHalfZ],boxHi:[-wheelXAbs-4,beltlineY+32,carHalfZ],maxSteps:2,partCap:midPartCap,snotHostMode:false,canopyOnly:false,wingMode:'blade',pctRange:[62,64]});
+    }
+  }
+  phases.push({name:'skin_large',label:'贴合平整光板与弧面',phaseId:3,pool:skinLargePool,boxLo:[-carHalfX,chassisYMm+4,-carHalfZ],boxHi:[carHalfX,beltlineY+26,carHalfZ],maxSteps:stepCap(is8w?44:34,12)+(fineDensity?20:0),partCap:hardMaxParts,snotHostMode:false,canopyOnly:false,pctRange:[64,77]});
+  phases.push({name:'skin_fine',label:'收口顶面精细光板',phaseId:3,pool:skinDetailPool,boxLo:[-carHalfX,chassisYMm+4,-carHalfZ],boxHi:[carHalfX,beltlineY+26,carHalfZ],maxSteps:stepCap(is8w?24:18,6)+(fineDensity?28:0),partCap:hardMaxParts,snotHostMode:false,canopyOnly:false,pctRange:[77,84]});
+  if (fineDensity && skinMicroPool.length) {
+    phases.push({name:'skin_micro',label:'精雕细部光板与饰件',phaseId:3,pool:skinMicroPool,boxLo:[-carHalfX,chassisYMm+4,-carHalfZ],boxHi:[carHalfX,beltlineY+26,carHalfZ],maxSteps:32,partCap:hardMaxParts,snotHostMode:false,canopyOnly:false,pctRange:[84,88]});
+  }
 
   let canopyPlacedPid: string | null = null;
+  let canopyBox: [Vec3, Vec3] | null = null;
   let seatCount = 0;
+  let steerCount = 0;
+  let wingPylonPlaced = false;
+  let wingDeckPlaced = false;
   let globalT = 0;
+  const FLAT_TILE_SET = new Set(['3068b','3069b','3070b','2431','6636','63864','4162','2412b','3068bp87']);
+
+  // Lightweight 1-2 step local backtrack stack for structural phases guarding canopy & roof_bridge!
+  type BacktrackSnap = {
+    phaseName: string;
+    insts: PartInstance[];
+    conns: Mate[];
+    curTopH: Float32Array;
+    curSideW: Float32Array;
+    histLen: number;
+    seatCount: number;
+    steerCount: number;
+  };
+  const snapStack: BacktrackSnap[] = [];
 
   for (const ph of phases) {
-    if (ph.name === 'roof_bridge' && (canopyPlacedPid === '41751' || canopyPlacedPid === '62360')) continue;
-    for (let ls = 0; ls < ph.maxSteps; ls++) {
-      if (backend.isAborted?.()) throw Error('已取消生成');
-      if (ph.canopyOnly && canopyPlacedPid !== null) break;
-      const pct = Math.round(ph.pctRange[0] + (ph.pctRange[1] - ph.pctRange[0]) * (ls / Math.max(1, ph.maxSteps)));
-      backend.onProgress?.(ph.label, pct, insts.length);
+    // Only 41751 is a full-length integrated-roof bubble canopy; 62360/4176/92583 need a sleek thin roof bridge behind them!
+    if (ph.name === 'roof_bridge' && canopyPlacedPid === '41751') continue;
+    if (ph.name === 'wing_deck' && !wingPylonPlaced) continue;
+    if (ph.name === 'wing_blade' && !wingDeckPlaced) continue;
+    if (ph.name === 'skin_micro' && insts.length >= targetMinParts) continue;
+    const effBoxLo: Vec3 = ph.name === 'roof_bridge' && canopyBox
+      ? [Math.max(ph.boxLo[0], canopyBox[0][0] - 36.0), Math.max(ph.boxLo[1], canopyBox[1][1] - 3.5), ph.boxLo[2]]
+      : ph.boxLo;
+    const effBoxHi: Vec3 = ph.name === 'roof_bridge' && canopyBox
+      ? [Math.min(ph.boxHi[0], canopyBox[1][0] + 2.0), canopyBox[1][1] + 4.8, ph.boxHi[2]]
+      : (ph.name === 'rear_struct' && canopyBox
+        ? [Math.min(ph.boxHi[0], canopyBox[0][0] - 24.0), openTop ? ph.boxHi[1] : canopyBox[1][1] - 1.0, ph.boxHi[2]]
+        : (ph.phaseId === 3 && !ph.wingMode && canopyBox
+          ? [ph.boxHi[0], Math.min(ph.boxHi[1], canopyBox[1][1] + 6.4), ph.boxHi[2]]
+          : ph.boxHi));
 
-      const actPool = ph.pool.filter(pi => !(SEAT_PARTS.has(vocab[pi]) && seatCount >= 2));
-      const moves = enumerateUprightMoves({
-        stepTag: `v3-${ph.name}-t${globalT}`,
-        phaseId: ph.phaseId,
-        candPartIndices: actPool,
-        vocab, cubeRots, sidewaysFlags, geomTable, partBoxes: meta.partBoxes,
-        insts, conns,
-        boxLo: ph.boxLo, boxHi: ph.boxHi,
-        carHalfX, carHalfZ, wheelXAbs, primaryHex, accentHex,
-        curTopH, tgtTopH, curSideW, tgtSideW,
-        cockpitXRange, cockpitHalfZ, cockpitYRange,
-        snotHostMode: ph.snotHostMode,
-        canopyOnly: ph.canopyOnly,
-        maxCandidates: ph.phaseId === 3 ? 84 : 72,
-      });
-      if (!moves.length) break;
+    const allowBacktrack = (ph.canopyOnly || ph.name === 'roof_bridge') ? 2 : 0;
+    let phaseCommittedCount = 0;
+    let attempt = 0;
 
-      const neural = await scoreMovesONNX(
-        backend, specVec, ph.phaseId, curTopH, tgtTopH, curSideW, tgtSideW, histToks, meta.maxHistLen, moves,
-      );
+    while (attempt <= allowBacktrack) {
+      let stepCommittedInAttempt = 0;
+      for (let ls = 0; ls < ph.maxSteps; ls++) {
+        if (backend.isAborted?.()) throw Error('已取消生成');
+        if (ph.canopyOnly && canopyPlacedPid !== null) break;
+        const pct = Math.round(ph.pctRange[0] + (ph.pctRange[1] - ph.pctRange[0]) * (ls / Math.max(1, ph.maxSteps)));
+        backend.onProgress?.(ph.label, pct, insts.length);
 
-      const adj = new Float32Array(moves.length);
-      for (let i = 0; i < moves.length; i++) {
-        const mv = moves[i];
-        const gf = mv.geomFeat;
-        const topImp = gf[2], topOver = gf[3], sideImp = gf[6], sideOver = gf[7];
-        const pid = vocab[mv.partIdx];
-        let sc = neural[i];
-        if (ph.canopyOnly) {
-          const prefB = pid === preferredCanopies[0] ? 3.0 : (pid === '41751' || pid === '62360' ? 1.8 : 0.5);
-          sc += prefB + 1.0 * mv.nSupport - 2.0 * Math.max(0, topOver - 0.08);
-        } else if (ph.snotHostMode) {
-          sc += (pid === '44728' || pid === '99207' ? 2.5 : 0.5) + 4.0 * sideImp - 3.0 * topOver;
-        } else if (ph.name === 'roof_bridge') {
-          sc += 5.0 * topImp + 1.2 * Math.min(4, mv.nSupport) - 4.0 * Math.max(0, topOver - 0.12)
-            + (pid === '3031' || pid === '3032' || pid === '3034' || pid === '3020' || pid === '3795' ? 1.2 : 0.0);
-        } else if (ph.phaseId === 3) {
-          const excessOver = Math.max(0, topOver - 0.06);
-          const isBigSkin = pid === '11477' || pid === '15068' || pid === '93606' || pid === '6636' || pid === '2431' || pid === '63864' || pid === '3068b' || pid === '3069b';
-          sc += 0.45 * sc + 5.0 * topImp + 2.5 * sideImp - 6.0 * excessOver - 3.5 * mv.seamStep
-            + 1.65 * Math.min(6, mv.nSupport) * (mv.isMir ? 1.35 : 1.0)
-            + (isBigSkin ? 1.35 : 0.35);
-        } else {
-          const isBigStruct = pid === '3034' || pid === '3031' || pid === '3020' || pid === '3795' || pid === '3460' || pid === '3666';
-          sc += 7.0 * topImp + 5.0 * sideImp - 10.0 * topOver - 6.0 * sideOver - 3.0 * mv.seamStep
-            + 0.35 * Math.min(4, mv.nSupport) + (isBigStruct ? 0.8 : 0.0);
+        const actPool = ph.pool.filter(pi => {
+          const p = vocab[pi];
+          if (SEAT_PARTS.has(p) && seatCount >= 1) return false;
+          if (STEERING_PARTS.has(p) && steerCount >= 1) return false;
+          return true;
+        });
+        if (!actPool.length) break;
+
+        const moves = enumerateUprightMoves({
+          stepTag: `v3-${ph.name}-t${globalT}`,
+          phaseId: ph.phaseId,
+          candPartIndices: actPool,
+          vocab, cubeRots, sidewaysFlags, geomTable, partBoxes: meta.partBoxes,
+          insts, conns,
+          boxLo: effBoxLo, boxHi: effBoxHi,
+          carHalfX, carHalfZ, wheelXAbs, primaryHex, accentHex,
+          curTopH, tgtTopH, curSideW, tgtSideW,
+          cockpitXRange, cockpitHalfZ, cockpitYRange,
+          canopyBox,
+          canopyIsBubble: canopyPlacedPid === '41751',
+          openTop,
+          beltlineY,
+          chassisYMm,
+          snotHostMode: ph.snotHostMode,
+          canopyOnly: ph.canopyOnly,
+          interiorMode: ph.interiorMode,
+          wingMode: ph.wingMode ?? null,
+          fineDensity,
+          maxCandidates: ph.phaseId === 3 ? (fineDensity ? 112 : 84) : (fineDensity ? 96 : 72),
+        });
+        if (!moves.length) break;
+
+        const neural = await scoreMovesONNX(
+          backend, specVec, ph.phaseId, curTopH, tgtTopH, curSideW, tgtSideW, histToks, meta.maxHistLen, moves,
+        );
+
+        const adj = new Float32Array(moves.length);
+        for (let i = 0; i < moves.length; i++) {
+          const mv = moves[i];
+          const gf = mv.geomFeat;
+          const topImp = gf[2], topOver = gf[3], sideImp = gf[6], sideOver = gf[7];
+          const pid = vocab[mv.partIdx];
+          const px = mv.inst.position[0], py = mv.inst.position[1], pz = mv.inst.position[2];
+          let sc = neural[i];
+          if (ph.canopyOnly) {
+            const prefIdx = preferredCanopies.indexOf(pid);
+            const prefB = prefIdx === 0 ? 2.4 : (prefIdx === 1 ? 1.5 : 0.7);
+            // Mount windshield proudly on raised cowl deck (Y >= 25.6-32mm) so driver sees cleanly over wheel arches & hood!
+            const minGoodY = (pid === '62360' || pid === '41751') ? 28.5 : 25.2;
+            const sunkPen = py < minGoodY ? -9.0 : 0.0;
+            const cowlHeightBonus = 0.85 * (py - chassisYMm) + sunkPen;
+            sc += prefB + cowlHeightBonus + 0.9 * mv.nSupport - 1.5 * Math.max(0, topOver - 0.14);
+          } else if (ph.interiorMode) {
+            // Place racing seat(s) close behind windshield (1-2 studs) on cabin floor, then steering wheel directly under windshield!
+            const targetSeatX = canopyBox ? canopyBox[0][0] - 14.0 : -4.0;
+            const targetSteerX = canopyBox ? canopyBox[0][0] - 2.0 : 8.0;
+            if (SEAT_PARTS.has(pid)) {
+              sc += 5.0 + (mv.isMir ? 1.5 : 0.0) - 0.35 * Math.abs(px - targetSeatX) - 0.5 * Math.abs(py - (chassisYMm + 3.2));
+            } else if (STEERING_PARTS.has(pid)) {
+              sc += (seatCount > 0 ? 5.5 : 2.5) - 0.35 * Math.abs(px - targetSteerX) - 0.4 * Math.abs(py - (chassisYMm + 3.2));
+            }
+          } else if (ph.wingMode) {
+            if (ph.wingMode === 'pylon') {
+              sc += (pid === '3004' ? 2.4 : 1.0) + 0.25 * (py - beltlineY) - 0.12 * Math.abs(pz - (is8w ? 12.0 : 8.0)) - 0.08 * px;
+            } else if (ph.wingMode === 'deck') {
+              sc += 2.0 * Math.min(4, mv.nSupport) + 0.35 * (py - beltlineY) + (pid === '3034' || pid === '3460' ? 1.6 : 0.8);
+            } else {
+              sc += 2.2 * Math.min(6, mv.nSupport) + 0.35 * (py - beltlineY) + (pid === '4162' || pid === '6636' ? 1.8 : 0.8);
+            }
+          } else if (ph.snotHostMode) {
+            sc += (pid === '44728' || pid === '99207' ? 2.2 : 0.6) + 4.0 * sideImp - 4.0 * topOver;
+          } else if (ph.name === 'roof_bridge') {
+            // Prefer wide single-plate thin roof lids (3958 / 3036 / 3032 / 3031) spanning cleanly across the hollow cabin!
+            const isRoofLid = pid === '3958' || pid === '3036' || pid === '3032' || pid === '3031' || pid === '3034';
+            sc += 4.0 * topImp + 1.8 * Math.min(6, mv.nSupport) - 5.0 * Math.max(0, topOver - 0.10)
+              + (isRoofLid ? 2.6 : 0.0) + (Math.abs(pz) < 1.5 ? 1.5 : 0.0);
+          } else if (ph.phaseId === 3) {
+            const excessOver = Math.max(0, topOver - 0.04);
+            const isFlatTile = FLAT_TILE_SET.has(pid);
+            const isCurved = LONGITUDINAL_CURVED.has(pid);
+            const onCentralFlat = Math.abs(px) < wheelXAbs - 12.0;
+            const onHighDeck = py >= beltlineY + 6.0;
+            // Prefer sleek flat tiles on central roof/hood; save curved slopes for front nose & rear transitions!
+            const styleBonus = isFlatTile
+              ? (onCentralFlat || onHighDeck ? 2.1 : 1.4)
+              : (isCurved ? (onCentralFlat && onHighDeck ? -3.2 : (px >= 24.0 || px <= -wheelXAbs + 14.0 ? 2.0 : -0.5)) : 0.2);
+            const hoodCladBonus = px >= 24.0 ? 1.5 : 0.0;
+            const suppWeight = fineDensity ? 0.45 : 1.55;
+            const finePartBonus = fineDensity && (pid === '3069b' || pid === '3070b' || pid === '98138' || pid === '2412b' || pid === '11477' || pid === '54200') ? 1.8 : 0.0;
+            sc += 0.45 * sc + 5.5 * topImp + 2.5 * sideImp - 10.0 * excessOver - 4.0 * mv.seamStep
+              + suppWeight * Math.min(6, mv.nSupport) * (mv.isMir ? 1.3 : 1.0)
+              + styleBonus + hoodCladBonus + finePartBonus;
+          } else {
+            const isBigStruct = pid === '3034' || pid === '3031' || pid === '3020' || pid === '3795' || pid === '3460' || pid === '3666';
+            // Encourage continuous lower sill closing the gap behind the front wheel arch!
+            const sillBridge = (Math.abs(pz) >= carHalfZ - 12.0 && px >= -wheelXAbs + 8.0 && px <= wheelXAbs - 6.0 && py <= beltlineY - 3.0 && isBigStruct) ? (fineDensity ? 0.6 : 1.5) : 0.0;
+            const cowlDeckBonus = (px >= 4.0 && px <= 28.0 && Math.abs(pz) <= 20.0 && py >= beltlineY - 6.0 && py <= beltlineY + 3.5) ? 1.8 : 0.0;
+            const fineStructBonus = fineDensity && (pid === '3022' || pid === '3023b' || pid === '3623' || pid === '3710' || pid === '3024') ? 1.4 : 0.0;
+            sc += 7.0 * topImp + 5.0 * sideImp - 12.0 * topOver - 6.5 * sideOver - 3.5 * mv.seamStep
+              + (fineDensity ? 0.15 : 0.35) * Math.min(4, mv.nSupport) + (isBigStruct && !fineDensity ? 0.7 : 0.0) + sillBridge + cowlDeckBonus + fineStructBonus;
+          }
+          adj[i] = sc;
         }
-        adj[i] = sc;
+
+        const ranked = Array.from({length: moves.length}, (_, i) => i).sort((a, b) => adj[b] - adj[a]);
+        // Early stopping: don't keep thickening once top move adds no surface improvement and significantly overshoots!
+        // Skip early stop if user explicitly asked for a higher targetMinParts and we haven't reached it yet.
+        if (ph.phaseId === 3 && !ph.wingMode && ls >= 18 && !(targetMinParts > 0 && insts.length < targetMinParts)) {
+          const bestMv = moves[ranked[0]];
+          if (bestMv.geomFeat[2] < 0.0002 && bestMv.geomFeat[3] > 0.11) break;
+        }
+
+        // Stratified seed-driven temperature sampling so different seeds produce genuinely distinct cars!
+        const phaseTemp = ph.canopyOnly ? 0.75
+          : (ph.interiorMode || ph.wingMode ? 0.25
+            : (ph.name === 'beltline' || ph.name === 'snot_hosts' ? 0.55
+              : (ph.name === 'skin_large' ? 0.45 : 0.22)));
+        reorderWithTempSample(ranked, adj, rng, phaseTemp, ph.canopyOnly ? 4 : 5);
+
+        let committed: LegalMove | null = null;
+        for (const ci of ranked.slice(0, 12)) {
+          const mv = moves[ci];
+          const trialI = mv.mirrorInst ? [...insts, mv.inst, mv.mirrorInst] : [...insts, mv.inst];
+          const trialC = mv.mirrorMates ? [...conns, ...mv.mates, ...mv.mirrorMates] : [...conns, ...mv.mates];
+          if (trialI.length > ph.partCap || trialC.length > 1350) continue;
+          const trialDoc = makeDoc(titleBase, trialI, trialC);
+          if (inspectInterfaces(trialDoc).length > 0) continue;
+          if (backend.checkIncremental) {
+            const changed = mv.mirrorInst ? [mv.inst.id, mv.mirrorInst.id] : [mv.inst.id];
+            const ok = await backend.checkIncremental(trialDoc, changed);
+            if (!ok) continue;
+          }
+          // Save lightweight snapshot before committing in structural phases so canopy/roof_bridge can backtrack 1-2 steps!
+          if (ph.name === 'beltline' || ph.name === 'snot_hosts' || ph.name === 'rear_struct') {
+            snapStack.push({
+              phaseName: ph.name,
+              insts: [...insts],
+              conns: [...conns],
+              curTopH: curTopH.slice(),
+              curSideW: curSideW.slice(),
+              histLen: histToks.length,
+              seatCount,
+              steerCount,
+            });
+            if (snapStack.length > 4) snapStack.shift();
+          }
+          insts = trialI;
+          conns = trialC;
+          committed = mv;
+          break;
+        }
+        if (!committed) break;
+
+        const chosenPid = vocab[committed.partIdx];
+        if (CANOPY_PARTS.has(chosenPid)) {
+          canopyPlacedPid = chosenPid;
+          canopyBox = committed.boxes[0];
+        }
+        if (SEAT_PARTS.has(chosenPid)) seatCount += committed.mirrorInst ? 2 : 1;
+        if (STEERING_PARTS.has(chosenPid)) steerCount += 1;
+        if (ph.wingMode === 'pylon') wingPylonPlaced = true;
+        if (ph.wingMode === 'deck') wingDeckPlaced = true;
+        for (const [b0, b1] of committed.boxes) updateMvMapsInplace(curTopH, curSideW, b0, b1);
+        histToks.push([committed.partIdx, committed.rotIdx, committed.iy, committed.ix, committed.iz, ph.phaseId, committed.isMir]);
+        globalT++;
+        stepCommittedInAttempt++;
+        phaseCommittedCount++;
       }
 
-      const ranked = Array.from({length: moves.length}, (_, i) => i).sort((a, b) => adj[b] - adj[a]);
-      if (sampleTemp > 0.05 && ranked.length > 1) {
-        const tk = Math.min(3, ranked.length);
-        const maxS = adj[ranked[0]];
-        const probs: number[] = [];
-        let sumP = 0;
-        for (let k = 0; k < tk; k++) {
-          const p = Math.exp((adj[ranked[k]] - maxS) / sampleTemp);
-          probs.push(p);
-          sumP += p;
-        }
-        let u = rng() * sumP;
-        let pickPos = 0;
-        for (let k = 0; k < tk; k++) {
-          u -= probs[k];
-          if (u <= 0) { pickPos = k; break; }
-        }
-        const [chosen] = ranked.splice(pickPos, 1);
-        ranked.unshift(chosen);
+      // 1-2 step local backtrack if critical canopy or roof_bridge phase got dead-ended!
+      const needBacktrack = (ph.canopyOnly && canopyPlacedPid === null)
+        || (ph.name === 'roof_bridge' && phaseCommittedCount === 0);
+      if (needBacktrack && attempt < allowBacktrack && snapStack.length > 0) {
+        const snap = snapStack.pop()!;
+        insts = snap.insts;
+        conns = snap.conns;
+        curTopH.set(snap.curTopH);
+        curSideW.set(snap.curSideW);
+        histToks.length = snap.histLen;
+        seatCount = snap.seatCount;
+        steerCount = snap.steerCount;
+        attempt++;
+        continue;
       }
-
-      let committed: LegalMove | null = null;
-      for (const ci of ranked.slice(0, 12)) {
-        const mv = moves[ci];
-        const trialI = mv.mirrorInst ? [...insts, mv.inst, mv.mirrorInst] : [...insts, mv.inst];
-        const trialC = mv.mirrorMates ? [...conns, ...mv.mates, ...mv.mirrorMates] : [...conns, ...mv.mates];
-        if (trialI.length > 240 || trialC.length > 960) continue;
-        const trialDoc = makeDoc(titleBase, trialI, trialC);
-        if (inspectInterfaces(trialDoc).length > 0) continue;
-        if (backend.checkIncremental) {
-          const changed = mv.mirrorInst ? [mv.inst.id, mv.mirrorInst.id] : [mv.inst.id];
-          const ok = await backend.checkIncremental(trialDoc, changed);
-          if (!ok) continue;
-        }
-        insts = trialI;
-        conns = trialC;
-        committed = mv;
-        break;
-      }
-      if (!committed) break;
-
-      const chosenPid = vocab[committed.partIdx];
-      if (CANOPY_PARTS.has(chosenPid)) canopyPlacedPid = chosenPid;
-      if (SEAT_PARTS.has(chosenPid)) seatCount += committed.mirrorInst ? 2 : 1;
-      for (const [b0, b1] of committed.boxes) updateMvMapsInplace(curTopH, curSideW, b0, b1);
-      histToks.push([committed.partIdx, committed.rotIdx, committed.iy, committed.ix, committed.iz, ph.phaseId, committed.isMir]);
-      globalT++;
+      if (stepCommittedInAttempt >= 0) break;
     }
   }
 
-  // Phase 4: True 6-Direction SNOT Front/Rear/Side Fascia (Grilles, Lights, Side Panels)
-  const frontCands = ['2412b','3069b','3070b','98138','2431','11477','54200','3068b'];
-  const rearCands = ['3069b','2412b','3070b','98138','2431','11477','54200'];
-  const sideCands = ['3069b','2431','63864','6636','3068bp81','3068bp87','2412b','11477','3070b'];
-  const maxSnotSteps = is8w ? 28 : 20;
+  // Phase 4A: Atomic Connected SNOT Sub-Module Motifs (mined from 136 training cars: twin grilles, light clusters, side panels!)
   let snotCladded = 0;
+  const multiChildMotifs = (meta.motifs ?? []).filter(m => m.children.length >= 2 && m.children.length <= 3);
+  if (multiChildMotifs.length > 0) {
+    backend.onProgress?.('装配高频连通 SNOT 子模组（格栅/灯组）…', 86, insts.length);
+    const byIdM = new Map(insts.map(i => [i.id, i]));
+    const hostCandidates = insts.filter(i => SNOT_HOST_PARTS.has(i.partId) && i.position[2] >= -0.5);
+    let motifStep = 0;
+    for (const hostInst of hostCandidates) {
+      if (backend.isAborted?.()) throw Error('已取消生成');
+      if (motifStep >= 8 || insts.length > hardMaxParts - 6) break;
+      const matchingMotifs = multiChildMotifs.filter(m => m.host_part === hostInst.partId);
+      if (!matchingMotifs.length) continue;
+
+      const usedGroups = buildUsedGroups(insts, conns);
+      const hostPorts = portsForPart(hostInst.partId).filter(
+        tp => tp.kind === 'stud' && !usedGroups.has(hostInst.id + '|' + tp.group),
+      );
+      const horizHostStuds: (PortCellEntry & {faceDir: 'front' | 'rear' | 'side'})[] = [];
+      for (const tp of hostPorts) {
+        const w = portWorld(tp, hostInst);
+        if (Math.abs(w.normal.y) >= 0.20) continue;
+        let faceDir: 'front' | 'rear' | 'side' | null = null;
+        if (w.normal.x > 0.90 && w.position.x > 0) faceDir = 'front';
+        else if (w.normal.x < -0.90 && w.position.x < 0) faceDir = 'rear';
+        else if (Math.abs(w.normal.z) > 0.90 && w.position.z >= 6.0 && w.normal.z * w.position.z > 0) faceDir = 'side';
+        if (faceDir) horizHostStuds.push({inst: hostInst, port: tp, wp: w.position, wn: w.normal, faceDir});
+      }
+      if (horizHostStuds.length < 2) continue;
+      const faceDir = horizHostStuds[0].faceDir;
+
+      // Locate exact Z-mirror host if off-center
+      let mirHost: PartInstance | null = null;
+      if (Math.abs(hostInst.position[2]) >= 2.0) {
+        for (const cand of insts) {
+          if (cand.id === hostInst.id || cand.partId !== hostInst.partId) continue;
+          if (
+            Math.abs(cand.position[0] - hostInst.position[0]) < 1.0 &&
+            Math.abs(cand.position[1] - hostInst.position[1]) < 1.0 &&
+            Math.abs(cand.position[2] + hostInst.position[2]) < 1.0
+          ) {
+            mirHost = cand;
+            break;
+          }
+        }
+        if (!mirHost) continue;
+      }
+
+      // Seed-rotated motif order so different seeds pick varied grilles/light clusters!
+      const rotOff = Math.floor(rng() * Math.min(4, matchingMotifs.length));
+      const orderedMotifs = [
+        ...matchingMotifs.slice(rotOff, Math.min(6, matchingMotifs.length)),
+        ...matchingMotifs.slice(0, rotOff),
+      ];
+
+      for (const motif of orderedMotifs.slice(0, 4)) {
+        const childPids = motif.children.map(c => c.part_id).filter(pid => partToIdx.has(pid) && portsForPart(pid).length > 0);
+        if (childPids.length < 2) continue;
+
+        let workI = [...insts];
+        let workC = [...conns];
+        const addedIds: string[] = [];
+        const addedBoxes: [Vec3, Vec3][] = [];
+        const addedHist: number[][] = [];
+        let motifOk = true;
+
+        for (let ci = 0; ci < childPids.length; ci++) {
+          const cpid = childPids[ci];
+          const pIdx = partToIdx.get(cpid)!;
+          const partPorts = portsForPart(cpid);
+          const studHoles = partPorts.filter(sp => sp.kind === 'stud-hole');
+          if (!studHoles.length) { motifOk = false; break; }
+
+          const wUsed = buildUsedGroups(workI, workC);
+          const collSnap = new FastCollisionSnapshot(workI, workC, meta.partBoxes);
+          const freePortGrid = new Map<string, PortCellEntry[]>();
+          const mirStuds: PortCellEntry[] = [];
+          for (const wi of workI) {
+            for (const tp of portsForPart(wi.partId)) {
+              if (wUsed.has(wi.id + '|' + tp.group)) continue;
+              const w = portWorld(tp, wi);
+              const ck = cellKey(Math.round(w.position.x / 4.0), Math.round(w.position.y / 3.2), Math.round(w.position.z / 4.0));
+              const e: PortCellEntry = {inst: wi, port: tp, wp: w.position, wn: w.normal};
+              let arr = freePortGrid.get(ck);
+              if (!arr) { arr = []; freePortGrid.set(ck, arr); }
+              arr.push(e);
+              if (mirHost && wi.id === mirHost.id && tp.kind === 'stud' && Math.abs(w.normal.y) < 0.20) {
+                mirStuds.push(e);
+              }
+            }
+          }
+
+          const availHostStuds = horizHostStuds.filter(hs => !wUsed.has(hs.inst.id + '|' + hs.port.group));
+          let placedChild = false;
+          const cTag = `v3-motif-${motifStep}-c${ci}`;
+
+          for (const hs of availHostStuds) {
+            if (placedChild) break;
+            for (const sp of studHoles.slice(0, 2)) {
+              if (placedChild) break;
+              for (const tw of [0, 90, 180, 270]) {
+                let solved: {position: Vec3; rotation: Vec3};
+                try { solved = solveMate(sp, hs.port, hs.inst, tw); } catch { continue; }
+                const pS = solved.position, rS = solved.rotation;
+                const R = rotMat3(rS);
+                if (Math.abs(R[4]) > 0.25) continue;
+                const [rIdx, rErr] = nearestCubeRotIdx(R, cubeRots);
+                if (rErr > 0.15) continue;
+                const colHex = v3RoleColor(cpid, 4, pS, carHalfX, primaryHex, accentHex, faceDir);
+                const candInst: PartInstance = {id: `${cTag}-p`, partId: cpid, position: pS, rotation: rS, color: colHex, visible: true};
+                const obb = collSnap.worldOuter(candInst);
+                const extX = obb.maxX - obb.minX, extY = obb.maxY - obb.minY, extZ = obb.maxZ - obb.minZ;
+                const isStrip = cpid === '3069b' || cpid === '2412b' || cpid === '2431' || cpid === '63864' || cpid === '6636';
+                if ((faceDir === 'front' || faceDir === 'rear') && isStrip && extZ <= extY) continue;
+                if (faceDir === 'side' && isStrip && extX < extY) continue;
+                const maxZBound = (faceDir === 'front' || faceDir === 'rear') ? carHalfZ + 3.2 : carHalfZ + 5.5;
+                if (obb.minX < -carHalfX - 8 || obb.maxX > carHalfX + 8 || obb.minZ < -maxZBound || obb.maxZ > maxZBound || obb.minY < Math.max(4.0, chassisYMm - 2.0)) continue;
+                if (faceDir === 'side' && obb.maxY > beltlineY + 7.0) continue;
+                if (canopyBox && faceDir === 'front') {
+                  const [cLo, cHi] = canopyBox;
+                  const dxFwd = Math.max(0, 0.5 * (obb.minX + obb.maxX) - cHi[0]);
+                  const minClearGlass = (cHi[1] - cLo[1]) >= 16.0 ? 11.2 : 8.4;
+                  const glassBaseCap = Math.min(cLo[1] + 7.2, cHi[1] - minClearGlass);
+                  if (obb.maxY > Math.min(31.5, Math.max(chassisYMm + 16.0, glassBaseCap - 0.08 * dxFwd))) continue;
+                }
+                const pm: Mate = {id: `${cTag}-m0`, a: {instanceId: candInst.id, portId: sp.id}, b: {instanceId: hs.inst.id, portId: hs.port.id}};
+                const extra = fastSecondaryMatesSpatial(candInst, partPorts, pm, freePortGrid, wUsed, cTag);
+                const matedIds = new Set([pm.b.instanceId, ...extra.map(m => m.b.instanceId)]);
+                if (collSnap.collidesWithNew(candInst, matedIds, [], 0.08)) continue;
+
+                let mirInst: PartInstance | null = null;
+                let mirMates: Mate[] | null = null;
+                if (Math.abs(pS[2]) >= 2.0) {
+                  const expMirPts = partPorts.map(pp => {
+                    const p = portWorld(pp, candInst).position;
+                    return new Vector3(p.x, p.y, -p.z);
+                  });
+                  const expWn = new Vector3(hs.wn.x, hs.wn.y, -hs.wn.z);
+                  let foundM = false;
+                  for (const me of mirStuds) {
+                    if (foundM) break;
+                    if (Math.abs(me.wp.x - hs.wp.x) > 1.0 || Math.abs(me.wp.y - hs.wp.y) > 1.0 || Math.abs(me.wp.z + hs.wp.z) > 1.0) continue;
+                    if (me.wn.dot(expWn) < 0.90) continue;
+                    for (const msp of studHoles) {
+                      if (foundM) break;
+                      for (const mtw of [0, 90, 180, 270]) {
+                        let ms: {position: Vec3; rotation: Vec3};
+                        try { ms = solveMate(msp, me.port, me.inst, mtw); } catch { continue; }
+                        if (Math.hypot(ms.position[0] - pS[0], ms.position[1] - pS[1], ms.position[2] + pS[2]) > 2.0) continue;
+                        const mi: PartInstance = {id: `${cTag}-pm`, partId: cpid, position: ms.position, rotation: ms.rotation, color: colHex, visible: true};
+                        let allMatch = true;
+                        for (const pp of partPorts) {
+                          const q = portWorld(pp, mi).position;
+                          let bestD = 1e9;
+                          for (const ep of expMirPts) { const d = q.distanceTo(ep); if (d < bestD) bestD = d; }
+                          if (bestD > 0.85) { allMatch = false; break; }
+                        }
+                        if (!allMatch) continue;
+                        const mm0: Mate = {id: `${cTag}-mm0`, a: {instanceId: mi.id, portId: msp.id}, b: {instanceId: me.inst.id, portId: me.port.id}};
+                        const mex = fastSecondaryMatesSpatial(mi, partPorts, mm0, freePortGrid, wUsed, `${cTag}m`);
+                        const mIds = new Set([mm0.b.instanceId, ...mex.map(m => m.b.instanceId)]);
+                        if (collSnap.collidesWithNew(mi, mIds, [candInst], 0.08)) continue;
+                        mirInst = mi;
+                        mirMates = [mm0, ...mex];
+                        foundM = true;
+                        break;
+                      }
+                    }
+                  }
+                  if (!foundM) continue;
+                }
+
+                workI = mirInst ? [...workI, candInst, mirInst] : [...workI, candInst];
+                workC = mirMates ? [...workC, pm, ...extra, ...mirMates] : [...workC, pm, ...extra];
+                addedIds.push(candInst.id);
+                addedBoxes.push([[obb.minX, obb.minY, obb.minZ], [obb.maxX, obb.maxY, obb.maxZ]]);
+                if (mirInst) {
+                  addedIds.push(mirInst.id);
+                  const mObb = collSnap.worldOuter(mirInst);
+                  addedBoxes.push([[mObb.minX, mObb.minY, mObb.minZ], [mObb.maxX, mObb.maxY, mObb.maxZ]]);
+                }
+                const ix = Math.max(0, Math.min(GRID_X_SIZE - 1, Math.round(pS[0] / STEP_X_MM) + CENTER_IX));
+                const iy = Math.max(0, Math.min(GRID_Y_SIZE - 1, Math.round(pS[1] / STEP_Y_MM)));
+                const iz = Math.max(0, Math.min(GRID_Z_SIZE - 1, Math.round(pS[2] / STEP_Z_MM) + CENTER_IZ));
+                addedHist.push([pIdx, rIdx, iy, ix, iz, 4, mirInst ? 1 : 0]);
+                placedChild = true;
+                break;
+              }
+            }
+          }
+          if (!placedChild) { motifOk = false; break; }
+        }
+
+        if (motifOk && addedIds.length >= 2 && workI.length <= hardMaxParts && workC.length <= 1350) {
+          const trialDoc = makeDoc(titleBase, workI, workC);
+          if (inspectInterfaces(trialDoc).length === 0) {
+            const okInc = backend.checkIncremental ? await backend.checkIncremental(trialDoc, addedIds) : true;
+            if (okInc) {
+              insts = workI;
+              conns = workC;
+              snotCladded += addedIds.length;
+              for (const [b0, b1] of addedBoxes) updateMvMapsInplace(curTopH, curSideW, b0, b1);
+              for (const ht of addedHist) histToks.push(ht);
+              motifStep++;
+              break;
+            }
+          }
+        }
+      }
+    }
+    void byIdM;
+  }
+
+  // Phase 4B: True 6-Direction SNOT Front/Rear/Side Fascia (Grilles, Lights, Side Panels)
+  const frontCands = fineDensity
+    ? ['3070b','98138','6141','2412b','3069b','54200','11477','2431','3068b']
+    : ['2412b','3069b','3070b','98138','2431','11477','54200','3068b'];
+  const rearCands = fineDensity
+    ? ['3070b','98138','6141','2412b','3069b','54200','11477','2431']
+    : ['3069b','2412b','3070b','98138','2431','11477','54200'];
+  const sideCands = fineDensity
+    ? ['3069b','3070b','2412b','98138','11477','54200','2431','63864','3068bp81','3068bp87']
+    : ['3069b','2431','63864','6636','3068bp81','3068bp87','2412b','11477','3070b'];
+  const maxSnotSteps = stepCap(is8w ? 34 : 24, 6) + (fineDensity ? 22 : 0);
 
   for (let sk = 0; sk < maxSnotSteps; sk++) {
     if (backend.isAborted?.()) throw Error('已取消生成');
@@ -1442,7 +2136,7 @@ export async function generateCreator1Car(
     const tag = `v3-snot-${sk}`;
 
     outerSnot:
-    for (const hs of horizStuds.slice(0, 28)) {
+    for (const hs of horizStuds.slice(0, fineDensity ? 56 : 28)) {
       const pidList = hs.faceDir === 'front' ? frontCands : (hs.faceDir === 'rear' ? rearCands : sideCands);
       for (const pid of pidList) {
         const pIdx = partToIdx.get(pid);
@@ -1472,11 +2166,22 @@ export async function generateCreator1Car(
             const isStrip = pid === '3069b' || pid === '2412b' || pid === '2431' || pid === '63864' || pid === '6636';
             if ((hs.faceDir === 'front' || hs.faceDir === 'rear') && isStrip && extZ <= extY) continue;
             if (hs.faceDir === 'side' && isStrip && extX < extY) continue;
+            const maxZBoundS = (hs.faceDir === 'front' || hs.faceDir === 'rear') ? carHalfZ + 3.2 : carHalfZ + 5.5;
             if (
-              obb.minX < -carHalfX - 10 || obb.maxX > carHalfX + 10 ||
-              obb.minZ < -carHalfZ - 8 || obb.maxZ > carHalfZ + 8 ||
-              obb.minY < 2.0
+              obb.minX < -carHalfX - 8 || obb.maxX > carHalfX + 8 ||
+              obb.minZ < -maxZBoundS || obb.maxZ > maxZBoundS ||
+              obb.minY < Math.max(4.0, chassisYMm - 2.0)
             ) continue;
+            // Front SNOT fascia stays below forward sightline; side door panels stay flush with waistline (no tall ears!)
+            if (hs.faceDir === 'side' && obb.maxY > beltlineY + 7.0) continue;
+            if (canopyBox && hs.faceDir === 'front') {
+              const [cLo, cHi] = canopyBox;
+              const dxFwd = Math.max(0, 0.5 * (obb.minX + obb.maxX) - cHi[0]);
+              const minClearGlass = (cHi[1] - cLo[1]) >= 16.0 ? 11.2 : 8.4;
+              const glassBaseCap = Math.min(cLo[1] + 7.2, cHi[1] - minClearGlass);
+              const sightlineMaxY = Math.min(31.5, Math.max(chassisYMm + 16.0, glassBaseCap - 0.08 * dxFwd));
+              if (obb.maxY > sightlineMaxY) continue;
+            }
 
             const pm: Mate = {id: `${tag}-m0`, a: {instanceId: candInst.id, portId: sp.id}, b: {instanceId: hs.inst.id, portId: hs.port.id}};
             const extra = fastSecondaryMatesSpatial(candInst, partPorts, pm, freePortGrid, usedGroups, tag);
@@ -1569,19 +2274,21 @@ export async function generateCreator1Car(
     const neuralS = await scoreMovesONNX(
       backend, specVec, 4, curTopH, tgtTopH, curSideW, tgtSideW, histToks, meta.maxHistLen, candsMoves,
     );
-    const ranked = Array.from({length: candsMoves.length}, (_, i) => i).sort((a, b) => {
-      const pidA = vocab[candsMoves[a].partIdx], pidB = vocab[candsMoves[b].partIdx];
-      const sA = neuralS[a] + 1.5 * candsMoves[a].nSupport + (pidA === '2412b' || pidA === '3069b' || pidA === '2431' || pidA === '63864' ? 0.8 : 0);
-      const sB = neuralS[b] + 1.5 * candsMoves[b].nSupport + (pidB === '2412b' || pidB === '3069b' || pidB === '2431' || pidB === '63864' ? 0.8 : 0);
-      return sB - sA;
+    const totScores = candsMoves.map((mv, i) => {
+      const pid = vocab[mv.partIdx];
+      const suppW = fineDensity ? 0.45 : 1.5;
+      const fineB = fineDensity && (pid === '3070b' || pid === '98138' || pid === '6141' || pid === '2412b' || pid === '3069b') ? 1.4 : 0.0;
+      return neuralS[i] + suppW * mv.nSupport + fineB + (pid === '2412b' || pid === '3069b' || pid === '2431' || pid === '63864' ? 0.8 : 0);
     });
+    const ranked = Array.from({length: candsMoves.length}, (_, i) => i).sort((a, b) => totScores[b] - totScores[a]);
+    reorderWithTempSample(ranked, totScores, rng, 0.55, 4);
 
     let committed = false;
     for (const ci of ranked.slice(0, 10)) {
       const mv = candsMoves[ci];
       const trialI = mv.mirrorInst ? [...insts, mv.inst, mv.mirrorInst] : [...insts, mv.inst];
       const trialC = mv.mirrorMates ? [...conns, ...mv.mates, ...mv.mirrorMates] : [...conns, ...mv.mates];
-      if (trialI.length > 240 || trialC.length > 960) continue;
+      if (trialI.length > hardMaxParts || trialC.length > 1350) continue;
       const trialDoc = makeDoc(titleBase, trialI, trialC);
       if (inspectInterfaces(trialDoc).length > 0) continue;
       if (backend.checkIncremental) {
@@ -1600,7 +2307,7 @@ export async function generateCreator1Car(
   }
 
   backend.onProgress?.('清理冗余零件与最终校验…', 97, insts.length);
-  const pruned = pruneRedundantLeaves(insts, conns, seedIds, meta.partBoxes);
+  const pruned = pruneRedundantLeaves(insts, conns, seedIds, meta.partBoxes, targetMinParts);
   insts = pruned.insts;
   conns = pruned.conns;
 

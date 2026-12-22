@@ -31,7 +31,7 @@ let abortedId = -1;
 
 async function ensureReady(baseUrl: string, onProgress: (stage: string, pct: number, partCount: number) => void) {
   if (cachedMeta && plannerSession && rankerSession && cachedBase === baseUrl) return;
-  onProgress('正在加载本地 Creator 1 神经网络 (9.23M)…', 2, 0);
+  onProgress('正在加载本地 Creator 1.1 神经网络 (9.32M)…', 2, 0);
 
   ort.env.wasm.wasmPaths = {wasm: new URL(wasmUrl, self.location.href).href};
   ort.env.wasm.numThreads = 1;
@@ -79,9 +79,10 @@ self.onmessage = async (event: MessageEvent<WorkerIn>) => {
     if (abortedId === id) throw Error('已取消生成');
 
     const result = await generateCreator1Car(req, cachedMeta!, {
-      runPlanner: async (specVec) => {
+      runPlanner: async (specVec, styleZ) => {
         const out = await plannerSession!.run({
           spec_vec: new ort.Tensor('float32', specVec, [1, 12]),
+          style_z: new ort.Tensor('float32', styleZ, [1, cachedMeta!.styleDim ?? 12]),
         });
         return {
           topH: new Float32Array(out.top_h.data as Float32Array),

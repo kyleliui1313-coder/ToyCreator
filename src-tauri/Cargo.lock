@@ -4311,7 +4311,7 @@ checksum = "8df9b6e13f2d32c91b9bd719c00d1958837bc7dec474d94952798cc8e69eeec3"
 
 [[package]]
 name = "toycreator-user"
-version = "0.2.5"
+version = "0.2.6"
 dependencies = [
  "parry3d-f64",
  "percent-encoding",
