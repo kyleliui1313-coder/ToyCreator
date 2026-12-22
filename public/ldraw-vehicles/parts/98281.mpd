@@ -1,0 +1,967 @@
+0 FILE 98281.dat
+0 Wedge  6 x  4 x  0.667 Quadruple Curved
+0 Name: 98281.dat
+0 Author: Maciej Kowalik [Madmaks]
+0 !LDRAW_ORG Part UPDATE 2013-01
+0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 2012-04-23 {LEGO Digital Designer} Original part shape
+0 !HISTORY 2012-04-23 [Madmaks] File preparation for LDraw Parts Tracker
+0 !HISTORY 2013-07-21 [PTadmin] Official Update 2013-01
+
+
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 s/98281s01.dat
+1 16 0 0 0 -1 0 0 0 1 0 0 0 1 s/98281s01.dat
+1 16 0 0 0 1 0 0 0 1 0 0 0 -1 s/98281s01.dat
+1 16 0 0 0 -1 0 0 0 1 0 0 0 -1 s/98281s01.dat
+
+4 16 -24 16 44 -21 16 41 -21 16 -41 -24 16 -44
+4 16 24 16 -44 21 16 -41 21 16 41 24 16 44
+4 16 -24 16 -44 -21 16 -41 21 16 -41 24 16 -44
+4 16 24 16 44 21 16 41 -21 16 41 -24 16 44
+1 16 0 16 0 0 0 -24 0 -7.944 0 44 0 0 box4o4a.dat
+0 BFC INVERTNEXT
+1 16 0 16 0 0 0 -21 0 -9.001 0 41 0 0 box4o4a.dat
+4 16 -24 4 -26 -24 4 26 -24 8.056 44 -24 8.056 -44
+4 16 24 8.056 -44 24 8.056 44 24 4 26 24 4 -26
+4 16 -21 6.999 41 -21 4 26 -21 4 -26 -21 6.999 -41
+4 16 21 6.999 -41 21 4 -26 21 4 26 21 6.999 41
+1 16 0 7.3925 -42.1175 -24 0 0 0 1.8825 0.6635 0 0.6635 -1.8825 recte3.dat
+1 16 0 7.3925 42.1175 -24 0 0 0 1.8825 0.6635 0 -0.6635 1.8825 recte3.dat
+1 16 0 6.864 -40.6175 -21 0 0 0 0.3825 0.135 0 0.135 -0.3825 recte3.dat
+1 16 0 6.864 40.6175 -21 0 0 0 0.3825 0.135 0 -0.135 0.3825 recte3.dat
+
+1 16 0 12 -58 30 0 0 0 4 0 0 0 2 box3u8p.dat
+1 16 0 12 58 30 0 0 0 4 0 0 0 2 box3u8p.dat
+1 16 -38 14 0 0 0 -2 0 2 0 -50 0 0 box2-11.dat
+1 16 38 14 0 0 0 2 0 2 0 -50 0 0 box2-11.dat
+1 16 -36 14 0 0 -1 0 0 0 2 50 0 0 rect2p.dat
+1 16 36 14 0 0 1 0 0 0 2 50 0 0 rect2p.dat
+
+1 16 0 4 0 0 0 -21 0 -1 0 26 0 0 rect.dat
+1 16 -25.586 4 0 0 0 -1.586 0 -1 0 26 0 0 rect.dat
+1 16 25.586 4 0 0 0 -1.586 0 -1 0 26 0 0 rect.dat
+0 BFC INVERTNEXT
+1 16 27.172 44.0348 -18.6308 0 -54.344 0 -40.0348 0 5.2707 -7.3692 0 -55.975 48/1-16cyli.dat
+4 16 -27.172 9.064 -46.861 27.172 9.064 -46.861 24 12 -54 -24 12 -54
+0 BFC INVERTNEXT
+1 16 27.172 44.0348 18.6308 0 -54.344 0 -40.0348 0 5.2707 7.3692 0 55.975 48/1-16cyli.dat
+4 16 -24 12 54 24 12 54 27.172 9.064 46.861 -27.172 9.064 46.861
+4 16 36 12 -40 27.172 4 -26 27.172 4 26 36 12 40
+4 16 -36 12 40 -27.172 4 26 -27.172 4 -26 -36 12 -40
+2 24 24 12 -54 -24 12 -54
+4 16 -24 12 -54 24 12 -54 30 12 -56 -30 12 -56
+2 24 24 12 54 -24 12 54
+4 16 -30 12 56 30 12 56 24 12 54 -24 12 54
+
+1 16 40 21.657 0 0 -1 0 -9.657 0 -9.657 50 0 -50 48/1-4edge.dat
+1 16 40 21.657 0 0 -1 0 -9.657 0 -9.657 50 0 -50 48/1-4chrd.dat
+1 16 -40 21.657 0 0 -1 0 -9.657 0 -9.657 50 0 -50 48/1-4edge.dat
+1 16 -40 21.657 0 0 1 0 -9.657 0 -9.657 -50 0 50 48/1-4chrd.dat
+3 16 30 0 20 30 0 -20 40 8 0
+3 16 -40 8 0 -30 0 -20 -30 0 20
+
+1 16 30 40.9696 20 0 -60 0 -40.9696 0 0 0 0 56.5691 48/1-8cyli.dat
+1 16 30 40.9696 -20 0 -60 0 -40.9696 0 0 0 0 -56.5691 48/1-8cyli.dat
+1 16 0 0 0 0 0 -30 0 1 0 20 0 0 rect2p.dat
+
+1 16 0 0 0 0 0 1 0 1 0 -1 0 0 stug-2x2.dat
+1 16 30 10.22 -20 0 0 -1 0 -1.445 0 1 0 0 stud3a.dat
+1 16 30 10.22 0 0 0 -1 0 -1.445 0 1 0 0 stud3a.dat
+1 16 30 10.22 20 0 0 -1 0 -1.445 0 1 0 0 stud3a.dat
+1 16 -30 10.22 -20 0 0 -1 0 -1.445 0 1 0 0 stud3a.dat
+1 16 -30 10.22 0 0 0 -1 0 -1.445 0 1 0 0 stud3a.dat
+1 16 -30 10.22 20 0 0 -1 0 -1.445 0 1 0 0 stud3a.dat
+1 16 30 10.604 -40 0 0 -1 0 -1.349 0 1 0 0 stud3a.dat
+1 16 30 10.604 40 0 0 -1 0 -1.349 0 1 0 0 stud3a.dat
+1 16 -30 10.604 -40 0 0 -1 0 -1.349 0 1 0 0 stud3a.dat
+1 16 -30 10.604 40 0 0 -1 0 -1.349 0 1 0 0 stud3a.dat
+1 16 20 12 50 0 0 -1 0 -1 0 1 0 0 stud3a.dat
+1 16 0 12 50 0 0 -1 0 -1 0 1 0 0 stud3a.dat
+1 16 -20 12 50 0 0 -1 0 -1 0 1 0 0 stud3a.dat
+1 16 20 12 -50 0 0 -1 0 -1 0 1 0 0 stud3a.dat
+1 16 0 12 -50 0 0 -1 0 -1 0 1 0 0 stud3a.dat
+1 16 -20 12 -50 0 0 -1 0 -1 0 1 0 0 stud3a.dat
+
+0 FILE 1-4cyli.dat
+0 Cylinder 0.25
+0 Name: 1-4cyli.dat
+0 Author: James Jessiman
+0 !LDRAW_ORG Primitive UPDATE 2012-01
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 2002-03-23 [sbliss] Added BFC statement.
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2007-06-22 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+
+4 16 1 1 0 0.9239 1 0.3827 0.9239 0 0.3827 1 0 0
+5 24 1 0 0 1 1 0 0.9239 0 0.3827 1 0 -1
+4 16 0.9239 1 0.3827 0.7071 1 0.7071 0.7071 0 0.7071 0.9239 0 0.3827
+5 24 0.9239 0 0.3827 0.9239 1 0.3827 0.7071 0 0.7071 1 0 0
+4 16 0.7071 1 0.7071 0.3827 1 0.9239 0.3827 0 0.9239 0.7071 0 0.7071
+5 24 0.7071 0 0.7071 0.7071 1 0.7071 0.3827 0 0.9239 0.9239 0 0.3827
+4 16 0.3827 1 0.9239 0 1 1 0 0 1 0.3827 0 0.9239
+5 24 0.3827 0 0.9239 0.3827 1 0.9239 0 0 1 0.7071 0 0.7071
+5 24 0 0 1 0 1 1 0.3827 0 0.9239 -1 0 1
+
+0 FILE 1-4cylo.dat
+0 Cylinder Open 0.25
+0 Name: 1-4cylo.dat
+0 Author: Max Martin Richter [MMR1988]
+0 !LDRAW_ORG Primitive UPDATE 2010-03
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 2010-12-31 [PTadmin] Official Update 2010-03
+
+
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 1-4edge.dat
+1 16 0 1 0 1 0 0 0 1 0 0 0 1 1-4edge.dat
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 1-4cyli.dat
+
+0 FILE 1-4edge.dat
+0 Circle 0.25
+0 Name: 1-4edge.dat
+0 Author: James Jessiman
+0 !LDRAW_ORG Primitive UPDATE 2017-01
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 2007-06-22 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2017-01-15 [Steffen] BFCed
+0 !HISTORY 2017-12-30 [PTadmin] Official Update 2017-01
+
+
+2 24 1 0 0 0.9239 0 0.3827
+2 24 0.9239 0 0.3827 0.7071 0 0.7071
+2 24 0.7071 0 0.7071 0.3827 0 0.9239
+2 24 0.3827 0 0.9239 0 0 1
+
+0 FILE 1-4ring3.dat
+0 Ring  3 x 0.25
+0 Name: 1-4ring3.dat
+0 Author: Willy Tschager [Holly-Wood]
+0 !LDRAW_ORG Primitive UPDATE 2024-01
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 1999-07-05 [PTadmin] Official Update 1999-05
+0 !HISTORY 2003-01-21 [cavehop] Update Added BFC and 1 digit of significance
+0 !HISTORY 2003-05-21 [cavehop] Corrected values as indicated by pneaster
+0 !HISTORY 2003-06-12 [cavehop] Re-corrected values as indicated by pneaster
+0 !HISTORY 2003-08-01 [PTadmin] Official Update 2003-02
+0 !HISTORY 2007-06-22 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+0 !HISTORY 2024-01-04 [Holly-Wood] Complete re-write, original by Karim Nassar
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+4 16 4 0 0 3.6956 0 1.5308 2.7717 0 1.1481 3 0 0
+4 16 3.6956 0 1.5308 2.8284 0 2.8284 2.1213 0 2.1213 2.7717 0 1.1481
+4 16 2.8284 0 2.8284 1.5308 0 3.6956 1.1481 0 2.7717 2.1213 0 2.1213
+4 16 1.5308 0 3.6956 0 0 4 0 0 3 1.1481 0 2.7717
+0 // Build by LDPartEditor (PrimGen 2.X)
+
+0 FILE 1-4ring4.dat
+0 Ring  4 x 0.25
+0 Name: 1-4ring4.dat
+0 Author: Willy Tschager [Holly-Wood]
+0 !LDRAW_ORG Primitive UPDATE 2024-01
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 2000-09-30 [PTadmin] Official Update 2000-02
+0 !HISTORY 2003-08-01 [PTadmin] Official Update 2003-02
+0 !HISTORY 2007-06-22 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+0 !HISTORY 2024-01-06 [Holly-Wood] Complete regeneration, original by bbroich
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+4 16 5 0 0 4.6195 0 1.9135 3.6956 0 1.5308 4 0 0
+4 16 4.6195 0 1.9135 3.5355 0 3.5355 2.8284 0 2.8284 3.6956 0 1.5308
+4 16 3.5355 0 3.5355 1.9135 0 4.6195 1.5308 0 3.6956 2.8284 0 2.8284
+4 16 1.9135 0 4.6195 0 0 5 0 0 4 1.5308 0 3.6956
+0 // Build by LDPartEditor (PrimGen 2.X)
+
+0 FILE 1-8cyli.dat
+0 Cylinder 0.125
+0 Name: 1-8cyli.dat
+0 Author: James Jessiman
+0 !LDRAW_ORG Primitive UPDATE 2005-01
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2004-12-11 [nielsk] Recreated using Primitive Generator, Edge lines fixed, BFC changed to CCW
+0 !HISTORY 2005-12-28 [PTadmin] Official Update 2005-01
+0 !HISTORY 2007-06-22 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+
+
+4 16 .9239 1 .3827 .9239 0 .3827 1 0 0 1 1 0
+4 16 .7071 1 .7071 .7071 0 .7071 .9239 0 .3827 .9239 1 .3827
+5 24 1 1 0 1 0 0 1 1 -.4142 .9239 1 .3827
+5 24 .9239 1 .3827 .9239 0 .3827 1 1 0 .7071 1 .7071
+5 24 .7071 1 .7071 .7071 0 .7071 .9239 1 .3827 .4142 1 1
+0
+
+0 FILE 1-8edge.dat
+0 Circle 0.125
+0 Name: 1-8edge.dat
+0 Author: James Jessiman
+0 !LDRAW_ORG Primitive UPDATE 2017-01
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 2007-06-22 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2017-01-15 [Steffen] BFCed
+0 !HISTORY 2017-12-30 [PTadmin] Official Update 2017-01
+
+
+2 24 1 0 0 0.9239 0 0.3827
+2 24 0.9239 0 0.3827 0.7071 0 0.7071
+
+0 FILE 3-8cyls.dat
+0 Cylinder Sloped 0.375
+0 Name: 3-8cyls.dat
+0 Author: James Jessiman
+0 !LDRAW_ORG Primitive UPDATE 2003-02
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 1998-12-15 [PTadmin] Official Update 1998-10
+0 !HISTORY 2002-08-31 [izanette] Modified with WINDZ for BFC compliance
+0 !HISTORY 2003-08-01 [PTadmin] Official Update 2003-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+
+
+3 16 1 0 0 0.9239 0.0761 0.3827 0.9239 0 0.3827
+4 16 0.9239 0 0.3827 0.9239 0.0761 0.3827 0.7071 0.2929 0.7071 0.7071 0 0.7071
+4 16 0.7071 0 0.7071 0.7071 0.2929 0.7071 0.3827 0.6173 0.9239 0.3827 0 0.9239
+4 16 0.3827 0 0.9239 0.3827 0.6173 0.9239 0 1 1 0 0 1
+4 16 0 0 1 0 1 1 -0.3827 1.3827 0.9239 -0.3827 0 0.9239
+4 16 -0.3827 0 0.9239 -0.3827 1.3827 0.9239 -0.7071 1.7071 0.7071 -0.7071 0 0.7071
+
+5 24 0.9239 0 0.3827 0.9239 0.0761 0.3827 0.7071 0 0.7071 1 0 0
+5 24 0.7071 0 0.7071 0.7071 0.2929 0.7071 0.3827 0 0.9239 0.9239 0 0.3827
+5 24 0.3827 0 0.9239 0.3827 0.6173 0.9239 0 0 1 0.7071 0 0.7071
+5 24 0 0 1 0 1 1 -0.3827 0 0.9239 0.3827 0 0.9239
+5 24 -0.3827 0 0.9239 -0.3827 1.3827 0.9239 -0.7071 0 0.7071 0 0 1
+5 24 -0.7071 0 0.7071 -0.7071 1.7071 0.7071 -0.9239 0 0.3827 -0.3827 0 0.9239
+
+0 FILE 3-8edge.dat
+0 Circle 0.375
+0 Name: 3-8edge.dat
+0 Author: James Jessiman
+0 !LDRAW_ORG Primitive UPDATE 2017-01
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2017-01-15 [Steffen] BFCed
+0 !HISTORY 2017-12-30 [PTadmin] Official Update 2017-01
+
+
+2 24 1 0 0 0.9239 0 0.3827
+2 24 0.9239 0 0.3827 0.7071 0 0.7071
+2 24 0.7071 0 0.7071 0.3827 0 0.9239
+2 24 0.3827 0 0.9239 0 0 1
+2 24 0 0 1 -0.3827 0 0.9239
+2 24 -0.3827 0 0.9239 -0.7071 0 0.7071
+
+0 FILE 4-4cyli.dat
+0 Cylinder 1.0
+0 Name: 4-4cyli.dat
+0 Author: James Jessiman
+0 !LDRAW_ORG Primitive UPDATE 2005-01
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 1998-12-15 [PTadmin] Official Update 1998-10
+0 !HISTORY 2002-03-23 [sbliss] Added BFC statement; merged headers from files in distributions LDraw 0.27 and Complete.
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2004-12-14 [guyvivan] BFC CCW
+0 !HISTORY 2005-12-28 [PTadmin] Official Update 2005-01
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+
+
+4 16 1 1 0 0.9239 1 0.3827 0.9239 0 0.3827 1 0 0
+5 24 1 0 0 1 1 0 0.9239 0 0.3827 0.9239 0 -0.3827
+4 16 0.9239 1 0.3827 0.7071 1 0.7071 0.7071 0 0.7071 0.9239 0 0.3827
+5 24 0.9239 0 0.3827 0.9239 1 0.3827 0.7071 0 0.7071 1 0 0
+4 16 0.7071 1 0.7071 0.3827 1 0.9239 0.3827 0 0.9239 0.7071 0 0.7071
+5 24 0.7071 0 0.7071 0.7071 1 0.7071 0.3827 0 0.9239 0.9239 0 0.3827
+4 16 0.3827 1 0.9239 0 1 1 0 0 1 0.3827 0 0.9239
+5 24 0.3827 0 0.9239 0.3827 1 0.9239 0 0 1 0.7071 0 0.7071
+4 16 0 1 1 -0.3827 1 0.9239 -0.3827 0 0.9239 0 0 1
+5 24 0 0 1 0 1 1 -0.3827 0 0.9239 0.3827 0 0.9239
+4 16 -0.3827 1 0.9239 -0.7071 1 0.7071 -0.7071 0 0.7071 -0.3827 0 0.9239
+5 24 -0.3827 0 0.9239 -0.3827 1 0.9239 -0.7071 0 0.7071 0 0 1
+4 16 -0.7071 1 0.7071 -0.9239 1 0.3827 -0.9239 0 0.3827 -0.7071 0 0.7071
+5 24 -0.7071 0 0.7071 -0.7071 1 0.7071 -0.9239 0 0.3827 -0.3827 0 0.9239
+4 16 -0.9239 1 0.3827 -1 1 0 -1 0 0 -0.9239 0 0.3827
+5 24 -0.9239 0 0.3827 -0.9239 1 0.3827 -1 0 0 -0.7071 0 0.7071
+4 16 -1 1 0 -0.9239 1 -0.3827 -0.9239 0 -0.3827 -1 0 0
+5 24 -1 0 0 -1 1 0 -0.9239 0 -0.3827 -0.9239 0 0.3827
+4 16 -0.9239 1 -0.3827 -0.7071 1 -0.7071 -0.7071 0 -0.7071 -0.9239 0 -0.3827
+5 24 -0.9239 0 -0.3827 -0.9239 1 -0.3827 -0.7071 0 -0.7071 -1 0 0
+4 16 -0.7071 1 -0.7071 -0.3827 1 -0.9239 -0.3827 0 -0.9239 -0.7071 0 -0.7071
+5 24 -0.7071 0 -0.7071 -0.7071 1 -0.7071 -0.3827 0 -0.9239 -0.9239 0 -0.3827
+4 16 -0.3827 1 -0.9239 0 1 -1 0 0 -1 -0.3827 0 -0.9239
+5 24 -0.3827 0 -0.9239 -0.3827 1 -0.9239 0 0 -1 -0.7071 0 -0.7071
+4 16 0 1 -1 0.3827 1 -0.9239 0.3827 0 -0.9239 0 0 -1
+5 24 0 0 -1 0 1 -1 0.3827 0 -0.9239 -0.3827 0 -0.9239
+4 16 0.3827 1 -0.9239 0.7071 1 -0.7071 0.7071 0 -0.7071 0.3827 0 -0.9239
+5 24 0.3827 0 -0.9239 0.3827 1 -0.9239 0.7071 0 -0.7071 0 0 -1
+4 16 0.7071 1 -0.7071 0.9239 1 -0.3827 0.9239 0 -0.3827 0.7071 0 -0.7071
+5 24 0.7071 0 -0.7071 0.7071 1 -0.7071 0.9239 0 -0.3827 0.3827 0 -0.9239
+4 16 0.9239 1 -0.3827 1 1 0 1 0 0 0.9239 0 -0.3827
+5 24 0.9239 0 -0.3827 0.9239 1 -0.3827 1 0 0 0.7071 0 -0.7071
+0
+
+0 FILE 4-4disc.dat
+0 Disc 1.0
+0 Name: 4-4disc.dat
+0 Author: James Jessiman
+0 !LDRAW_ORG Primitive UPDATE 2002-02
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 1998-12-15 [PTadmin] Official Update 1998-10
+0 !HISTORY 2002-03-23 [sbliss] Added BFC statement
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+
+
+3 16 0 0 0 1 0 0 0.9239 0 0.3827
+3 16 0 0 0 0.9239 0 0.3827 0.7071 0 0.7071
+3 16 0 0 0 0.7071 0 0.7071 0.3827 0 0.9239
+3 16 0 0 0 0.3827 0 0.9239 0 0 1
+3 16 0 0 0 0 0 1 -0.3827 0 0.9239
+3 16 0 0 0 -0.3827 0 0.9239 -0.7071 0 0.7071
+3 16 0 0 0 -0.7071 0 0.7071 -0.9239 0 0.3827
+3 16 0 0 0 -0.9239 0 0.3827 -1 0 -0
+3 16 0 0 0 -1 0 -0 -0.9239 0 -0.3827
+3 16 0 0 0 -0.9239 0 -0.3827 -0.7071 0 -0.7071
+3 16 0 0 0 -0.7071 0 -0.7071 -0.3827 0 -0.9239
+3 16 0 0 0 -0.3827 0 -0.9239 0 0 -1
+3 16 0 0 0 0 0 -1 0.3827 0 -0.9239
+3 16 0 0 0 0.3827 0 -0.9239 0.7071 0 -0.7071
+3 16 0 0 0 0.7071 0 -0.7071 0.9239 0 -0.3827
+3 16 0 0 0 0.9239 0 -0.3827 1 0 0
+0
+
+0 FILE 4-4edge.dat
+0 Circle 1.0
+0 Name: 4-4edge.dat
+0 Author: James Jessiman
+0 !LDRAW_ORG Primitive UPDATE 2017-01
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 1998-12-15 [PTadmin] Official Update 1998-10
+0 !HISTORY 2005-12-28 [PTadmin] Official Update 2005-01
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2017-01-15 [Steffen] BFCed
+0 !HISTORY 2017-12-30 [PTadmin] Official Update 2017-01
+
+
+2 24 1 0 0 0.9239 0 0.3827
+2 24 0.9239 0 0.3827 0.7071 0 0.7071
+2 24 0.7071 0 0.7071 0.3827 0 0.9239
+2 24 0.3827 0 0.9239 0 0 1
+2 24 0 0 1 -0.3827 0 0.9239
+2 24 -0.3827 0 0.9239 -0.7071 0 0.7071
+2 24 -0.7071 0 0.7071 -0.9239 0 0.3827
+2 24 -0.9239 0 0.3827 -1 0 -0
+2 24 -1 0 -0 -0.9239 0 -0.3827
+2 24 -0.9239 0 -0.3827 -0.7071 0 -0.7071
+2 24 -0.7071 0 -0.7071 -0.3827 0 -0.9239
+2 24 -0.3827 0 -0.9239 0 0 -1
+2 24 0 0 -1 0.3827 0 -0.9239
+2 24 0.3827 0 -0.9239 0.7071 0 -0.7071
+2 24 0.7071 0 -0.7071 0.9239 0 -0.3827
+2 24 0.9239 0 -0.3827 1 0 0
+
+0 FILE 48/1-16cyli.dat
+0 Hi-Res Cylinder 0.0625
+0 Name: 48\1-16cyli.dat
+0 Author: Willy Tschager [Holly-Wood]
+0 !LDRAW_ORG 48_Primitive UPDATE 2024-01
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
+0 !HISTORY 2024-01-10 [Holly-Wood] Complete regeneration, original by guyvivan
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+4 16 0.9914 0 0.1305 1 0 0 1 1 0 0.9914 1 0.1305
+4 16 0.9659 0 0.2588 0.9914 0 0.1305 0.9914 1 0.1305 0.9659 1 0.2588
+4 16 0.9239 0 0.3827 0.9659 0 0.2588 0.9659 1 0.2588 0.9239 1 0.3827
+0 // conditional lines
+5 24 1 1 0 1 0 0 1 1 -0.1317 0.9914 1 0.1305
+5 24 0.9914 1 0.1305 0.9914 0 0.1305 1 1 0 0.9659 1 0.2588
+5 24 0.9659 1 0.2588 0.9659 0 0.2588 0.9914 1 0.1305 0.9239 1 0.3827
+5 24 0.9239 1 0.3827 0.9239 0 0.3827 0.9659 1 0.2588 0.8735 1 0.5043
+0 // Build by LDPartEditor (PrimGen 2.X)
+
+0 FILE 48/1-16edge.dat
+0 Hi-Res Circle 0.0625
+0 Name: 48\1-16edge.dat
+0 Author: Willy Tschager [Holly-Wood]
+0 !LDRAW_ORG 48_Primitive UPDATE 2024-01
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
+0 !HISTORY 2024-01-09 [Holly-Wood] Complete regeneration, original by guyvivan
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+2 24 1 0 0 0.9914 0 0.1305
+2 24 0.9914 0 0.1305 0.9659 0 0.2588
+2 24 0.9659 0 0.2588 0.9239 0 0.3827
+0 // Build by LDPartEditor (PrimGen 2.X)
+
+0 FILE 48/1-24edge.dat
+0 Hi-Res Circle 0.0417
+0 Name: 48\1-24edge.dat
+0 Author: Willy Tschager [Holly-Wood]
+0 !LDRAW_ORG 48_Primitive UPDATE 2024-01
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
+0 !HISTORY 2010-01-11 [cwdee] Correct description dimension
+0 !HISTORY 2010-04-05 [PTadmin] Official Update 2010-01
+0 !HISTORY 2024-01-09 [Holly-Wood] Complete regeneration, original by SirBugge
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+2 24 1 0 0 0.9914 0 0.1305
+2 24 0.9914 0 0.1305 0.9659 0 0.2588
+0 // Build by LDPartEditor (PrimGen 2.X)
+
+0 FILE 48/1-4chrd.dat
+0 Hi-Res Chord 0.25
+0 Name: 48\1-4chrd.dat
+0 Author: Willy Tschager [Holly-Wood]
+0 !LDRAW_ORG 48_Primitive UPDATE 2024-01
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 2009-05-02 [PTadmin] Official Update 2009-01
+0 !HISTORY 2012-08-02 [MMR1988] Re-creation with PrimGen2 and Rectifier
+0 !HISTORY 2012-08-09 [PTadmin] Official Update 2012-02
+0 !HISTORY 2024-01-04 [Holly-Wood] Complete re-write, original by westrate
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+0 // Vertices calculated by LDPartEditor (PrimGen 2.X)
+
+4 16 0 0 1 1 0 0 .9914 0 .1305 .1305 0 .9914
+4 16 .1305 0 .9914 .9914 0 .1305 .9659 0 .2588 .2588 0 .9659
+4 16 .2588 0 .9659 .9659 0 .2588 .9239 0 .3827 .3827 0 .9239
+4 16 .3827 0 .9239 .9239 0 .3827 .866 0 .5 .5 0 .866
+4 16 .5 0 .866 .866 0 .5 .7934 0 .6088 .6088 0 .7934
+3 16 .6088 0 .7934 .7934 0 .6088 .7071 0 .7071
+
+0 FILE 48/1-4edge.dat
+0 Hi-Res Circle 0.25
+0 Name: 48\1-4edge.dat
+0 Author: Magnus Forsberg [MagFors]
+0 !LDRAW_ORG 48_Primitive UPDATE 2024-01
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 1999-07-05 [PTadmin] Official Update 1999-05
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2010-03-17 [MagFors] Updated description
+0 !HISTORY 2010-05-21 [mikeheide] BFC'ed and compacted numbers (saved 10% filesize)
+0 !HISTORY 2010-07-05 [PTadmin] Official Update 2010-02
+0 !HISTORY 2024-01-02 [MagFors] Complete regeneration, original by Manfred Moolhuysen
+0 !HISTORY 2024-01-29 [OrionP] Official Update 2024-01
+
+2 24 1 0 0 0.9914 0 0.1305
+2 24 0.9914 0 0.1305 0.9659 0 0.2588
+2 24 0.9659 0 0.2588 0.9239 0 0.3827
+2 24 0.9239 0 0.3827 0.866 0 0.5
+2 24 0.866 0 0.5 0.7934 0 0.6088
+2 24 0.7934 0 0.6088 0.7071 0 0.7071
+2 24 0.7071 0 0.7071 0.6088 0 0.7934
+2 24 0.6088 0 0.7934 0.5 0 0.866
+2 24 0.5 0 0.866 0.3827 0 0.9239
+2 24 0.3827 0 0.9239 0.2588 0 0.9659
+2 24 0.2588 0 0.9659 0.1305 0 0.9914
+2 24 0.1305 0 0.9914 0 0 1
+0 // Build by LDPartEditor (PrimGen 2.X)
+
+0 FILE 48/1-8cyli.dat
+0 Hi-Res Cylinder 0.125
+0 Name: 48\1-8cyli.dat
+0 Author: Steve Bliss [sbliss]
+0 !LDRAW_ORG 48_Primitive UPDATE 2004-04
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 2000-05-07 [PTadmin] Official Update 2000-01
+0 !HISTORY 2004-10-12 [sbliss] fixed title, BFC'ed
+0 !HISTORY 2004-11-06 [PTadmin] Official Update 2004-04
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+
+
+5 24 1 0 0 1 1 0 0.9914 0 0.1305 1 0 -1
+5 24 0.9914 0 0.1305 0.9914 1 0.1305 0.9659 0 0.2588 1 0 0
+5 24 0.9659 0 0.2588 0.9659 1 0.2588 0.9239 0 0.3827 0.9914 0 0.1305
+5 24 0.9239 0 0.3827 0.9239 1 0.3827 0.8660 0 0.5000 0.9659 0 0.2588
+5 24 0.8660 0 0.5000 0.8660 1 0.5000 0.7934 0 0.6088 0.9239 0 0.3827
+5 24 0.7934 0 0.6088 0.7934 1 0.6088 0.7071 0 0.7071 0.8660 0 0.5000
+5 24 0.7071 0 0.7071 0.7071 1 0.7071 0.6088 0 0.7934 0.7934 0 0.6088
+
+4 16 0.9914 1 0.1305 0.9914 0 0.1305 1 0 0 1 1 0
+4 16 0.9659 1 0.2588 0.9659 0 0.2588 0.9914 0 0.1305 0.9914 1 0.1305
+4 16 0.9239 1 0.3827 0.9239 0 0.3827 0.9659 0 0.2588 0.9659 1 0.2588
+4 16 0.8660 1 0.5000 0.8660 0 0.5000 0.9239 0 0.3827 0.9239 1 0.3827
+4 16 0.7934 1 0.6088 0.7934 0 0.6088 0.8660 0 0.5000 0.8660 1 0.5000
+4 16 0.7071 1 0.7071 0.7071 0 0.7071 0.7934 0 0.6088 0.7934 1 0.6088
+0
+
+0 FILE 48/1-8edge.dat
+0 Hi-Res Circle 0.125
+0 Name: 48\1-8edge.dat
+0 Author: [PTadmin]
+0 !LDRAW_ORG 48_Primitive UPDATE 2017-01
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 2000-09-30 [PTadmin] Official Update 2000-02
+0 !HISTORY 2007-10-13 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2017-01-17 [Steffen] added BFC CERTIFY statement
+0 !HISTORY 2017-12-30 [PTadmin] Official Update 2017-01
+
+
+2 24 1 0 0 0.9914 0 0.1305
+2 24 0.9914 0 0.1305 0.9659 0 0.2588
+2 24 0.9659 0 0.2588 0.9239 0 0.3827
+2 24 0.9239 0 0.3827 0.866 0 0.5
+2 24 0.866 0 0.5 0.7934 0 0.6088
+2 24 0.7934 0 0.6088 0.7071 0 0.7071
+
+0 FILE box2-11.dat
+0 Box with 2 Faces without 11 Edges
+0 Name: box2-11.dat
+0 Author: Steffen [Steffen]
+0 !LDRAW_ORG Primitive UPDATE 2005-01
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 2005-12-28 [PTadmin] Official Update 2005-01
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+
+
+2 24 1 1 1 -1 1 1
+4 16 1 1 1 1 1 -1 -1 1 -1 -1 1 1
+4 16 1 1 1 -1 1 1 -1 -1 1 1 -1 1
+0
+
+0 FILE box3u8p.dat
+0 Box with 3 Faces and 4 Parallel Edges
+0 Name: box3u8p.dat
+0 Author: James Jessiman
+0 !LDRAW_ORG Primitive UPDATE 2012-01
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 2002-12-13 [hafhead] Made BFC compliant
+0 !HISTORY 2003-08-01 [PTadmin] Official Update 2003-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+
+2 24 1 1 1 -1 1 1
+2 24 -1 1 -1 1 1 -1
+2 24 1 0 1 -1 0 1
+2 24 -1 0 -1 1 0 -1
+4 16 1 1 -1 -1 1 -1 -1 1 1 1 1 1
+4 16 -1 1 1 -1 0 1 1 0 1 1 1 1
+4 16 1 1 -1 1 0 -1 -1 0 -1 -1 1 -1
+
+0 FILE box4o4a.dat
+0 Box with 4 Faces (2 Parallel Pairs) without Bottom Edges
+0 Name: box4o4a.dat
+0 Author: Donald Sutter [technog]
+0 !LDRAW_ORG Primitive UPDATE 2012-01
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 2003-08-01 [PTadmin] Official Update 2003-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+
+2 24 1 0 1 -1 0 1
+2 24 -1 0 1 -1 0 -1
+2 24 -1 0 -1 1 0 -1
+2 24 1 0 -1 1 0 1
+2 24 1 0 1 1 1 1
+2 24 -1 0 1 -1 1 1
+2 24 1 0 -1 1 1 -1
+2 24 -1 0 -1 -1 1 -1
+4 16 -1 1 1 -1 0 1 1 0 1 1 1 1
+4 16 -1 1 -1 -1 0 -1 -1 0 1 -1 1 1
+4 16 1 1 -1 1 0 -1 -1 0 -1 -1 1 -1
+4 16 1 1 1 1 0 1 1 0 -1 1 1 -1
+
+0 FILE rect.dat
+0 Rectangle
+0 Name: rect.dat
+0 Author: James Jessiman
+0 !LDRAW_ORG Primitive UPDATE 2010-01
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 2002-04-05 [hafhead] Added BFC statement
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2010-01-17 [mikeheide] changed winding to CCW
+0 !HISTORY 2010-04-05 [PTadmin] Official Update 2010-01
+
+
+2 24 1 0 1 -1 0 1
+2 24 -1 0 1 -1 0 -1
+2 24 -1 0 -1 1 0 -1
+2 24 1 0 -1 1 0 1
+4 16 -1 0 1 -1 0 -1 1 0 -1 1 0 1
+0
+
+0 FILE rect2p.dat
+0 Rectangle with 2 Parallel Edges
+0 Name: rect2p.dat
+0 Author: Donald Sutter [technog]
+0 !LDRAW_ORG Primitive UPDATE 2010-01
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 2003-08-01 [PTadmin] Official Update 2003-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2010-01-17 [mikeheide] changed winding to CCW
+0 !HISTORY 2010-04-05 [PTadmin] Official Update 2010-01
+
+
+2 24 1 0 1 -1 0 1
+2 24 -1 0 -1 1 0 -1
+4 16 -1 0 1 -1 0 -1 1 0 -1 1 0 1
+0
+
+0 FILE recte3.dat
+0 Rectangle Empty with 3 Edges
+0 Name: recte3.dat
+0 Author: Steffen [Steffen]
+0 !LDRAW_ORG Primitive UPDATE 2011-01
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 2011-07-25 [PTadmin] Official Update 2011-01
+
+
+2 24 1 0 1 -1 0 1
+2 24 -1 0 1 -1 0 -1
+2 24 1 0 -1 1 0 1
+
+0 FILE stud.dat
+0 Stud
+0 Name: stud.dat
+0 Author: James Jessiman
+0 !LDRAW_ORG Primitive UPDATE 2012-01
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 2002-04-04 [sbliss] Modified for BFC compliance
+0 !HISTORY 2002-04-25 [PTadmin] Official Update 2002-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+
+1 16 0 0 0 6 0 0 0 1 0 0 0 6 4-4edge.dat
+1 16 0 -4 0 6 0 0 0 1 0 0 0 6 4-4edge.dat
+1 16 0 0 0 6 0 0 0 -4 0 0 0 6 4-4cyli.dat
+1 16 0 -4 0 6 0 0 0 1 0 0 0 6 4-4disc.dat
+
+0 FILE stud3a.dat
+0 Stud Tube Solid without Base Edges
+0 Name: stud3a.dat
+0 Author: James Jessiman
+0 !LDRAW_ORG Primitive UPDATE 2003-02
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 2002-08-31 [izanette] Modified with WINDZ for BFC compliance
+0 !HISTORY 2003-08-01 [PTadmin] Official Update 2003-02
+0 !HISTORY 2007-06-24 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+
+
+1 16 0 -4 0 4 0 0 0 1 0 0 0 4 4-4edge.dat
+1 16 0 -4 0 4 0 0 0 1 0 0 0 4 4-4disc.dat
+1 16 0 -4 0 4 0 0 0 4 0 0 0 4 4-4cyli.dat
+0
+
+0 FILE stug-2x2.dat
+0 Stud Group  2 x  2
+0 Name: stug-2x2.dat
+0 Author: Steffen [Steffen]
+0 !LDRAW_ORG Primitive UPDATE 2012-01
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 2005-12-28 [PTadmin] Official Update 2005-01
+0 !HISTORY 2007-05-04 [PTadmin] Header formatted for Contributor Agreement
+0 !HISTORY 2008-07-01 [PTadmin] Official Update 2008-01
+0 !HISTORY 2011-07-01 [PTadmin] Renamed from stug2
+0 !HISTORY 2011-07-25 [PTadmin] Official Update 2011-01
+0 !HISTORY 2012-02-16 [Philo] Changed to CCW
+0 !HISTORY 2012-03-30 [PTadmin] Official Update 2012-01
+
+
+1 16 -10 0 -10 1 0 0 0 1 0 0 0 1 stud.dat
+1 16 10 0 -10 1 0 0 0 1 0 0 0 1 stud.dat
+1 16 -10 0 10 1 0 0 0 1 0 0 0 1 stud.dat
+1 16 10 0 10 1 0 0 0 1 0 0 0 1 stud.dat
+
+0 FILE s/98281s01.dat
+0 ~Wedge  6 x  4 x  0.667 Quadruple Curved - Corner
+0 Name: s\98281s01.dat
+0 Author: Maciej Kowalik [Madmaks]
+0 !LDRAW_ORG Subpart UPDATE 2013-01
+0 !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !HISTORY 2012-04-23 {LEGO Digital Designer} Original part shape
+0 !HISTORY 2012-04-23 [Madmaks] File preparation for LDraw Parts Tracker
+0 !HISTORY 2013-07-21 [PTadmin] Official Update 2013-01
+
+
+4 16 -24 4 26 -24 5.032 33.241 -24 6.729 40.235 -24 8.056 44
+4 16 -21 6.999 41 -21 6.729 40.235 -21 5.032 33.241 -21 4 26
+1 16 -24 44.0348 18.6308 0 -1 0 -40.0348 0 5.2707 7.3692 0 55.975 48/1-24edge.dat
+1 16 -21 44.0348 18.6308 0 -1 0 -40.0348 0 5.2707 7.3692 0 55.975 48/1-24edge.dat
+
+1 16 -30 16 50 0 0 -2 0 -1 0 2 0 0 1-4ring3.dat
+1 16 -30 16 50 0 0 -2 0 -1 0 2 0 0 1-4ring4.dat
+1 16 -30 16 50 0 0 -10 0 -4 0 10 0 0 1-4cylo.dat
+0 BFC INVERTNEXT
+1 16 -30 16 50 0 0 -6 0 -4 0 6 0 0 1-4cylo.dat
+
+1 16 -27.172 44.0348 18.6308 0 -1 0 -40.0348 0 5.2707 7.3692 0 55.975 48/1-16edge.dat
+2 24 -27.172 9.064 46.861 -24 12 54
+1 16 -24 12 40 0 0 -12 0 1 0 14 0 0 1-4edge.dat
+3 16 -27.172 5.032 33.241 -27.172 4 26 -36 12 40
+3 16 -27.172 6.729 40.235 -27.172 5.032 33.241 -35.087 12 45.358
+3 16 -35.087 12 45.358 -27.172 5.032 33.241 -36 12 40
+3 16 -27.172 9.064 46.861 -27.172 6.729 40.235 -32.485 12 49.899
+3 16 -32.485 12 49.899 -27.172 6.729 40.235 -35.087 12 45.358
+3 16 -28.592 12 52.935 -27.172 9.064 46.861 -32.485 12 49.899
+3 16 -24 12 54 -27.172 9.064 46.861 -28.592 12 52.935
+5 24 -36 12 40 -27.172 4 26 -27.172 4 -26 -27.172 5.032 33.241
+5 24 -36 12 40 -27.172 5.032 33.241 -27.172 4 26 -35.087 12 45.358
+5 24 -27.172 5.032 33.241 -35.087 12 45.358 -27.172 6.729 40.235 -36 12 40
+5 24 -35.087 12 45.358 -27.172 6.729 40.235 -27.172 5.032 33.241 -32.485 12 49.899
+5 24 -27.172 6.729 40.235 -32.485 12 49.899 -27.172 9.064 46.861 -35.087 12 45.358
+5 24 -32.485 12 49.899 -27.172 9.064 46.861 -27.172 6.729 40.235 -28.592 12 52.935
+5 24 -28.592 12 52.935 -27.172 9.064 46.861 -32.485 12 49.899 -24 12 54
+4 16 -32.296 12 55.543 -30 12 56 -24 12 54 -28.592 12 52.935
+4 16 -34.243 12 54.243 -32.296 12 55.543 -28.592 12 52.935 -32.485 12 49.899
+4 16 -35.543 12 52.296 -34.243 12 54.243 -32.485 12 49.899 -35.087 12 45.358
+4 16 -36 12 50 -35.543 12 52.296 -35.087 12 45.358 -36 12 40
+
+3 16 -33.827 12 59.239 -30 8.464 54.439 -30 12 60
+3 16 -30 8.464 54.439 -33.827 12 59.239 -37.071 12 57.071
+3 16 -30 5.49 48.285 -30 8.464 54.439 -37.071 12 57.071
+3 16 -30 5.49 48.285 -37.071 12 57.071 -30 3.118 41.649
+3 16 -39.239 12 53.827 -30 3.118 41.649 -37.071 12 57.071
+3 16 -30 1.397 34.64 -30 3.118 41.649 -39.239 12 53.827
+3 16 -40 10.823 43.045 -30 1.397 34.64 -39.239 12 53.827
+3 16 -40 10.823 43.045 -39.239 12 53.827 -40 12 50
+3 16 -30 1.397 34.64 -40 10.823 43.045 -30 0.352 27.382
+3 16 -30 0.352 27.382 -40 10.823 43.045 -40 9.83 35.355
+3 16 -30 0.352 27.382 -40 9.83 35.355 -40 9.039 27.06
+3 16 -30 0 20 -30 0.352 27.382 -40 8.466 18.3
+3 16 -30 0.352 27.382 -40 9.039 27.06 -40 8.466 18.3
+3 16 -30 0 20 -40 8.466 18.3 -40 8.116 9.23
+3 16 -30 0 20 -40 8.116 9.23 -40 8 0
+5 24 -33.827 12 59.239 -30 8.464 54.439 -30 12 60 -37.071 12 57.071
+5 24 -37.071 12 57.071 -30 8.464 54.439 -33.827 12 59.239 -30 5.49 48.285
+5 24 -37.071 12 57.071 -30 5.49 48.285 -30 8.464 54.439 -30 3.118 41.649
+5 24 -37.071 12 57.071 -30 3.118 41.649 -30 5.49 48.285 -39.239 12 53.827
+5 24 -39.239 12 53.827 -30 3.118 41.649 -37.071 12 57.071 -30 1.397 34.64
+5 24 -39.239 12 53.827 -30 1.397 34.64 -30 3.118 41.649 -40 10.823 43.045
+5 24 -40 10.823 43.045 -30 1.397 34.64 -39.239 12 53.827 -30 0.352 27.382
+5 24 -39.239 12 53.827 -40 10.823 43.045 -30 1.397 34.64 -40 12 50
+5 24 -40 10.823 43.045 -30 0.352 27.382 -30 1.397 34.64 -40 9.83 35.355
+5 24 -40 9.83 35.355 -30 0.352 27.382 -40 10.823 43.045 -40 9.039 27.06
+5 24 -40 9.039 27.06 -30 0.352 27.382 -40 9.83 35.355 -40 8.466 18.3
+5 24 -30 0.352 27.382 -40 8.466 18.3 -30 0 20 -40 9.039 27.06
+5 24 -40 8.466 18.3 -30 0 20 -30 0.352 27.382 -40 8.116 9.23
+5 24 -40 8.116 9.23 -30 0 20 -40 8.466 18.3 -40 8 0
+5 24 -40 8 0 -30 0 20 -40 8.116 9.23 -30 0 -20
+1 16 -30 40.9696 20 0 -1 0 -40.9696 0 0 0 0 56.5691 48/1-8edge.dat
+0 // Underside studs
+1 16 -30 10.22 20 2.8284 0 2.8284 0 -6.22 0 -2.8284 0 2.8284 1-4cyli.dat
+1 16 -30 4 20 2.8284 0 2.8284 0 1 0 -2.8284 0 2.8284 1-4edge.dat
+1 16 -30 10.22 20 -4 0 0 0 -3.644 0 0 0 4 3-8cyls.dat
+1 16 -30 6.577 20 -4 0 0 3.644 1 0 0 0 4 3-8edge.dat
+1 16 -30 10.22 20 -4 0 0 0 -3.644 0 0 0 -4 3-8cyls.dat
+1 16 -30 6.577 20 -4 0 0 3.644 1 0 0 0 -4 3-8edge.dat
+
+1 16 -30 10.22 0 2.8284 0 2.8284 0 -6.22 0 2.8284 0 -2.8284 1-8cyli.dat
+1 16 -30 4 0 2.8284 0 2.8284 0 1 0 2.8284 0 -2.8284 1-8edge.dat
+1 16 -30 10.22 0 -4 0 0 0 -3.644 0 0 0 4 3-8cyls.dat
+1 16 -30 6.577 0 -4 0 0 3.644 1 0 0 0 4 3-8edge.dat
+
+3 16 -30 10.604 36 -30 7.335 36 -31.048 8.091 36.208
+4 16 -30 7.335 36 -30 10.604 36 -28.469 10.604 36.304 -28.469 6.435 36.304
+4 16 -31.531 8.433 36.304 -31.531 10.604 36.304 -30 10.604 36 -31.048 8.091 36.208
+3 16 -28.469 6.435 36.304 -29.092 6.722 36.181 -30 7.335 36
+4 16 -27.172 5.986 37.172 -28.469 6.435 36.304 -28.469 10.604 36.304 -27.172 10.604 37.172
+4 16 -32.828 10.604 37.172 -31.531 10.604 36.304 -31.531 8.433 36.304 -32.828 9.44 37.172
+3 16 -32.828 10.604 37.172 -32.828 9.44 37.172 -33.376 9.929 37.991
+4 16 -33.696 10.209 38.469 -33.696 10.604 38.469 -32.828 10.604 37.172 -33.376 9.929 37.991
+3 16 -33.696 10.209 38.469 -34 10.604 40 -33.696 10.604 38.469
+4 16 -26.304 10.604 38.469 -26.304 6.301 38.469 -27.172 5.986 37.172 -27.172 10.604 37.172
+4 16 -26.304 6.301 38.469 -26.304 10.604 38.469 -26 10.604 40 -26 6.672 40
+3 16 -34 10.604 40 -33.696 10.573 41.531 -33.696 10.604 41.531
+3 16 -26 6.672 40 -26.304 7.186 41.531 -26.047 6.729 40.235
+4 16 -26.304 7.186 41.531 -26 6.672 40 -26 10.604 40 -26.304 10.604 41.531
+4 16 -26.304 10.604 41.531 -27.172 10.604 42.828 -27.172 7.643 42.828 -26.304 7.186 41.531
+3 16 -33.696 10.573 41.531 -33.135 10.282 42.37 -32.828 10.237 42.828
+4 16 -32.828 10.604 42.828 -33.696 10.604 41.531 -33.696 10.573 41.531 -32.828 10.237 42.828
+3 16 -32.828 10.237 42.828 -32.017 9.955 43.371 -31.531 9.81 43.696
+4 16 -27.172 10.604 42.828 -28.469 10.604 43.696 -28.469 8.404 43.696 -27.172 7.643 42.828
+4 16 -31.531 9.81 43.696 -31.531 10.604 43.696 -32.828 10.604 42.828 -32.828 10.237 42.828
+3 16 -28.469 8.404 43.696 -30 9.151 44 -29.149 8.69 43.831
+4 16 -30 9.151 44 -28.469 8.404 43.696 -28.469 10.604 43.696 -30 10.604 44
+4 16 -30 9.151 44 -30 10.604 44 -31.531 10.604 43.696 -31.531 9.81 43.696
+2 24 -30 7.335 36 -31.048 8.091 36.208
+2 24 -31.048 8.091 36.208 -31.531 8.433 36.304
+2 24 -28.469 6.435 36.304 -29.092 6.722 36.181
+2 24 -29.092 6.722 36.181 -30 7.335 36
+2 24 -28.469 6.435 36.304 -27.172 5.986 37.172
+2 24 -31.531 8.433 36.304 -32.828 9.44 37.172
+2 24 -32.828 9.44 37.172 -33.376 9.929 37.991
+2 24 -33.376 9.929 37.991 -33.696 10.209 38.469
+2 24 -33.696 10.209 38.469 -34 10.604 40
+2 24 -26.304 6.301 38.469 -27.172 5.986 37.172
+2 24 -26 6.672 40 -26.304 6.301 38.469
+2 24 -34 10.604 40 -33.696 10.573 41.531
+2 24 -26.304 7.186 41.531 -26.047 6.729 40.235
+2 24 -26.047 6.729 40.235 -26 6.672 40
+2 24 -27.172 7.643 42.828 -26.304 7.186 41.531
+2 24 -33.696 10.573 41.531 -33.135 10.282 42.37
+2 24 -33.135 10.282 42.37 -32.828 10.237 42.828
+2 24 -32.828 10.237 42.828 -32.017 9.955 43.371
+2 24 -32.017 9.955 43.371 -31.531 9.81 43.696
+2 24 -28.469 8.404 43.696 -27.172 7.643 42.828
+2 24 -30 9.151 44 -29.149 8.69 43.831
+2 24 -29.149 8.69 43.831 -28.469 8.404 43.696
+2 24 -31.531 9.81 43.696 -30 9.151 44
+5 24 -30 10.604 36 -30 7.335 36 -31.048 8.091 36.208 -28.469 10.604 36.304
+5 24 -28.469 10.604 36.304 -28.469 6.435 36.304 -30 7.335 36 -27.172 10.604 37.172
+5 24 -31.531 8.433 36.304 -31.531 10.604 36.304 -30 10.604 36 -32.828 10.604 37.172
+5 24 -27.172 5.986 37.172 -27.172 10.604 37.172 -28.469 10.604 36.304 -26.304 10.604 38.469
+5 24 -32.828 9.44 37.172 -32.828 10.604 37.172 -31.531 10.604 36.304 -33.376 9.929 37.991
+5 24 -33.696 10.209 38.469 -33.696 10.604 38.469 -32.828 10.604 37.172 -34 10.604 40
+5 24 -26.304 10.604 38.469 -26.304 6.301 38.469 -27.172 5.986 37.172 -26 10.604 40
+5 24 -26 10.604 40 -26 6.672 40 -26.304 6.301 38.469 -26.304 7.186 41.531
+5 24 -33.696 10.573 41.531 -33.696 10.604 41.531 -34 10.604 40 -32.828 10.604 42.828
+5 24 -26.304 10.604 41.531 -26.304 7.186 41.531 -26 6.672 40 -27.172 10.604 42.828
+5 24 -27.172 10.604 42.828 -27.172 7.643 42.828 -26.304 10.604 41.531 -28.469 10.604 43.696
+5 24 -32.828 10.237 42.828 -32.828 10.604 42.828 -33.696 10.604 41.531 -31.531 9.81 43.696
+5 24 -28.469 10.604 43.696 -28.469 8.404 43.696 -27.172 10.604 42.828 -30 9.151 44
+5 24 -31.531 9.81 43.696 -31.531 10.604 43.696 -32.828 10.604 42.828 -30 9.151 44
+5 24 -30 10.604 44 -30 9.151 44 -28.469 8.404 43.696 -31.531 10.604 43.696
+
+1 16 -20 12 50 0 0 -4 0 -1.645 0 4 0 0 3-8cyls.dat
+1 16 -20 10.355 50 0 0 -4 1.645 -1.645 0 4 0 0 3-8edge.dat
+1 16 -20 12 50 0 0 4 0 -1.645 0 4 0 0 3-8cyls.dat
+1 16 -20 10.355 50 0 0 4 1.645 -1.645 0 4 0 0 3-8edge.dat
+4 16 -17.172 12 47.172 -17.172 9.192 47.172 -17.636 9.064 46.861 -18.469 12 46.304
+3 16 -18.469 8.868 46.304 -18.469 12 46.304 -17.636 9.064 46.861
+4 16 -20 12 46 -18.469 12 46.304 -18.469 8.868 46.304 -20 8.761 46
+4 16 -21.531 12 46.304 -20 12 46 -20 8.761 46 -21.531 8.868 46.304
+3 16 -22.364 9.064 46.861 -21.531 12 46.304 -21.531 8.868 46.304
+4 16 -22.364 9.064 46.861 -22.828 9.192 47.172 -22.828 12 47.172 -21.531 12 46.304
+2 24 -21.531 8.868 46.304 -22.364 9.064 46.861
+2 24 -22.364 9.064 46.861 -22.828 9.192 47.172
+2 24 -20 8.761 46 -21.531 8.868 46.304
+2 24 -18.469 8.868 46.304 -20 8.761 46
+2 24 -17.636 9.064 46.861 -18.469 8.868 46.304
+2 24 -17.172 9.192 47.172 -17.636 9.064 46.861
+5 24 -18.469 8.868 46.304 -18.469 12 46.304 -17.172 4 47.172 -20 4 46
+5 24 -20 8.761 46 -20 12 46 -18.469 4 46.304 -21.531 4 46.304
+5 24 -21.531 8.868 46.304 -21.531 12 46.304 -20 4 46 -22.828 4 47.172
+
+1 16 0 12 50 0 0 -4 0 -1.645 0 4 0 0 3-8cyls.dat
+1 16 0 10.355 50 0 0 -4 1.645 -1.645 0 4 0 0 3-8edge.dat
+2 24 -1.531 8.868 46.304 -2.364 9.064 46.861
+2 24 -2.364 9.064 46.861 -2.828 9.192 47.172
+2 24 0 8.761 46 -1.531 8.868 46.304
+4 16 -1.531 12 46.304 -2.364 9.064 46.861 -2.828 9.192 47.172 -2.828 12 47.172
+3 16 -2.364 9.064 46.861 -1.531 12 46.304 -1.531 8.868 46.304
+4 16 0 8.761 46 -1.531 8.868 46.304 -1.531 12 46.304 0 12 46
+5 24 -1.531 8.868 46.304 -1.531 12 46.304 -2.828 4 47.172 0 4 46
+5 24 0 8.761 46 0 12 46 1.531 4 46.304 -1.531 4 46.304

@@ -8,11 +8,19 @@ import type {Creator1Preset} from './creator1/solver'
 
 type ModelConfig = {endpoint:string;modelPath:string}
 
-const presets:readonly {id:Creator1Preset;label:string;width:6|8;prompt:string}[] = [
+const presets:readonly {id:Creator1Preset;label:string;width:'auto'|6|8;prompt:string}[] = [
+ {id:'free',label:'自由生成',width:'auto',prompt:''},
  {id:'gt',label:'GT 超跑',width:8,prompt:'橙白配色、低趴、带尾翼的 8 格超跑'},
  {id:'rally',label:'拉力赛车',width:8,prompt:'白橙涂装、带斜风挡和拉力前灯的 8 格拉力车'},
  {id:'spyder',label:'敞篷 Spyder',width:8,prompt:'珊瑚红双色、低趴无顶敞篷 8 格跑车'},
  {id:'coupe6',label:'6 格复古',width:6,prompt:'经典蓝色、双黄前灯的 6 格紧凑跑车'},
+]
+
+const partPresets:readonly {label:string;min:string;max:string}[] = [
+ {label:'自动',min:'',max:''},
+ {label:'精简 90~130',min:'90',max:'130'},
+ {label:'标准 130~180',min:'130',max:'180'},
+ {label:'精细 180~250',min:'180',max:'250'},
 ]
 
 function readCfg(plugin?:ExternalPlugin):ModelConfig{
@@ -65,9 +73,11 @@ export default function CreatorModelPanel({
  const embedded=!plugin
  const [cfg,setCfg]=useState<ModelConfig>(()=>readCfg(plugin))
  const [preset,setPreset]=useState<Creator1Preset>('gt')
- const [width,setWidth]=useState<6|8>(8)
+ const [width,setWidth]=useState<'auto'|6|8>(8)
  const [seed,setSeed]=useState(()=>Math.floor(Math.random()*900)+100)
- const [prompt,setPrompt]=useState(presets[0].prompt)
+ const [prompt,setPrompt]=useState(presets[1].prompt)
+ const [minPartsText,setMinPartsText]=useState('')
+ const [maxPartsText,setMaxPartsText]=useState('')
  const [refImg,setRefImg]=useState<{image:string;name:string;color:string}>()
  const [health,setHealth]=useState<{ok:boolean;text:string}>()
  const [progress,setProgress]=useState<Creator1Progress>()
@@ -110,6 +120,10 @@ export default function CreatorModelPanel({
   const controller=new AbortController()
   abortRef.current=controller
   try{
+   const parsedMin=minPartsText.trim()?Number(minPartsText.trim()):undefined
+   const parsedMax=maxPartsText.trim()?Number(maxPartsText.trim()):undefined
+   const minParts=parsedMin&&Number.isFinite(parsedMin)&&parsedMin>0?parsedMin:undefined
+   const maxParts=parsedMax&&Number.isFinite(parsedMax)&&parsedMax>0?parsedMax:undefined
    if(embedded){
     const out=await runOfflineCreator1(
      {
@@ -118,6 +132,8 @@ export default function CreatorModelPanel({
       width,
       seed,
       imageColor:refImg?.color,
+      minParts,
+      maxParts,
      },
      catalog,
      {
@@ -138,8 +154,10 @@ export default function CreatorModelPanel({
     body:JSON.stringify({
      prompt:prompt.trim(),
      preset,
-     width,
+     width:width==='auto'?undefined:width,
      seed,
+     minParts,
+     maxParts,
      modelPath:cfg.modelPath.trim()||undefined,
      image:refImg?.image,
      imageColor:refImg?.color,
@@ -183,7 +201,7 @@ export default function CreatorModelPanel({
     <div>
      <h1>
       {title}
-      {embedded?<span className="cm-badge"><Cpu size={12}/>内置离线 · 9.23M · 零碰撞</span>:<small>v{plugin!.version}</small>}
+      {embedded?<span className="cm-badge"><Cpu size={12}/>内置离线 · v1.1 · 零碰撞</span>:<small>v{plugin!.version}</small>}
      </h1>
     </div>
     <button type="button" className="button" aria-label="关闭面板" disabled={busy} onClick={onClose}><X size={16}/></button>
@@ -217,7 +235,8 @@ export default function CreatorModelPanel({
     <div className="cm-row-head">
      <strong>车型预设与参数</strong>
      <div className="cm-inline">
-      <select aria-label="车宽" className="button" value={width} disabled={busy} onChange={e=>setWidth(Number(e.target.value) as 6|8)}>
+      <select aria-label="车宽" className="button" value={width} disabled={busy} onChange={e=>{const v=e.target.value;setWidth(v==='auto'?'auto':Number(v) as 6|8)}}>
+       <option value="auto">自动车宽</option>
        <option value={8}>8 格宽体</option>
        <option value={6}>6 格紧凑</option>
       </select>
@@ -231,9 +250,27 @@ export default function CreatorModelPanel({
       onClick={()=>{setPreset(p.id);setWidth(p.width);setPrompt(p.prompt)}}>{p.label}</button>)}
     </div>
 
+    <div className="cm-range-row">
+     <span className="cm-range-label">零件数范围</span>
+     <div className="cm-presets">
+      {partPresets.map(pp=>{
+       const active=minPartsText===pp.min&&maxPartsText===pp.max
+       return <button key={pp.label} type="button" className={'button cm-chip-btn'+(active?' is-active':'')} disabled={busy}
+        onClick={()=>{setMinPartsText(pp.min);setMaxPartsText(pp.max)}}>{pp.label}</button>
+      })}
+     </div>
+     <div className="cm-range-inputs">
+      <input type="number" min={60} max={310} step={10} placeholder="最小" aria-label="最小零件数" value={minPartsText} disabled={busy} onChange={e=>setMinPartsText(e.target.value)}/>
+      <span>~</span>
+      <input type="number" min={75} max={310} step={10} placeholder="最大" aria-label="最大零件数" value={maxPartsText} disabled={busy} onChange={e=>setMaxPartsText(e.target.value)}/>
+     </div>
+    </div>
+
     <label className="cm-field">
-     <span>设计对话描述</span>
-     <textarea rows={3} value={prompt} disabled={busy} maxLength={1200} placeholder="描述车型、颜色、车宽、是否敞篷或尾翼…" onChange={e=>setPrompt(e.target.value)}/>
+     <span>设计对话描述{preset==='free'?'（可留空，仅靠随机种子自由生成）':''}</span>
+     <textarea rows={3} value={prompt} disabled={busy} maxLength={1200}
+      placeholder={preset==='free'?'可完全留空只调种子，或输入关键词：如 红黑双拼、低趴、敞篷、大尾翼、气泡风挡、160件…':'描述车型、颜色、车宽、是否敞篷或尾翼…'}
+      onChange={e=>setPrompt(e.target.value)}/>
     </label>
 
     <div className="cm-img-row">

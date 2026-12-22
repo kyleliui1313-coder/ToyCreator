@@ -6435,5 +6435,528 @@
     "code": "TCX-BD-245",
     "library": "ldraw-vehicles",
     "format": "mpd"
+  },
+  {
+    "id": "60479",
+    "name": "薄板 1×12",
+    "subtitle": "LDraw · 60479",
+    "category": "板件",
+    "color": "#9ba4af",
+    "description": "Plate  1 x 12",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/60479.dat",
+    "model": "/ldraw-vehicles/parts/60479.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 6,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 26,
+    "creditKey": "ldraw/parts/60479.dat",
+    "aliases": [
+      "Plate  1 x 12",
+      "Plate 1 x 12",
+      "60479.dat",
+      "板件",
+      "薄板 1×12"
+    ]
+  },
+  {
+    "id": "50943",
+    "name": "车身 Engine 2×2 with Air Scoop",
+    "subtitle": "LDraw · 50943",
+    "category": "外观",
+    "color": "#9ba4af",
+    "description": "Car Engine  2 x  2 with Air Scoop",
+    "author": "Donald Sutter [technog]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/50943.dat",
+    "model": "/ldraw-vehicles/parts/50943.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 30,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 19,
+    "creditKey": "ldraw/parts/50943.dat",
+    "aliases": [
+      "Car Engine  2 x  2 with Air Scoop",
+      "Car Engine 2 x 2 with Air Scoop",
+      "50943.dat",
+      "外观",
+      "车身 Engine 2×2 with Air Scoop"
+    ]
+  },
+  {
+    "id": "4150p01",
+    "name": "光面板 2 x 2 圆形，带 Grille Pattern",
+    "subtitle": "摩托车复刻扩充 · 4150p01",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Tile  2 x  2 Round with Grille Pattern",
+    "author": "Steve Bliss [sbliss]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/4150p01.dat",
+    "model": "/ldraw-vehicles/parts/4150p01.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 19,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "8826-1",
+      "ATX Sport Cycle",
+      "运动摩托",
+      "Tile  2 x  2 Round with Grille Pattern",
+      "Tile 2 x 2 Round with Grille Pattern",
+      "4150p01.dat",
+      "板件",
+      "光面板 2×2 Round with Grille Pattern"
+    ],
+    "usedIn": [
+      "8826-1"
+    ],
+    "modelReferences": [
+      "4150p01.dat"
+    ],
+    "sizeMm": [
+      16,
+      3.2,
+      16
+    ],
+    "boundsMm": {
+      "min": [
+        -8.000201964,
+        -3.2,
+        -8.000201964
+      ],
+      "max": [
+        8.000201964,
+        0,
+        8.000201964
+      ],
+      "size": [
+        16,
+        3.2,
+        16
+      ]
+    },
+    "code": "TCX-BD-290",
+    "library": "ldraw-vehicles",
+    "vehicleUses": 10,
+    "creditKey": "ldraw/parts/4150p01.dat"
+  },
+  {
+    "id": "3941",
+    "name": "砖 2 x 2 圆形，带out Reinforcement",
+    "subtitle": "摩托车复刻扩充 · 3941",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Brick  2 x  2 Round without Reinforcement",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3941.dat",
+    "model": "/ldraw-vehicles/parts/3941.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 28,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy",
+      "Brick  2 x  2 Round without Reinforcement",
+      "Brick 2 x 2 Round without Reinforcement",
+      "3941.dat",
+      "砖块",
+      "积木砖 2×2 Round without Reinforcement"
+    ],
+    "usedIn": [
+      "10269-1"
+    ],
+    "modelReferences": [
+      "3941.dat"
+    ],
+    "sizeMm": [
+      16,
+      11.2,
+      16
+    ],
+    "boundsMm": {
+      "min": [
+        -8.000201964,
+        -9.600000000000001,
+        -8.000201964
+      ],
+      "max": [
+        8.000201964,
+        1.6,
+        8.000201964
+      ],
+      "size": [
+        16,
+        11.2,
+        16
+      ]
+    },
+    "code": "TCX-BD-250",
+    "library": "ldraw-vehicles",
+    "vehicleUses": 37,
+    "creditKey": "ldraw/parts/3941.dat"
+  },
+  {
+    "id": "44126",
+    "name": "6 × 2 长弧面件",
+    "subtitle": "车壳 · 坐垫候选 · 较长弧面",
+    "category": "外观",
+    "color": "#242a31",
+    "description": "Slope Brick Curved  6 x  2；候选用途：通用长弧面件，可拼出较长坐垫或座尾过渡，尾端有凸点，需核对朝向；本地 XYZ 尺寸 16 × 11.2 × 48 mm。",
+    "author": "Guy Vivan [guyvivan]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/44126.dat",
+    "model": "/ldraw-vehicles/parts/44126.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 18,
+    "aliases": [
+      "坐垫",
+      "座垫",
+      "座椅",
+      "seat",
+      "saddle",
+      "坐垫候选",
+      "Slope Brick Curved  6 x  2",
+      "Slope Brick Curved 6 x 2",
+      "44126.dat",
+      "外观",
+      "弧面斜砖 6×2"
+    ],
+    "usedIn": [],
+    "modelReferences": [],
+    "sizeMm": [
+      16,
+      11.2,
+      48
+    ],
+    "boundsMm": {
+      "min": [
+        -8,
+        -9.600000000000001,
+        -8
+      ],
+      "max": [
+        8,
+        1.6,
+        40
+      ],
+      "size": [
+        16,
+        11.2,
+        48
+      ]
+    },
+    "code": "TCX-BD-137",
+    "library": "ldraw-vehicles",
+    "vehicleUses": 6,
+    "creditKey": "ldraw/parts/44126.dat"
+  },
+  {
+    "id": "4032a",
+    "name": "板 2 x 2 圆形 带十字轴孔",
+    "subtitle": "摩托车复刻扩充 · 4032a",
+    "category": "外观",
+    "color": "#37a66f",
+    "description": "Plate  2 x  2 Round with Axlehole",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/4032a.dat",
+    "model": "/ldraw-vehicles/parts/4032a.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "dependencies": 22,
+    "aliases": [
+      "摩托车复刻",
+      "外观",
+      "10269-1",
+      "Harley",
+      "哈雷",
+      "Fat Boy",
+      "8826-1",
+      "ATX Sport Cycle",
+      "运动摩托",
+      "Plate  2 x  2 Round with Axlehole",
+      "Plate 2 x 2 Round with Axlehole",
+      "4032a.dat",
+      "板件",
+      "薄板 2×2 Round with Axlehole"
+    ],
+    "usedIn": [
+      "10269-1",
+      "8826-1"
+    ],
+    "modelReferences": [
+      "4032a.dat"
+    ],
+    "sizeMm": [
+      16,
+      4.8,
+      16
+    ],
+    "boundsMm": {
+      "min": [
+        -8.000210252,
+        -3.2,
+        -8.000210252
+      ],
+      "max": [
+        8.000210252,
+        1.6,
+        8.000210252
+      ],
+      "size": [
+        16,
+        4.8,
+        16
+      ]
+    },
+    "code": "TCX-BD-196",
+    "library": "ldraw-vehicles",
+    "vehicleUses": 114,
+    "creditKey": "ldraw/parts/4032a.dat"
+  },
+  {
+    "id": "98281",
+    "name": "楔形件 6×4×0.667 Quadruple Curved",
+    "subtitle": "LDraw · 98281",
+    "category": "外观",
+    "color": "#9ba4af",
+    "description": "Wedge  6 x  4 x  0.667 Quadruple Curved",
+    "author": "Maciej Kowalik [Madmaks]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/98281.dat",
+    "model": "/ldraw-vehicles/parts/98281.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 29,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 1,
+    "creditKey": "ldraw/parts/98281.dat",
+    "aliases": [
+      "Wedge  6 x  4 x  0.667 Quadruple Curved",
+      "Wedge 6 x 4 x 0.667 Quadruple Curved",
+      "98281.dat",
+      "外观",
+      "楔形件 6×4×0.667 Quadruple Curved"
+    ]
+  },
+  {
+    "id": "43712",
+    "name": "楔形件 6×4 Triple Curved",
+    "subtitle": "LDraw · 43712",
+    "category": "外观",
+    "color": "#9ba4af",
+    "description": "Wedge  6 x  4 Triple Curved",
+    "author": "Guy Vivan [guyvivan]",
+    "license": "Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/43712.dat",
+    "model": "/ldraw-vehicles/parts/43712.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 17,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 1,
+    "creditKey": "ldraw/parts/43712.dat",
+    "aliases": [
+      "Wedge  6 x  4 Triple Curved",
+      "Wedge 6 x 4 Triple Curved",
+      "43712.dat",
+      "外观",
+      "楔形件 6×4 Triple Curved"
+    ]
+  },
+  {
+    "id": "18973p06",
+    "name": "风挡 6×4×1.333 Curved with Bugatti Chiron Roof Pattern",
+    "subtitle": "LDraw · 18973p06",
+    "category": "外观",
+    "color": "#9ba4af",
+    "description": "Windscreen  6 x  4 x  1.333 Curved with Bugatti Chiron Roof Pattern",
+    "author": "Massimo Maso [Sirio]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/18973p06.dat",
+    "model": "/ldraw-vehicles/parts/18973p06.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 35,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 1,
+    "creditKey": "ldraw/parts/18973p06.dat",
+    "aliases": [
+      "Windscreen  6 x  4 x  1.333 Curved with Bugatti Chiron Roof Pattern",
+      "Windscreen 6 x 4 x 1.333 Curved with Bugatti Chiron Roof Pattern",
+      "18973p06.dat",
+      "外观",
+      "风挡 6×4×1.333 Curved with Bugatti Chiron Roof Pattern"
+    ]
+  },
+  {
+    "id": "18972",
+    "name": "风挡 5×4×1.667 Curved",
+    "subtitle": "LDraw · 18972",
+    "category": "外观",
+    "color": "#9ba4af",
+    "description": "Windscreen  5 x  4 x  1.667 Curved",
+    "author": "Magnus Forsberg [MagFors]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/18972.dat",
+    "model": "/ldraw-vehicles/parts/18972.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 16,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 1,
+    "creditKey": "ldraw/parts/18972.dat",
+    "aliases": [
+      "Windscreen  5 x  4 x  1.667 Curved",
+      "Windscreen 5 x 4 x 1.667 Curved",
+      "18972.dat",
+      "外观",
+      "风挡 5×4×1.667 Curved"
+    ]
+  },
+  {
+    "id": "3957a",
+    "name": "Antenna 4H with Rounded Top",
+    "subtitle": "LDraw · 3957a",
+    "category": "其他",
+    "color": "#9ba4af",
+    "description": "Antenna  4H with Rounded Top",
+    "author": "James Jessiman",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/3957a.dat",
+    "model": "/ldraw-vehicles/parts/3957a.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 11,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 23,
+    "creditKey": "ldraw/parts/3957a.dat",
+    "aliases": [
+      "Antenna  4H with Rounded Top",
+      "Antenna 4H with Rounded Top",
+      "3957a.dat",
+      "其他"
+    ]
+  },
+  {
+    "id": "61780",
+    "name": "Container 2 x 2 x 2 Crate",
+    "subtitle": "LDraw · 61780",
+    "category": "其他",
+    "color": "#9ba4af",
+    "description": "Container  2 x  2 x  2 Crate",
+    "author": "J.C. Tchang [tchang]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/61780.dat",
+    "model": "/ldraw-vehicles/parts/61780.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 21,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 2,
+    "creditKey": "ldraw/parts/61780.dat",
+    "aliases": [
+      "Container  2 x  2 x  2 Crate",
+      "Container 2 x 2 x 2 Crate",
+      "61780.dat",
+      "其他"
+    ]
+  },
+  {
+    "id": "47758",
+    "name": "风挡 4×4×1 Roll Cage",
+    "subtitle": "LDraw · 47758",
+    "category": "外观",
+    "color": "#9ba4af",
+    "description": "Windscreen  4 x  4 x  1 Roll Cage",
+    "author": "Philippe Hurbain [Philo]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/47758.dat",
+    "model": "/ldraw-vehicles/parts/47758.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 20,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 1,
+    "creditKey": "ldraw/parts/47758.dat",
+    "aliases": [
+      "Windscreen  4 x  4 x  1 Roll Cage",
+      "Windscreen 4 x 4 x 1 Roll Cage",
+      "47758.dat",
+      "外观",
+      "风挡 4×4×1 Roll Cage"
+    ]
+  },
+  {
+    "id": "30147",
+    "name": "车身 Grille 1×2×2 Round 上盖 with Lights",
+    "subtitle": "LDraw · 30147",
+    "category": "外观",
+    "color": "#9ba4af",
+    "description": "Car Grille  1 x  2 x  2 Round Top with Lights",
+    "author": "Tore Eriksson [Tore_Eriksson]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/30147.dat",
+    "model": "/ldraw-vehicles/parts/30147.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 26,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 1,
+    "creditKey": "ldraw/parts/30147.dat",
+    "aliases": [
+      "Car Grille  1 x  2 x  2 Round Top with Lights",
+      "Car Grille 1 x 2 x 2 Round Top with Lights",
+      "30147.dat",
+      "外观",
+      "车身 Grille 1×2×2 Round 上盖 with Lights"
+    ]
+  },
+  {
+    "id": "57783",
+    "name": "风挡 3×4×1.333",
+    "subtitle": "LDraw · 57783",
+    "category": "外观",
+    "color": "#9ba4af",
+    "description": "Windscreen  3 x  4 x  1.333",
+    "author": "Willy Tschager [Holly-Wood]",
+    "license": "Licensed under CC BY 4.0 : see CAreadme.txt",
+    "source": "https://library.ldraw.org/library/official/parts/57783.dat",
+    "model": "/ldraw-vehicles/parts/57783.mpd",
+    "sourceType": "ldraw",
+    "origin": "official",
+    "format": "mpd",
+    "dependencies": 20,
+    "library": "ldraw-vehicles",
+    "vehicleUses": 4,
+    "creditKey": "ldraw/parts/57783.dat",
+    "aliases": [
+      "Windscreen  3 x  4 x  1.333",
+      "Windscreen 3 x 4 x 1.333",
+      "57783.dat",
+      "外观",
+      "风挡 3×4×1.333"
+    ]
   }
 ]
