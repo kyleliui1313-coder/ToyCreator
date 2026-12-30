@@ -8,6 +8,9 @@
   },
   "scripts": {
     "test": "node test-creator.mjs",
+    "test:hl": "node test-solver-hl.mjs",
+    "hl:bench": "node scripts/hl-arena.mjs bench",
+    "hl:evolve": "node scripts/hl-arena.mjs evolve",
     "build": "tsc --noEmit && vite build",
     "desktop": "tauri build --ci --bundles nsis -- --locked"
   },

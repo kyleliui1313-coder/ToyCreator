@@ -5,8 +5,18 @@ import type {ExternalPlugin} from './external-plugins'
 import type {Part} from './types'
 import {runOfflineCreator1,type Creator1Progress} from './creator1/client'
 import type {Creator1Preset} from './creator1/solver'
+import {
+ EVOLVED_HL_PARAMS,
+ GOLDEN_SPECS,
+ buildTargetFromSpec,
+ matchPromptToTargetSpec,
+ recolorTargetSpec,
+ solveAdaptive,
+ solveTargetToAssembly,
+} from './solver-hl'
 
 type ModelConfig = {endpoint:string;modelPath:string}
+type EmbeddedEngine = 'creator1' | 'hl-universal'
 
 const presets:readonly {id:Creator1Preset;label:string;width:6|8;prompt:string}[] = [
  {id:'gt',label:'GT 超跑',width:8,prompt:'橙白配色、低趴、带尾翼的 8 格超跑'},
@@ -63,8 +73,11 @@ export default function CreatorModelPanel({
  onApplyDoc:(doc:AssemblyDocument,label:string,primaryColor?:string)=>Promise<void>;
 }){
  const embedded=!plugin
+ const [engine,setEngine]=useState<EmbeddedEngine>('creator1')
  const [cfg,setCfg]=useState<ModelConfig>(()=>readCfg(plugin))
  const [preset,setPreset]=useState<Creator1Preset>('gt')
+ const [hlSceneId,setHlSceneId]=useState<string>(GOLDEN_SPECS[0].id)
+ const [hlAdaptive,setHlAdaptive]=useState<boolean>(true)
  const [width,setWidth]=useState<6|8>(8)
  const [seed,setSeed]=useState(()=>Math.floor(Math.random()*900)+100)
  const [prompt,setPrompt]=useState(presets[0].prompt)
@@ -110,6 +123,23 @@ export default function CreatorModelPanel({
   const controller=new AbortController()
   abortRef.current=controller
   try{
+   if(embedded&&engine==='hl-universal'){
+    setProgress({stage:hlAdaptive?'HL 在线自适应多参数寻优中…':'HL 演化参数求解与零碰撞校验中…',pct:35,partCount:0})
+    await new Promise(r=>setTimeout(r,10))
+    const baseSpec=prompt.trim()
+     ?matchPromptToTargetSpec(prompt.trim(),refImg?.color)
+     :recolorTargetSpec(GOLDEN_SPECS.find(s=>s.id===hlSceneId)??GOLDEN_SPECS[0],refImg?.color)
+    const target=buildTargetFromSpec(baseSpec)
+    const solved=hlAdaptive
+     ?solveAdaptive(target,{baseParams:EVOLVED_HL_PARAMS,budget:5,seed}).best
+     :solveTargetToAssembly(target,{params:EVOLVED_HL_PARAMS,seed})
+    setProgress({stage:'完成求解，正在载入画布…',pct:100,partCount:solved.stats.partCount})
+    const label=`HL 求解器 · ${target.name} (${solved.stats.partCount} 件)`
+    await onApplyDoc(solved.doc,label,target.primaryColor)
+    onClose()
+    return
+   }
+
    if(embedded){
     const out=await runOfflineCreator1(
      {
@@ -175,7 +205,8 @@ export default function CreatorModelPanel({
  }
 
  const downloadHref=plugin?.downloadUrl||plugin?.homepage
- const title=embedded?'AI 造车 · Creator 1':plugin!.name
+ const isHL=embedded&&engine==='hl-universal'
+ const title=embedded?(isHL?'通用 HL 求解器 · 任意造型':'AI 造车 · Creator 1'):plugin!.name
 
  return <div className="shade" onClick={e=>{if(e.currentTarget===e.target&&!busy)onClose()}}>
   <section role="dialog" aria-label={title} className="cm-panel">
@@ -183,11 +214,22 @@ export default function CreatorModelPanel({
     <div>
      <h1>
       {title}
-      {embedded?<span className="cm-badge"><Cpu size={12}/>内置离线 · 9.23M · 零碰撞</span>:<small>v{plugin!.version}</small>}
+      {embedded?<span className="cm-badge"><Cpu size={12}/>{isHL?'HL 演化参数 · 零碰撞':'内置离线 · 9.23M · 零碰撞'}</span>:<small>v{plugin!.version}</small>}
      </h1>
     </div>
     <button type="button" className="button" aria-label="关闭面板" disabled={busy} onClick={onClose}><X size={16}/></button>
    </header>
+
+   {embedded&&<div className="cm-presets">
+    <button type="button" className={'button'+(engine==='creator1'?' is-active':'')} disabled={busy}
+     onClick={()=>{setEngine('creator1');setPrompt(presets.find(p=>p.id===preset)?.prompt??presets[0].prompt)}}>
+     Creator 1 赛车 (9.23M)
+    </button>
+    <button type="button" className={'button'+(engine==='hl-universal'?' is-active':'')} disabled={busy}
+     onClick={()=>{setEngine('hl-universal');const s=GOLDEN_SPECS.find(x=>x.id===hlSceneId)??GOLDEN_SPECS[0];setPrompt(s.name)}}>
+     通用 HL 求解器 (12 造型)
+    </button>
+   </div>}
 
    {!embedded&&<div className="cm-section">
     <div className="cm-row-head">
@@ -215,25 +257,39 @@ export default function CreatorModelPanel({
 
    <div className="cm-section">
     <div className="cm-row-head">
-     <strong>车型预设与参数</strong>
+     <strong>{isHL?'通用造型与 HL 调参策略':'车型预设与参数'}</strong>
      <div className="cm-inline">
-      <select aria-label="车宽" className="button" value={width} disabled={busy} onChange={e=>setWidth(Number(e.target.value) as 6|8)}>
-       <option value={8}>8 格宽体</option>
-       <option value={6}>6 格紧凑</option>
-      </select>
+      {isHL
+       ?<select aria-label="HL 调参模式" className="button" value={hlAdaptive?'adaptive':'evolved'} disabled={busy} onChange={e=>setHlAdaptive(e.target.value==='adaptive')}>
+         <option value="adaptive">在线自适应 (5 组优选)</option>
+         <option value="evolved">HL 演化极速 (&lt;0.1s)</option>
+        </select>
+       :<select aria-label="车宽" className="button" value={width} disabled={busy} onChange={e=>setWidth(Number(e.target.value) as 6|8)}>
+         <option value={8}>8 格宽体</option>
+         <option value={6}>6 格紧凑</option>
+        </select>}
       <button type="button" className="button" disabled={busy} title="切换随机种子以变化细节" onClick={()=>setSeed(Math.floor(Math.random()*900)+100)}>
        <RefreshCw size={14}/>#{seed}
       </button>
      </div>
     </div>
-    <div className="cm-presets">
-     {presets.map(p=><button key={p.id} type="button" className={'button'+(preset===p.id?' is-active':'')} disabled={busy}
-      onClick={()=>{setPreset(p.id);setWidth(p.width);setPrompt(p.prompt)}}>{p.label}</button>)}
-    </div>
+
+    {isHL
+     ?<div className="cm-presets">
+       {GOLDEN_SPECS.map(s=><button key={s.id} type="button" className={'button'+(hlSceneId===s.id?' is-active':'')} disabled={busy}
+        title={s.description}
+        onClick={()=>{setHlSceneId(s.id);setPrompt(s.name)}}>{s.name}</button>)}
+      </div>
+     :<div className="cm-presets">
+       {presets.map(p=><button key={p.id} type="button" className={'button'+(preset===p.id?' is-active':'')} disabled={busy}
+        onClick={()=>{setPreset(p.id);setWidth(p.width);setPrompt(p.prompt)}}>{p.label}</button>)}
+      </div>}
 
     <label className="cm-field">
      <span>设计对话描述</span>
-     <textarea rows={3} value={prompt} disabled={busy} maxLength={1200} placeholder="描述车型、颜色、车宽、是否敞篷或尾翼…" onChange={e=>setPrompt(e.target.value)}/>
+     <textarea rows={3} value={prompt} disabled={busy} maxLength={1200}
+      placeholder={isHL?'例如：蓝色拱桥、红色小黄鸭、白色星际战机、金色金字塔…':'描述车型、颜色、车宽、是否敞篷或尾翼…'}
+      onChange={e=>setPrompt(e.target.value)}/>
     </label>
 
     <div className="cm-img-row">
