@@ -30,7 +30,7 @@ export default function SpruePreview({board}:{board:SprueBoard}){
     renderer.domElement.setAttribute('aria-label','流道板三维预览');
     container.appendChild(renderer.domElement);
     const controls=new OrbitControls(camera,renderer.domElement);
-    controls.maxPolarAngle=Math.PI/2;
+    controls.maxPolarAngle=Math.PI;
     const render=()=>renderer.render(scene,camera);
     controls.addEventListener('change',render);
     function resize(){

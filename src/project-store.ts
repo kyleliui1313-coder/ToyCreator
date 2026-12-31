@@ -79,22 +79,23 @@ export async function updateDraftDetails(record:ProjectRecord,thumbnail?:string)
   return operation;
 }
 
-export function persistProject(doc:AssemblyDocument,manual=false,thumbnail?:string|Promise<string|undefined>){
+export async function persistProject(doc:AssemblyDocument,manual=false,thumbnail?:string|Promise<string|undefined>){
   const unvalidated=structuredClone(doc);
-  const operation=writing.then(async()=>{
-    const [{document:snapshot,issues},image]=await Promise.all([validateForSave(unvalidated),thumbnail]);
-    return changeProjectRecord<ProjectRecord>(snapshot.id,previous=>{
-      if(previous?.deletedAt)throw Error('项目已删除，请先恢复');
-      const now=Math.max(Date.now(),(previous?.updatedAt??0)+1),validation={checkedAt:now,issues};
-      const record:ProjectRecord={
-        ...previous,validation,kind:'assembly-project',id:snapshot.id,createdAt:previous?.createdAt??now,
-        updatedAt:now,draft:snapshot,
-        ...(manual?{saved:structuredClone(snapshot),savedAt:now,savedValidation:validation}:{}),
-        ...(image?{thumbnail:image}:{}),
-      };
-      return {result:record,record};
-    });
-  });
+  const [{document:snapshot,issues},image]=await Promise.all([
+    validateForSave(unvalidated),
+    Promise.resolve(thumbnail).catch(()=>undefined),
+  ]);
+  const operation=writing.then(()=>changeProjectRecord<ProjectRecord>(snapshot.id,previous=>{
+    if(previous?.deletedAt)throw Error('项目已删除，请先恢复');
+    const now=Math.max(Date.now(),(previous?.updatedAt??0)+1),validation={checkedAt:now,issues};
+    const record:ProjectRecord={
+      ...previous,validation,kind:'assembly-project',id:snapshot.id,createdAt:previous?.createdAt??now,
+      updatedAt:now,draft:snapshot,
+      ...(manual?{saved:structuredClone(snapshot),savedAt:now,savedValidation:validation}:{}),
+      ...(image?{thumbnail:image}:{}),
+    };
+    return {result:record,record};
+  }));
   writing=operation.catch(()=>undefined);
   return operation;
 }

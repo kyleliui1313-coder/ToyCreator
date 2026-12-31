@@ -92,7 +92,7 @@ export class PartOutlines {
     const spread = Math.max(0, 2-renderer.getPixelRatio())*.25
     this.ink.uniforms.offset.value.set(spread/x,spread/y)
     for (const {source,proxy} of this.copies) {
-      let visible = source.layers.test(camera.layers)
+      let visible = source.layers.test(camera.layers) || source.layers.isEnabled(1)
       for (let node: Object3D|null = source; node && visible; node = node.parent) visible = node.visible
       proxy.visible = visible
     }

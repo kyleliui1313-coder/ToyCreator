@@ -38,6 +38,7 @@ export function runOfflineCreator1(
     const cleanup = () => {
       w.removeEventListener('message', onMsg);
       w.removeEventListener('error', onErr);
+      w.removeEventListener('messageerror', onMsgErr);
       options?.signal?.removeEventListener('abort', onAbort);
     };
     const onAbort = () => {
@@ -50,6 +51,12 @@ export function runOfflineCreator1(
       worker?.terminate();
       worker = null;
       reject(Error(ev.message || '离线推理引擎异常'));
+    };
+    const onMsgErr = () => {
+      cleanup();
+      worker?.terminate();
+      worker = null;
+      reject(Error('离线推理结果解析失败'));
     };
     const onMsg = (ev: MessageEvent<WorkerOut>) => {
       const data = ev.data;
@@ -72,6 +79,12 @@ export function runOfflineCreator1(
     options?.signal?.addEventListener('abort', onAbort, {once: true});
     w.addEventListener('message', onMsg);
     w.addEventListener('error', onErr);
-    w.postMessage({type: 'generate', id, baseUrl, req, catalog});
+    w.addEventListener('messageerror', onMsgErr);
+    try {
+      w.postMessage({type: 'generate', id, baseUrl, req, catalog});
+    } catch (err) {
+      cleanup();
+      reject(err instanceof Error ? err : Error('无法启动离线推理任务'));
+    }
   });
 }

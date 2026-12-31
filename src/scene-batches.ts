@@ -21,8 +21,8 @@ export function batchCopies(scene:Scene,nodes:Map<string,Group>){
    const first=list[0];
    const batch=new InstancedMesh(first.geometry,first.material,list.length);
    batch.castShadow=first.castShadow;batch.receiveShadow=first.receiveShadow;
-   list.forEach((m,i)=>{batch.setMatrixAt(i,m.matrixWorld);m.layers.disable(0);hidden.push(m)});
+   list.forEach((m,i)=>{batch.setMatrixAt(i,m.matrixWorld);m.layers.disable(0);m.layers.enable(1);hidden.push(m)});
    scene.add(batch);batches.push(batch);
  }
- return ()=>{for(const m of hidden)m.layers.enable(0);for(const b of batches){b.removeFromParent();b.dispose()}};
+ return ()=>{for(const m of hidden){m.layers.enable(0);m.layers.disable(1)}for(const b of batches){b.removeFromParent();b.dispose()}};
 }

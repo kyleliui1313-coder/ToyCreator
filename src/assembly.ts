@@ -29,15 +29,94 @@ export function quaternion(rotation:Vec3){return new Quaternion().setFromEuler(n
 export function portWorld(port:ConnectionPort,instance:PartInstance){const q=quaternion(instance.rotation);return{position:new Vector3(...port.position).applyQuaternion(q).add(new Vector3(...instance.position)),normal:new Vector3(...port.normal).applyQuaternion(q),up:new Vector3(...(port.up??(Math.abs(port.normal[1])>.9?[0,0,1]:[0,1,0]) as Vec3)).applyQuaternion(q)}}
 export function compatible(a:ConnectionPort,b:ConnectionPort){if((a.maxSocketDepth!==undefined&&(b.depth??8)>a.maxSocketDepth+.02)||(b.maxSocketDepth!==undefined&&(a.depth??8)>b.maxSocketDepth+.02))return false;if(a.family||b.family){if(a.family!==b.family)return false;return (a.kind==='bar'&&['clip','bar-hole'].includes(b.kind))||(b.kind==='bar'&&['clip','bar-hole'].includes(a.kind))||(a.kind==='ball'&&b.kind==='ball-socket')||(b.kind==='ball'&&a.kind==='ball-socket')||(a.kind==='hinge-plug'&&b.kind==='hinge-socket')||(b.kind==='hinge-plug'&&a.kind==='hinge-socket')||(a.kind==='profile-plug'&&b.kind==='profile-socket')||(b.kind==='profile-plug'&&a.kind==='profile-socket')||(a.kind==='rim'&&b.kind==='tire')||(b.kind==='rim'&&a.kind==='tire')||(a.kind==='engine-piston'&&b.kind==='engine-cylinder')||(b.kind==='engine-piston'&&a.kind==='engine-cylinder')||(a.kind==='engine-ball'&&b.kind==='engine-socket')||(b.kind==='engine-ball'&&a.kind==='engine-socket')||(a.kind==='chain-pin'&&b.kind==='chain-clip')||(b.kind==='chain-pin'&&a.kind==='chain-clip')}return (a.kind==='pin'&&b.kind==='pin-hole')||(b.kind==='pin'&&a.kind==='pin-hole')||(a.kind==='axle'&&(b.kind==='axle-hole'||b.kind==='pin-hole'))||(b.kind==='axle'&&(a.kind==='axle-hole'||a.kind==='pin-hole'))||(a.kind==='stud'&&b.kind==='stud-hole')||(b.kind==='stud'&&a.kind==='stud-hole')}
 // Match the entry face to the male zone's shoulder, including thin sockets.
+// The rear of these F1-R sockets is enclosed by bodywork. Both face IDs
+// remain readable for saved documents and for inspection of the geometry.
+const enclosedPinFace:Record<string,string>={
+ 'ap1-f1-sidepod-l':'-b','ap1-f1-sidepod-r':'-a',
+ 'ap1-f1-bargeboard-l':'-b','ap1-f1-bargeboard-r':'-a','ap1-f1-rear-wing':'-a',
+};
+// Adjacent coaxial bores can share an internal face. Keep those endpoints
+// for saved documents but do not offer the seam as a pin insertion face.
+export function pinApproach(hole:ConnectionPort,ports:readonly ConnectionPort[],partId:string):'open'|'buried'|'recessed'{
+ if(hole.kind!=='pin-hole')return 'open';
+ const closed=enclosedPinFace[partId.replace(/^mirror-x:/,'')];
+ if(closed&&hole.id.endsWith(closed))return 'buried';
+ let recessed=false;
+ for(const other of ports){
+  if(other.kind!=='pin-hole'||other===hole)continue;
+  const gap=(hole.depth??8)/2+(other.depth??8)/2;
+  if(!hole.normal.every((n,i)=>Math.abs(n+other.normal[i])<.001))continue;
+  const facesAt=(distance:number)=>hole.normal.every((n,i)=>
+   Math.abs(hole.position[i]+n*distance-other.position[i])<.02);
+  if(facesAt(gap))return 'buried';
+  // With a second wall one stud away, seat the collar here so the
+  // opposite end of a 2L pin stops before reaching the second wall.
+  if(hole.depth===4&&other.depth===4&&facesAt(gap+8))recessed=true;
+ }
+ return recessed?'recessed':'open';
+}
+export function pinFitPenalty(a:ConnectionPort,b:ConnectionPort,side:ReturnType<typeof pinApproach>){
+ const pin=a.kind==='pin'?a:b,hole=pin===a?b:a;
+ if(pin.kind!=='pin'||hole.kind!=='pin-hole')return 0;
+ if(side==='buried')return Infinity;
+ if((hole.depth??8)>4.02)return 0;
+ if((pin.depth??8)>4.02)return 2;
+ return side==='recessed'&&Math.abs(pin.position[0])>2.02?1:0;
+}
+export function preferredSource(sources:readonly ConnectionPort[],target:ConnectionPort,siblings:readonly ConnectionPort[],sourceId:string,targetId:string){
+ const side=pinApproach(target,siblings,targetId);
+ let best:ConnectionPort|undefined,score=Infinity;
+ for(const source of sources){
+  if(!compatible(source,target))continue;
+  const penalty=pinFitPenalty(source,target,source.kind==='pin-hole'?pinApproach(source,sources,sourceId):side);
+  if(!penalty)return source;
+  if(penalty<score){best=source;score=penalty}
+ }
+ return best;
+}
+// A shaft port represents a whole segment. A blind socket must stop the
+// physical tip at the bottom, not insert a full segment through the wall.
+export function blindSlide(source:ConnectionPort,target:ConnectionPort,sourceId:string,targetId:string){
+ const moving=source.kind==='axle',shaft=moving?source:target,socket=moving?target:source;
+ if(shaft.kind!=='axle'||socket.kind!=='axle-hole'||!socket.blind)return;
+ const length=shaftLength(moving?sourceId:targetId);
+ if(!length)return;
+ const depth=socket.depth??8,segment=shaft.depth??8;
+ const tip=shaft.position[0]*shaft.normal[0]+segment/2;
+ if(Math.abs(tip-length/2)>.02||depth>=segment)return;
+ return segment-depth;
+}
+export function solveSnap(source:ConnectionPort,target:ConnectionPort,instance:PartInstance,sourceId:string,rotation?:Vec3){
+ const pose=rotation?solveMatePreservingRotation(source,target,instance,rotation):solveMate(source,target,instance);
+ const slide=blindSlide(source,target,sourceId,instance.partId);
+ if(slide!==undefined){
+  pose.position=new Vector3(...pose.position).addScaledVector(portWorld(target,instance).normal,slide).toArray();
+ }
+ return pose;
+}
 export function matingAnchor(port:ConnectionPort){const sign=port.kind==='pin-hole'||port.kind==='axle-hole'?1:port.kind==='pin'||port.kind==='axle'?-1:0;return new Vector3(...port.position).addScaledVector(new Vector3(...port.normal),sign*(port.depth??8)/2)}
 export function matingWorld(port:ConnectionPort,instance:PartInstance){return matingAnchor(port).applyQuaternion(quaternion(instance.rotation)).add(new Vector3(...instance.position))}
 export function occupied(instanceId:string,port:ConnectionPort,instances:PartInstance[],connections:Mate[]){
-  const instance=instances.find(i=>i.id===instanceId),candidate={instanceId,group:port.group,range:shaftEngagement(instance?.partId??'',port)};
+  const instance=instances.find(i=>i.id===instanceId),candidate:Occupancy={instanceId,group:port.group,bar:barSegment(port),range:shaftEngagement(instance?.partId??'',port)};
   return connections.some(m=>mateOccupancy(m,instances).some(o=>occupancyOverlaps(o,candidate)));
 }
-export type Occupancy={instanceId:string;group:string;range?:[number,number]};
-export function occupancyOverlaps(a:Occupancy,b:Occupancy){return a.instanceId===b.instanceId&&(a.range&&b.range?Math.min(a.range[1],b.range[1])-Math.max(a.range[0],b.range[0])>.02:a.group===b.group)}
-export function mateOccupancy(m:Mate,instances:PartInstance[]):Occupancy[]{return[m.a,m.b].map((ep,index)=>{const i=instances.find(i=>i.id===ep.instanceId),p=portsForPart(i?.partId??'').find(p=>p.id===ep.portId),other=index===0?m.b:m.a,oi=instances.find(i=>i.id===other.instanceId),op=portsForPart(oi?.partId??'').find(p=>p.id===other.portId);return{instanceId:ep.instanceId,group:p?.group??ep.portId,range:p?shaftEngagement(i?.partId??'',p,op?.depth??8,m.slide??0):undefined}})}
+export type Occupancy={instanceId:string;group:string;range?:[number,number];bar?:ConnectionPort};
+function barSegment(p?:ConnectionPort){
+  return p?.kind==='bar'&&p.family==='bar-3.2'?p:undefined;
+}
+export function occupancyOverlaps(a:Occupancy,b:Occupancy){
+  if(a.instanceId!==b.instanceId)return false;
+  if(a.range&&b.range)return Math.min(a.range[1],b.range[1])-Math.max(a.range[0],b.range[0])>.02;
+  if(a.group===b.group)return true;
+  if(!a.bar||!b.bar)return false;
+  const axis=new Vector3(...a.bar.normal);
+  if(Math.abs(axis.dot(new Vector3(...b.bar.normal)))<.999)return false;
+  const d=new Vector3(...b.bar.position).sub(new Vector3(...a.bar.position));
+  const along=d.dot(axis);
+  return d.addScaledVector(axis,-along).lengthSq()<.02**2&&
+    Math.abs(along)<((a.bar.depth??3.2)+(b.bar.depth??3.2))/2-.02;
+}
+export function mateOccupancy(m:Mate,instances:PartInstance[]):Occupancy[]{return[m.a,m.b].map((ep,index)=>{const i=instances.find(i=>i.id===ep.instanceId),p=portsForPart(i?.partId??'').find(p=>p.id===ep.portId),other=index===0?m.b:m.a,oi=instances.find(i=>i.id===other.instanceId),op=portsForPart(oi?.partId??'').find(p=>p.id===other.portId);return{instanceId:ep.instanceId,group:p?.group??ep.portId,bar:barSegment(p),range:p?shaftEngagement(i?.partId??'',p,op?.depth??8,m.slide??0):undefined}})}
 export function freePorts(instance:PartInstance,instances:PartInstance[],connections:Mate[]){return portsForPart(instance.partId).filter(p=>!occupied(instance.id,p,instances,connections))}
 export function compatibleParts(selected:PartInstance|undefined,instances:PartInstance[],connections:Mate[],catalog:Part[],portId?:string){
   if(!selected)return catalog;

@@ -4,9 +4,9 @@ import {assetKey} from './content-key';
 import * as THREE from 'three';
 import {GLTFExporter} from 'three/addons/exporters/GLTFExporter.js';
 import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
-import {WorkshopEngine,tint} from './engine';
+import {WorkshopEngine,isObjectVisible,tint} from './engine';
 import {portsForPart} from './connection-catalog';
-import {compatible,connectionCode,freePorts,matingWorld,portWorld,quaternion,solveMate,solveMatePreservingRotation,type AssemblyDocument,type PartInstance,type Mate,type Vec3} from './assembly';
+import {preferredSource,connectionCode,freePorts,matingWorld,portWorld,quaternion,solveSnap,blindSlide,type AssemblyDocument,type PartInstance,type Mate,type Vec3} from './assembly';
 import {isMeshTintable,type Part} from './types';
 import type {ValidationIssue} from './save-validation';
 import {problemLocations} from './problem-markers';
@@ -55,7 +55,14 @@ export class AssemblyEngine extends WorkshopEngine{
     this.renderer.domElement.addEventListener('pointerup',this.markerClick);
     this.renderer.domElement.addEventListener('dblclick',this.editGroupDoubleClick);
     this.renderer.domElement.addEventListener('pointerdown',this.moveStart,true);this.renderer.domElement.addEventListener('pointermove',this.movePointer,true);this.renderer.domElement.addEventListener('pointerup',this.moveEnd,true);this.renderer.domElement.addEventListener('pointercancel',this.moveCancel,true);this.renderer.domElement.addEventListener('lostpointercapture',this.moveCancel,true);window.addEventListener('keydown',this.cancelMoveKey);
-    this.scene.onBeforeRender=()=>{this.selectionOutlines.children.forEach(o=>{if(o instanceof THREE.BoxHelper)o.update()});const wave=.45+.2*Math.sin(performance.now()/300),alertPulse=.18+.82*(Math.sin(performance.now()/160)+1)/2;this.problemMarkers.traverse(o=>{if(o instanceof THREE.Sprite){o.material.opacity=alertPulse;o.scale.setScalar(12+alertPulse*9)}else if(o instanceof THREE.LineSegments)(o.material as THREE.LineBasicMaterial).opacity=.15+.7*alertPulse});this.markers.traverse(o=>{if(o instanceof THREE.Sprite)o.material.opacity=wave});this.inspection.traverse(o=>{if(o instanceof THREE.Sprite){const depth=-o.position.clone().applyMatrix4(this.camera.matrixWorldInverse).z;o.visible=depth>0;const unit=2*Math.max(depth,.1)*Math.tan(THREE.MathUtils.degToRad(this.camera.fov)/2)/Math.max(1,this.renderer.domElement.clientHeight);o.scale.set((o.userData.labelWidth??80)*unit,24*unit,1)}})};
+    const scratchPos=new THREE.Vector3();
+    this.scene.onBeforeRender=()=>{
+      if(this.selectionOutlines.children.length)this.selectionOutlines.children.forEach(o=>{if(o instanceof THREE.BoxHelper)o.update()});
+      const now=performance.now();
+      if(this.problemMarkers.children.length){const alertPulse=.18+.82*(Math.sin(now/160)+1)/2;this.problemMarkers.traverse(o=>{if(o instanceof THREE.Sprite){o.material.opacity=alertPulse;o.scale.setScalar(12+alertPulse*9)}else if(o instanceof THREE.LineSegments)(o.material as THREE.LineBasicMaterial).opacity=.15+.7*alertPulse})}
+      if(this.markers.children.length){const wave=.45+.2*Math.sin(now/300);this.markers.traverse(o=>{if(o instanceof THREE.Sprite)o.material.opacity=wave})}
+      if(this.inspection.children.length){const scaleFactor=2*Math.tan(THREE.MathUtils.degToRad(this.camera.fov)/2)/Math.max(1,this.renderer.domElement.clientHeight);this.inspection.traverse(o=>{if(o instanceof THREE.Sprite){const depth=-scratchPos.copy(o.position).applyMatrix4(this.camera.matrixWorldInverse).z;o.visible=depth>0;const unit=Math.max(depth,.1)*scaleFactor;o.scale.set((o.userData.labelWidth??80)*unit,24*unit,1)}})}
+    };
   }
   setMoveOptions(grid:boolean,size:number,snap:boolean){this.useGrid=grid;this.moveGrid=size;this.moveSnap=snap}
   startDrivetrain(rotors:DriveRotor[]){
@@ -107,6 +114,12 @@ export class AssemblyEngine extends WorkshopEngine{
     this.beforeFrame(performance.now());
     return thumbnail;
   }
+  protected isDriving(){return !!this.drivePlayback}
+  protected allowBatching(){return true}
+  protected refreshBatches(){
+    this.clearBatches?.();this.clearBatches=undefined;
+    if(this.allowBatching()&&(this.presentation==='view'||this.presentation==='preview'||this.presentation==='explode'))this.clearBatches=batchCopies(this.scene,this.nodes);
+  }
   private clearBatches?:()=>void;
   regionPicking=false;
   selectRegion(ids:string[]){
@@ -124,7 +137,7 @@ export class AssemblyEngine extends WorkshopEngine{
     if(canvas.hasPointerCapture(box.id))canvas.releasePointerCapture(box.id);
     if(!e)return;
     if(this.presentation==='view'&&Math.hypot(box.x-e.clientX,box.y-e.clientY)<=4){
-      const hit=this.pointerRay(e).intersectObject(this.root,true).find(h=>h.object instanceof THREE.Mesh);
+      const hit=this.pointerRay(e).intersectObject(this.root,true).find(h=>h.object instanceof THREE.Mesh&&isObjectVisible(h.object));
       let node=hit?.object;
       while(node?.parent&&node.parent!==this.root)node=node.parent;
       if(node?.visible&&node.userData.instanceId)this.selectInstance(node.userData.instanceId,null,true);
@@ -165,10 +178,10 @@ export class AssemblyEngine extends WorkshopEngine{
   private placementBusy=false;
   setPlacementBusy(busy:boolean){this.placementBusy=busy}
   override setTool(tool:string){this.editTool=tool;super.setTool(tool)}
-  private pointerRay(e:PointerEvent){const r=this.renderer.domElement.getBoundingClientRect(),ray=new THREE.Raycaster();ray.setFromCamera(new THREE.Vector2((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1),this.camera);return ray}
+  private pointerRay(e:PointerEvent){const r=this.renderer.domElement.getBoundingClientRect(),ray=new THREE.Raycaster();ray.layers.enable(1);ray.setFromCamera(new THREE.Vector2((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1),this.camera);return ray}
   private moveStart=(e:PointerEvent)=>{
     const region=this.selectionEnabled&&this.presentation==='view'&&(this.regionPicking||e.shiftKey);
-    if(this.placementBusy||e.button!==0||this.marquee||(!region&&(this.presentation!=='build'||this.editTool==='rotate')))return;
+    if(this.placementBusy||e.button!==0||this.marquee||this.moving||(!region&&(this.presentation!=='build'||this.editTool==='rotate')))return;
     if(region||e.shiftKey){
       e.preventDefault();e.stopImmediatePropagation();
       const rect=document.createElement('div');rect.className='select-rect';document.body.append(rect);
@@ -221,13 +234,13 @@ export class AssemblyEngine extends WorkshopEngine{
     const nearest=candidates[this.choice%candidates.length]??null;
     this.previewDirection(nearest);
 
-    if(nearest){const solved=solveMatePreservingRotation(nearest.source,nearest.port,nearest.instance,state.instance.rotation);state.position=solved.position;state.rotation=solved.rotation;state.target=nearest }else{state.position=proposed.position;state.rotation=state.instance.rotation;state.target=null}
+    if(nearest){const solved=solveSnap(nearest.source,nearest.port,nearest.instance,state.instance.partId,state.instance.rotation);state.position=solved.position;state.rotation=solved.rotation;state.target=nearest }else{state.position=proposed.position;state.rotation=state.instance.rotation;state.target=null}
     const label=state.target?.port.label??null;
     this.onHoverTarget(nearest&&candidates.length>1?label+' · '+nearest.source.label+' · Tab 切换 '+(this.choice%candidates.length+1)+'/'+candidates.length:label);
     for(const pose of rigidInstances(state.members,state.instance,{...state.instance,position:state.position,rotation:state.rotation})){const node=this.nodes.get(pose.id);if(node){node.position.fromArray(pose.position);node.quaternion.copy(quaternion(pose.rotation));node.updateMatrixWorld(true)}}
   };
   private moveEnd=(e:PointerEvent)=>{if(this.marquee?.id===e.pointerId){e.stopImmediatePropagation();this.finishBox(e);return}if(this.selectionClickPointer===e.pointerId){this.selectionClickPointer=null;e.preventDefault();e.stopImmediatePropagation();return}const state=this.moving;if(!state||e.pointerId!==state.pointer)return;e.preventDefault();e.stopImmediatePropagation();const hadPendingMove=!!this.pendingPointer;this.clearPendingMove();if(state.changed||hadPendingMove)this.updateMove(e);this.moving=null;this.lastPointer=undefined;this.previewDirection(null);this.controls.enabled=true;if(this.renderer.domElement.hasPointerCapture(e.pointerId))this.renderer.domElement.releasePointerCapture(e.pointerId);this.renderer.domElement.style.cursor='default';this.onHoverTarget(null);
-    if(state.changed){const connection:Mate|undefined=state.target?{id:crypto.randomUUID(),a:{instanceId:state.target.instance.id,portId:state.target.port.id},b:{instanceId:state.instance.id,portId:state.target.source.id}}:undefined;this.onMove({...state.instance,position:state.position,rotation:state.rotation},connection,state.members.map(i=>i.id))}else this.updateMarkers();
+    if(state.changed){const connection:Mate|undefined=state.target?{id:crypto.randomUUID(),slide:blindSlide(state.target.source,state.target.port,state.instance.partId,state.target.instance.partId),a:{instanceId:state.target.instance.id,portId:state.target.port.id},b:{instanceId:state.instance.id,portId:state.target.source.id}}:undefined;this.onMove({...state.instance,position:state.position,rotation:state.rotation},connection,state.members.map(i=>i.id))}else this.updateMarkers();
   };
   private moveCancel=(e:PointerEvent)=>{if(this.marquee?.id===e.pointerId)this.finishBox();if(this.moving?.pointer===e.pointerId){e.stopImmediatePropagation();this.cancelMove()}};
   private cancelMoveKey=(e:KeyboardEvent)=>{if(e.key==='Tab'&&this.moving?.target&&this.lastPointer){e.preventDefault();this.choice++;this.updateMove(this.lastPointer)}
@@ -262,7 +275,7 @@ export class AssemblyEngine extends WorkshopEngine{
     this.stopDrivetrain();this.cancelMove();const revision=++this.pending;this.catalog=catalog;this.connections=document.connections;this.instances=document.instances;this.groups=document.groups??[];this.selectedIds=this.selectedIds.filter(id=>this.instances.some(i=>i.id===id));
     for(const [id,node]of this.nodes)if(!document.instances.some(i=>i.id===id)){node.removeFromParent();this.disposeMaterials(node);this.nodes.delete(id)}
     const byId=new Map(catalog.map(p=>[p.id,p]));
-    await Promise.all(document.instances.map(async instance=>{
+    try{await Promise.all(document.instances.map(async instance=>{
       let node=this.nodes.get(instance.id);
       const source=byId.get(instance.partId);
       if(node&&(!source||node.userData.source!==assetKey(source)||node.userData.partId!==instance.partId||node.userData.bodyScaleKey!==bodyScaleKey(instance.bodyScale))){node.removeFromParent();this.disposeMaterials(node);this.nodes.delete(instance.id);node=undefined}
@@ -273,7 +286,7 @@ export class AssemblyEngine extends WorkshopEngine{
       if(!part?.referenceModel&&node.userData.appliedColor!==instance.color){
         tint(node,instance.color,isMeshTintable(part));node.userData.appliedColor=instance.color;
       }
-    }));
+    }))}catch(e){if(revision===this.pending)this.pending++;throw e}
     if(revision!==this.pending)return false;
     this.updateFinishLighting(document);
     this.root.updateMatrixWorld(true);
@@ -284,7 +297,7 @@ export class AssemblyEngine extends WorkshopEngine{
   private clearProblemMarkers(){this.problemMarkers.traverse(o=>{if(o instanceof THREE.Sprite)o.material.dispose();else if(o instanceof THREE.LineSegments){o.geometry.dispose();for(const m of Array.isArray(o.material)?o.material:[o.material])m.dispose()}});this.problemMarkers.clear()}
   private updateProblemMarkers(){this.clearProblemMarkers();const outlined=new Set<string>();for(const issue of this.problemIssues){const points=problemLocations({instances:this.instances,connections:this.connections},issue,id=>this.instanceCenter(id)).map(p=>new THREE.Vector3(...p));for(const id of issue.instanceIds){const node=this.nodes.get(id);if(!node)continue;node.updateWorldMatrix(true,true);const box=new THREE.Box3().setFromObject(node);if(box.isEmpty())continue;if(!outlined.has(id)){outlined.add(id);const outline=new THREE.Box3Helper(box,0xff243e),material=outline.material as THREE.LineBasicMaterial;material.depthTest=false;material.transparent=true;outline.renderOrder=1200;this.problemMarkers.add(outline)}}for(const point of points){const glow=new THREE.Sprite(new THREE.SpriteMaterial({map:this.problemTexture,color:0xff102b,depthTest:false,depthWrite:false,transparent:true,opacity:.8,toneMapped:false}));glow.position.copy(point);glow.scale.setScalar(15);glow.renderOrder=1250;this.problemMarkers.add(glow)}}}
   setGroupEditing(id:string|null){this.editingGroupId=id;this.selectInstance(this.selectedId)}
-  private editGroupDoubleClick=(e:MouseEvent)=>{if(this.presentation!=='build'||this.placementBusy)return;const r=this.renderer.domElement.getBoundingClientRect(),ray=new THREE.Raycaster();ray.setFromCamera(new THREE.Vector2((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1),this.camera);const hit=ray.intersectObject(this.root,true).find(h=>h.object instanceof THREE.Mesh);if(!hit)return;let node:THREE.Object3D=hit.object;while(node.parent&&node.parent!==this.root)node=node.parent;const group=this.groups.find(g=>g.memberIds.includes(node.userData.instanceId));if(group)this.onEditGroup(group.id)};
+  private editGroupDoubleClick=(e:MouseEvent)=>{if(this.presentation!=='build'||this.placementBusy)return;const r=this.renderer.domElement.getBoundingClientRect(),ray=new THREE.Raycaster();ray.layers.enable(1);ray.setFromCamera(new THREE.Vector2((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1),this.camera);const hit=ray.intersectObject(this.root,true).find(h=>h.object instanceof THREE.Mesh&&isObjectVisible(h.object));if(!hit)return;let node:THREE.Object3D=hit.object;while(node.parent&&node.parent!==this.root)node=node.parent;const group=this.groups.find(g=>g.memberIds.includes(node.userData.instanceId));if(group)this.onEditGroup(group.id)};
   private updateSelectionOutlines(){this.selectionOutlines.children.forEach(o=>{if(o instanceof THREE.BoxHelper)o.dispose()});this.selectionOutlines.clear();if(this.presentation==='view')return;for(const id of this.selectedIds){if(id===this.selectedId)continue;const node=this.nodes.get(id);if(!node?.visible)continue;const helper=new THREE.BoxHelper(node,0xff7919);helper.material.depthTest=false;helper.renderOrder=1100;this.selectionOutlines.add(helper)}}
   selectInstance(id:string|null,portId:string|null=null,additive=false,preserve=false){
     const expanded=id?groupMembers({groups:this.groups},id,this.editingGroupId):[];
@@ -311,10 +324,10 @@ export class AssemblyEngine extends WorkshopEngine{
   freeSelectedPorts(){const selected=this.instances.find(i=>i.id===this.selectedId);return selected?freePorts(selected,this.instances,this.connections):[]}
   private nearest(part:Part,x:number,y:number):Target|null{
     const selected=this.instances.find(i=>i.id===this.selectedId);if(!selected)return null;
-    const rect=this.renderer.domElement.getBoundingClientRect(),sources=portsForPart(part.id);let best:Target|null=null,bestDistance=75;
+    const rect=this.renderer.domElement.getBoundingClientRect(),sources=portsForPart(part.id),siblings=portsForPart(selected.partId);let best:Target|null=null,bestDistance=75;
     for(const port of freePorts(selected,this.instances,this.connections)){
       if(this.activePortId&&port.id!==this.activePortId)continue;
-      const source=sources.find(p=>compatible(p,port));if(!source)continue;
+      const source=preferredSource(sources,port,siblings,part.id,selected.partId);if(!source)continue;
       const world=portWorld(port,selected),projected=world.position.clone().addScaledVector(world.normal,port.displayOffset??0).project(this.camera);
       if(projected.z<-1||projected.z>1)continue;
       const px=(projected.x+1)/2*rect.width+rect.left,py=(1-projected.y)/2*rect.height+rect.top,distance=Math.hypot(px-x,py-y);
@@ -330,20 +343,21 @@ export class AssemblyEngine extends WorkshopEngine{
   previewDrop(part:Part,x:number,y:number,gridSize:number,snap:boolean){
     if(this.presentation!=='build'||!this.ghost||this.ghostPart!==part.id)return;
     const target=snap?this.nearest(part,x,y):null;this.dropTarget=target;this.previewDirection(target);
-    if(target){const placement=solveMate(target.source,target.port,target.instance);this.ghost.position.fromArray(placement.position);this.ghost.quaternion.copy(quaternion(placement.rotation));this.onHoverTarget(target.port.label)}
+    if(target){const placement=solveSnap(target.source,target.port,target.instance,part.id);this.ghost.position.fromArray(placement.position);this.ghost.quaternion.copy(quaternion(placement.rotation));this.onHoverTarget(target.port.label)}
     else{this.ghost.quaternion.identity();this.ghost.position.set(0,0,0);this.ghost.updateMatrixWorld(true);const box=new THREE.Box3().setFromObject(this.ghost),position=this.groundPosition(x,y,gridSize);position.y=-box.min.y+.05;this.ghost.position.copy(position);this.onHoverTarget(null)}
     this.ghost.visible=true;
   }
   async place(part:Part,x:number,y:number,gridSize:number,snap:boolean,explicitPort?:string){
     if(this.presentation!=='build')throw Error('请先切回搭建模式');
     let target=snap?this.nearest(part,x,y):null;
-    if(explicitPort){const instance=this.instances.find(i=>i.id===this.selectedId),port=instance?freePorts(instance,this.instances,this.connections).find(p=>p.id===explicitPort):undefined,source=port?portsForPart(part.id).find(p=>compatible(p,port)):undefined;if(!instance||!port||!source)throw Error('该连接点已占用或不兼容');target={instance,port,source}}
+    if(explicitPort){const instance=this.instances.find(i=>i.id===this.selectedId),port=instance?freePorts(instance,this.instances,this.connections).find(p=>p.id===explicitPort):undefined,source=port&&instance?preferredSource(portsForPart(part.id),port,portsForPart(instance.partId),part.id,instance.partId):undefined;if(!instance||!port||!source)throw Error('该连接点已占用或不兼容');target={instance,port,source}}
     const node=await this.asset(part);const id=crypto.randomUUID();let position:Vec3,rotation:Vec3=[0,0,0];
-    if(target){const current=this.instances.find(i=>i.id===target!.instance.id);if(!current||!freePorts(current,this.instances,this.connections).some(p=>p.group===target!.port.group))throw Error('目标接口已被占用');const solved=solveMate(target.source,target.port,current);position=solved.position;rotation=solved.rotation}
-    else{node.updateMatrixWorld(true);const box=new THREE.Box3().setFromObject(node),point=this.groundPosition(x,y,gridSize);point.y=-box.min.y+.05;position=point.toArray() as Vec3}
-    this.disposeMaterials(node);this.endDrag();
+    try{
+      if(target){const current=this.instances.find(i=>i.id===target!.instance.id);if(!current||!freePorts(current,this.instances,this.connections).some(p=>p.group===target!.port.group))throw Error('目标接口已被占用');const solved=solveSnap(target.source,target.port,current,part.id);position=solved.position;rotation=solved.rotation}
+      else{node.updateMatrixWorld(true);const box=new THREE.Box3().setFromObject(node),point=this.groundPosition(x,y,gridSize);point.y=-box.min.y+.05;position=point.toArray() as Vec3}
+    }finally{this.disposeMaterials(node);this.endDrag()}
     const instance:PartInstance={id,partId:part.id,position,rotation,color:part.color,visible:true};
-    const connection:Mate|undefined=target?{id:crypto.randomUUID(),a:{instanceId:target.instance.id,portId:target.port.id},b:{instanceId:id,portId:target.source.id}}:undefined;
+    const connection:Mate|undefined=target?{id:crypto.randomUUID(),slide:blindSlide(target.source,target.port,part.id,target.instance.partId),a:{instanceId:target.instance.id,portId:target.port.id},b:{instanceId:id,portId:target.source.id}}:undefined;
     return{instance,connection};
   }
   endDrag(){this.previewDirection(null);++this.ghostRevision;this.endGhost();this.onHoverTarget(null)}
@@ -356,7 +370,7 @@ export class AssemblyEngine extends WorkshopEngine{
     const box=new THREE.Box3().setFromObject(this.root),center=box.isEmpty()?new THREE.Vector3():box.getCenter(new THREE.Vector3());
     for(const [index,instance] of this.instances.entries()){const node=this.nodes.get(instance.id);if(!node)continue;if(this.presentation==='explode'){const direction=new THREE.Box3().setFromObject(node).getCenter(new THREE.Vector3()).sub(center);if(direction.length()<.1)direction.set(0,1,0);direction.normalize();direction.add(new THREE.Vector3(Math.sin(index*2.4),Math.cos(index*2.4),Math.sin(index*1.7)).multiplyScalar(.24)).normalize();node.position.addScaledVector(direction,this.explodeDistance)}}
     this.root.updateMatrixWorld(true);
-    if(this.presentation==='preview'||this.presentation==='explode')this.clearBatches=batchCopies(this.scene,this.nodes);
+    this.refreshBatches();
     this.updateInspection();this.updateProblemMarkers();
   }
   setInspection(id:string|null,showAll:boolean,distance:number){this.inspectionId=id;this.showAllConnections=showAll;this.explodeDistance=distance;this.applyPresentation()}
@@ -382,7 +396,7 @@ export class AssemblyEngine extends WorkshopEngine{
     if(!this.instances.length)throw Error('请先在场景中添加零件');
     const root=new THREE.Group();root.name='ToyCreator Assembly';root.scale.setScalar(.001);root.userData={author:'ToyCreator user assembly',units:'metres',connections:this.connections,resources:[...new Set(this.instances.map(i=>i.partId))].map(id=>{const p=this.catalog.find(p=>p.id===id);return{id,source:p?.source,author:p?.author,license:p?.license}})};
     const clone=this.root.clone(true),lines:THREE.Object3D[]=[];
-    if(this.drivePlayback)for(const node of clone.children){
+    if(this.drivePlayback||this.presentation==='explode')for(const node of clone.children){
       const instance=this.instances.find(item=>item.id===node.userData.instanceId);
       if(instance){node.position.fromArray(instance.position);node.quaternion.copy(quaternion(instance.rotation))}
     }

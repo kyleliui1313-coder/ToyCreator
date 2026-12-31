@@ -400,13 +400,15 @@ export function normalizeParametricSpec(raw: ParametricPodSpec): ParametricPodSp
   const wallThickness = Math.round(clamp(Number(raw.wallThickness) || 2.2, 1.4, 5.0) * 10) / 10;
   const clearance = Math.round(clamp(Number(raw.clearance) || 0.35, 0.1, 1.5) * 100) / 100;
   const maxShaftOff = Math.max(0, cavityLength * 0.45);
+  const rawShaft = Number(raw.shaftOffsetX);
   const shaftOffsetX =
     kind === 'engine-servo'
-      ? Math.round(clamp(Number(raw.shaftOffsetX ?? 0), -maxShaftOff, maxShaftOff) * 10) / 10
+      ? Math.round(clamp(Number.isFinite(rawShaft) ? rawShaft : 0, -maxShaftOff, maxShaftOff) * 10) / 10
       : undefined;
+  const rawSpline = Number(raw.splineDiameter);
   const splineDiameter =
     kind === 'servo-horn'
-      ? Math.round(clamp(Number(raw.splineDiameter ?? 4.8), 3.0, 9.0) * 10) / 10
+      ? Math.round(clamp(Number.isFinite(rawSpline) ? rawSpline : 4.8, 3.0, 9.0) * 10) / 10
       : undefined;
   const hornArms: 0 | 1 | 2 | undefined =
     kind === 'servo-horn'

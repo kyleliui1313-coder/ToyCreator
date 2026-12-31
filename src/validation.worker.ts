@@ -8,6 +8,7 @@ self.onmessage=async({data:{doc,keys,catalog,changed,id}}:MessageEvent<Request>)
   try{
     const next=new Map<string,string>();
     doc.customParts.forEach((p,i)=>{
+      if(p.format==='parametric')return;
       p.data??=payloads.get(keys[i]);
       if(!p.data)throw Error('缺少零件资源');
       next.set(keys[i],p.data);

@@ -918,7 +918,7 @@ export function mountTutorialVideoStage(
           sliceStart=performance.now();
         }
       }
-      if(disposed)return;
+      if(disposed){for(const item of rawLoaded)disposeInstanceAsset(item.object);return}
       if(!rawLoaded.length){
         phase='error';
         errorMsg='当前项目没有可演示的零件。';
@@ -929,11 +929,12 @@ export function mountTutorialVideoStage(
       const checked=await orderStepsByCollisionAsync(rawLoaded,doc.connections,{signal:abortController.signal,budgetMs:8,connectPromptly:true,
         onProgress(done,total){if(!disposed)publishState(-1,{done,total})},
       });
-      if(disposed||checked.aborted)return;
+      if(disposed||checked.aborted){for(const item of rawLoaded)disposeInstanceAsset(item.object);return}
       verifiedCount=checked.verifiedCount;
       for(const item of checked.ordered){
         loaded.push(item as LoadedStep);
       }
+      rawLoaded.length=0;
       const sizes=new Map<string,string>();
       for(const [index,item] of loaded.entries()){
         const {color}=item.step.instance;
@@ -1058,6 +1059,7 @@ export function mountTutorialVideoStage(
           ensureAudio();
           if(audioDest)tracks.push(...audioDest.stream.getAudioTracks());
         }
+        const stopStream=()=>{for(const track of videoStream.getTracks())track.stop()};
         const combined=new MediaStream(tracks);
         const chunks:BlobPart[]=[];
         const recorder=new MediaRecorder(combined,format.mime?{mimeType:format.mime,videoBitsPerSecond:settings.resolution==='1080p'?8_000_000:4_500_000}:undefined);
@@ -1069,6 +1071,7 @@ export function mountTutorialVideoStage(
           recording=false;
           activeRecorder=null;
           recordCancel=null;
+          stopStream();
           restorePreview();
           reject(Error('视频录制过程中发生错误'));
         };
@@ -1077,6 +1080,7 @@ export function mountTutorialVideoStage(
           activeRecorder=null;
           recordCancel=null;
           recordProgress=cancelled?0:1;
+          stopStream();
           restorePreview();
           if(cancelled){
             reject(Error('已取消视频导出'));
@@ -1088,6 +1092,7 @@ export function mountTutorialVideoStage(
         recordCancel=()=>{
           cancelled=true;
           if(recorder.state!=='inactive')recorder.stop();
+          else stopStream();
         };
 
         const {total}=timing();
@@ -1116,7 +1121,8 @@ export function mountTutorialVideoStage(
       disposed=true;
       abortController.abort();
       cancelAnimationFrame(rafId);
-      if(activeRecorder&&activeRecorder.state!=='inactive')activeRecorder.stop();
+      if(recordCancel)recordCancel();
+      else if(activeRecorder&&activeRecorder.state!=='inactive')activeRecorder.stop();
       for(const item of loaded)disposeInstanceAsset(item.object);
       lineGeo.dispose();
       lineMat.dispose();

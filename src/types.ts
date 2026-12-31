@@ -49,7 +49,7 @@ export function isMeshTintable(part?: Part | null): boolean {
 }
 
 export type TreeItem = { id: string; name: string; visible: boolean; count: number };
-export type ViewName = 'perspective' | 'front' | 'right' | 'top';
+export type ViewName = 'perspective' | 'front' | 'right' | 'top' | 'bottom';
 export type SavedProject = {
   format: 'toycreator-project';
   version: 1;

@@ -96,9 +96,18 @@ export function normalizeManifest(
     : raw.author && typeof raw.author === 'object' && typeof (raw.author as {name?: unknown}).name === 'string'
       ? String((raw.author as {name: string}).name).trim()
       : undefined;
-  const homepage = typeof raw.homepage === 'string' && raw.homepage.trim()
-    ? raw.homepage.trim()
-    : fallback.homepage;
+  const safeHttpUrl = (value: unknown): string | undefined => {
+    if (typeof value !== 'string') return undefined;
+    const trimmed = value.trim();
+    if (!trimmed) return undefined;
+    try {
+      const url = new URL(trimmed);
+      return url.protocol === 'https:' || url.protocol === 'http:' ? url.href : undefined;
+    } catch {
+      return undefined;
+    }
+  };
+  const homepage = safeHttpUrl(raw.homepage) ?? safeHttpUrl(fallback.homepage);
   const entry = typeof raw.main === 'string' ? raw.main : typeof raw.entry === 'string' ? raw.entry : undefined;
 
   return {

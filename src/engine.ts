@@ -14,7 +14,7 @@ async function makeLoader(){
   const loader=new LDrawLoader();
   loader.setConditionalLineMaterial(LDrawConditionalLineMaterial);
   loader.setPartsLibraryPath('/ldraw/');
-  materialPromise??=fetch('/ldraw/LDConfig.ldr').then(r=>{if(!r.ok)throw Error('颜色库读取失败');return r.text()});
+  materialPromise??=fetch('/ldraw/LDConfig.ldr').then(r=>{if(!r.ok)throw Error('颜色库读取失败');return r.text()}).catch(e=>{materialPromise=null;throw e});
   const text=await materialPromise;
   await loader.preloadMaterials('data:text/plain;charset=utf-8,'+encodeURIComponent(text));
   return loader;
@@ -110,6 +110,10 @@ export function tint(object:THREE.Object3D,color:string,custom=false){
     }
   });
 }
+export function isObjectVisible(object:THREE.Object3D){
+  for(let o:THREE.Object3D|null=object;o;o=o.parent)if(!o.visible)return false;
+  return true;
+}
 function lights(scene:THREE.Scene){
   scene.add(new THREE.HemisphereLight(0xffffff,0xb5bac4,2.5));
   const key=new THREE.DirectionalLight(0xffffff,3.4);key.position.set(-200,400,300);scene.add(key);
@@ -134,11 +138,11 @@ export class WorkshopEngine{
     this.ground.rotation.x=-Math.PI/2;this.ground.position.y=-.3;this.scene.add(this.ground);
     this.grid=new THREE.GridHelper(3000,300,0xb7bdc9,0xcdd2db);this.grid.position.y=-.15;
     (this.grid.material as THREE.Material).transparent=true;(this.grid.material as THREE.Material).opacity=.42;this.scene.add(this.grid);
-    this.controls=new OrbitControls(this.camera,this.renderer.domElement);this.controls.enableDamping=true;this.controls.dampingFactor=.085;this.controls.maxPolarAngle=Math.PI*.49;this.controls.minDistance=3;this.controls.maxDistance=4000;
+    this.controls=new OrbitControls(this.camera,this.renderer.domElement);this.controls.enableDamping=true;this.controls.dampingFactor=.085;this.controls.maxPolarAngle=Math.PI;this.controls.minDistance=3;this.controls.maxDistance=4000;
     this.camera.position.set(400,230,500);this.controls.target.set(0,70,0);
     this.resize=new ResizeObserver(()=>this.size());this.resize.observe(host);this.size();
-    this.renderer.domElement.addEventListener('pointerdown',this.pointerDown);
-    this.renderer.domElement.addEventListener('pointerup',this.pointerUp);
+    this.renderer.domElement.addEventListener('pointerdown',this.pointerDown,{signal:this.events.signal});
+    this.renderer.domElement.addEventListener('pointerup',this.pointerUp,{signal:this.events.signal});
     this.controls.addEventListener('change',this.invalidate);
     for(const event of ['pointerdown','pointermove','pointerup','wheel','dragover'])
       this.renderer.domElement.addEventListener(event,this.wake,{capture:true,passive:true,signal:this.events.signal});
@@ -153,8 +157,9 @@ export class WorkshopEngine{
     if(!this.selectionEnabled)return;
     if(e.button!==0||Math.hypot(e.clientX-this.pointerStart[0],e.clientY-this.pointerStart[1])>4||!this.object)return;
     const rect=this.renderer.domElement.getBoundingClientRect();const ray=new THREE.Raycaster();
+    ray.layers.enable(1);
     ray.setFromCamera(new THREE.Vector2((e.clientX-rect.left)/rect.width*2-1,-(e.clientY-rect.top)/rect.height*2+1),this.camera);
-    const hit=ray.intersectObject(this.object,true).find(h=>h.object instanceof THREE.Mesh);
+    const hit=ray.intersectObject(this.object,true).find(h=>h.object instanceof THREE.Mesh&&isObjectVisible(h.object));
     if(hit){let obj=hit.object;while(obj.parent&&obj.parent!==this.object)obj=obj.parent;this.select(obj.uuid);this.onSelect(obj.uuid)}
   };
   private size(){this.invalidate();const w=this.host.clientWidth,h=this.host.clientHeight;if(!w||!h)return;this.renderer.setSize(w,h);this.camera.aspect=w/h;this.camera.updateProjectionMatrix();if(this.content)this.fit(this.currentView)}
@@ -175,14 +180,15 @@ export class WorkshopEngine{
     if(this.controls.autoRotate||this.tail>0){this.tail=Math.max(0,this.tail-1);this.invalidate()}
   };
   async load(part:Part|null){
-    const rev=++this.revision;const raw=await loadAsset(part);if(rev!==this.revision||this.destroyed)return null;
+    const rev=++this.revision;const raw=await loadAsset(part);
+    if(rev!==this.revision||this.destroyed){raw.traverse(o=>{if(o instanceof THREE.Mesh||o instanceof THREE.LineSegments)for(const m of (Array.isArray(o.material)?o.material:[o.material]))m.dispose()});return null}
     this.clear();this.part=part;this.object=raw;this.content=prepare(raw,part);this.scene.add(this.content);
     if(part)tint(this.content,part.color,isMeshTintable(part));
     const box=new THREE.Box3().setFromObject(this.content),dimensions=box.getSize(new THREE.Vector3());this.extent=Math.max(dimensions.x,dimensions.y,dimensions.z);
     this.fit();this.tree();return {dimensions:dimensions.toArray(),meshes:countMeshes(raw)};
   }
   protected viewDirection(view:ViewName){
-    return view==='front'?new THREE.Vector3(0,.03,1):view==='right'?new THREE.Vector3(1,.03,0):view==='top'?new THREE.Vector3(0,1,.001):new THREE.Vector3(-1,.65,1.5);
+    return view==='front'?new THREE.Vector3(0,.03,1):view==='right'?new THREE.Vector3(1,.03,0):view==='top'?new THREE.Vector3(0,1,.001):view==='bottom'?new THREE.Vector3(0,-1,.001):new THREE.Vector3(-1,.65,1.5);
   }
   fit(view:ViewName='perspective'){this.invalidate();
     if(!this.content)return;
@@ -261,7 +267,7 @@ export class WorkshopEngine{
     });
   }
   private clear(){if(this.selection){this.scene.remove(this.selection);this.selection.dispose();this.selection=null}if(this.content){this.scene.remove(this.content);this.content.traverse(o=>{if(o instanceof THREE.Mesh||o instanceof THREE.LineSegments){for(const m of (Array.isArray(o.material)?o.material:[o.material]))m.dispose()}})}this.exploded.clear()}
-  dispose(){this.events.abort();this.controls.removeEventListener('change',this.invalidate);this.destroyed=true;this.revision++;cancelAnimationFrame(this.frame);this.resize.disconnect();this.controls.dispose();this.clear();this.renderer.dispose();this.renderer.domElement.remove()}
+  dispose(){this.events.abort();this.controls.removeEventListener('change',this.invalidate);this.destroyed=true;this.revision++;cancelAnimationFrame(this.frame);this.resize.disconnect();this.controls.dispose();this.clear();this.grid.dispose();this.ground.geometry.dispose();for(const m of Array.isArray(this.ground.material)?this.ground.material:[this.ground.material])m.dispose();this.renderer.dispose();this.renderer.domElement.remove()}
 }
 function countMeshes(object:THREE.Object3D){let count=0;object.traverse(o=>{if(o instanceof THREE.Mesh)count++});return count}
 function treeName(name:string){const n=name.toLowerCase();if(n.includes('rearfork'))return'后摇臂';if(n.includes('frontfork'))return'前叉支撑';if(n.includes('fork2'))return'前叉组件';if(n.includes('seat'))return'坐垫组件';if(n.includes('transmission'))return'传动组件';if(n.includes('motorfix'))return'发动机支架';if(n.includes('motor'))return'发动机';if(n.includes('chain'))return'传动链条';if(n.includes('shock'))return'后减震器';return name.replace(/^42036\s*-\s*/,'').replace(/\.(ldr|dat)$/i,'')||'模型组件'}

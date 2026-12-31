@@ -16,7 +16,11 @@ type Props={
 export default function SprueDialog({document,parts,selectedIds,onClose}:Props){
   const {groups,excluded}=useMemo(()=>projectStock(document,parts),[document,parts]);
   const printable=groups.filter(g=>verifiedParts.has(g.part.id)); const unavailable=groups.filter(g=>!verifiedParts.has(g.part.id)).reduce((n,g)=>n+g.ids.length,0);
-  const [included,setIncluded]=useState(()=>new Set(selectedIds.length?selectedIds:printable.flatMap(group=>group.visibleIds)));
+  const printableIds=useMemo(()=>new Set(printable.flatMap(g=>g.ids)),[printable]);
+  const [included,setIncluded]=useState(()=>{
+    const filtered=selectedIds.filter(id=>printableIds.has(id));
+    return new Set(filtered.length?filtered:printable.flatMap(group=>group.visibleIds));
+  });
   const [values,setValues]=useState(()=>Object.fromEntries(sprueFields.map(field=>[field.key,String(field.initial)])));
   const [progress,setProgress]=useState(''),[error,setError]=useState('');
   const [exporting,setExporting]=useState(false),[exportStatus,setExportStatus]=useState('');
@@ -73,7 +77,7 @@ export default function SprueDialog({document,parts,selectedIds,onClose}:Props){
         if(message.kind==='result'){setBoards(message.boards);requestAnimationFrame(()=>window.document.querySelector('.sprue-actions')?.scrollIntoView({block:'nearest'}))}
         else setError(message.message);
       };
-      worker.onerror=()=>{
+      worker.onerror=worker.onmessageerror=()=>{
         if(job.current!==current)return;
         stop();setError('无法启动流道板几何引擎。');
       };

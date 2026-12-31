@@ -238,6 +238,7 @@ pub enum ContactZone {
         half: f64,
     },
     Rim {
+        inner: Option<f64>,
         center: [f64; 3],
         axis: [f64; 3],
         radius: f64,
@@ -258,6 +259,7 @@ impl ContactZone {
                 half,
             }
             | Self::Rim {
+                inner: _,
                 center,
                 axis,
                 radius,
@@ -271,6 +273,9 @@ impl ContactZone {
                 }
                 let radial = (delta - axis * axial).norm_squared();
                 match self {
+                    Self::Rim { inner: Some(inner), .. } => {
+                        radial >= inner.powi(2) && radial <= radius.powi(2)
+                    }
                     Self::Rim { .. } => {
                         radial >= (radius - 1.2).max(0.).powi(2) && radial <= (radius + 0.6).powi(2)
                     }
@@ -497,6 +502,18 @@ fn crossing_midpoint(a: &Triangle, b: &Triangle) -> Option<Point> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+
+    #[test]
+    fn collar_contact_stays_in_the_annulus() {
+        let zone: ContactZone = serde_json::from_str(
+            r#"{"kind":"rim","center":[0,4,0],"axis":[0,1,0],"radius":3.22,"inner":2.85,"half":0.81}"#
+        ).unwrap();
+        assert!(zone.includes(&Point::new(3.2, 4., 0.)));
+        assert!(!zone.includes(&Point::new(2., 4., 0.)));
+        assert!(!zone.includes(&Point::new(3.2, 5., 0.)));
+        assert!(!zone.includes(&Point::new(3.3, 4., 0.)));
+    }
 
     fn cube(edge: f64) -> Shape {
         let (vertices, indices) =

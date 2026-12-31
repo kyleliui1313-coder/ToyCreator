@@ -21,6 +21,7 @@ export class CreatorViewport extends AssemblyEngine {
   private readonly light = new DirectionalLight(0xffffff, .55)
   private readonly shadow = new ShadowMaterial({opacity: .24, depthWrite: false})
   private isCar = false
+  private currentPresentation = 'view'
   private readonly outlines = new PartOutlines()
   private showOutlines = true
 
@@ -72,10 +73,12 @@ export class CreatorViewport extends AssemblyEngine {
     this.originalColors.clear()
   }
 
-  override selectInstance(id: string | null, portId: string | null = null, additive = false, preserve = false) {
-    this.restoreColors()
-    super.selectInstance(id, portId, additive, preserve)
-    if (this.selectedIds.length < 2) return
+  protected override allowBatching() {
+    return this.selectedIds.length < 2
+  }
+
+  private applySelectionColors() {
+    if (this.currentPresentation !== 'view' || this.selectedIds.length < 2) return
     const selected = new Set(this.selectedIds)
     const amber = new Color(0xff912a)
     for (const node of this.content?.children ?? []) {
@@ -91,6 +94,32 @@ export class CreatorViewport extends AssemblyEngine {
         }
       })
     }
+  }
+
+  override selectInstance(id: string | null, portId: string | null = null, additive = false, preserve = false) {
+    this.restoreColors()
+    super.selectInstance(id, portId, additive, preserve)
+    this.refreshBatches()
+    this.applySelectionColors()
+  }
+
+  override async exportGLB() {
+    this.restoreColors()
+    try { return await super.exportGLB() }
+    finally { this.applySelectionColors() }
+  }
+
+  override setMode(mode: string) {
+    this.currentPresentation = mode
+    this.restoreColors()
+    super.setMode(mode)
+    this.applySelectionColors()
+    this.renderer.shadowMap.needsUpdate = true
+  }
+
+  override setInspection(id: string | null, showAll: boolean, distance: number) {
+    super.setInspection(id, showAll, distance)
+    this.renderer.shadowMap.needsUpdate = true
   }
 
   override fit(view: ViewName = 'perspective') {
@@ -118,8 +147,9 @@ export class CreatorViewport extends AssemblyEngine {
     const toDist = Math.max(toOffset.length(), 1)
     const fromDir = fromOffset.divideScalar(fromDist)
     const toDir = toOffset.divideScalar(toDist)
+    const antiAxis = Math.abs(fromDir.y) > 0.9 ? new Vector3(1, 0, 0) : new Vector3(0, 1, 0)
     const qDelta = fromDir.dot(toDir) < -0.96
-      ? new Quaternion().setFromAxisAngle(new Vector3(0, 1, 0), Math.PI)
+      ? new Quaternion().setFromAxisAngle(antiAxis, Math.PI)
       : new Quaternion().setFromUnitVectors(fromDir, toDir)
 
     this.controls.target.copy(fromTarget)
@@ -142,6 +172,7 @@ export class CreatorViewport extends AssemblyEngine {
 
   protected override beforeFrame(time: number) {
     super.beforeFrame(time)
+    if (this.isDriving()) this.renderer.shadowMap.needsUpdate = true
     const f = this.flight
     if (!f) return
     const raw = Math.min(1, Math.max(0, (time - f.started) / f.duration))
@@ -150,7 +181,7 @@ export class CreatorViewport extends AssemblyEngine {
     this.controls.target.lerpVectors(f.fromTarget, f.toTarget, ease)
     const qStep = new Quaternion().slerpQuaternions(new Quaternion(), f.qDelta, ease)
     const dir = f.fromDir.clone().applyQuaternion(qStep)
-    if (dir.y < 0.05) dir.y = 0.05
+    if (f.fromDir.y >= 0.05 && f.toDir.y >= 0.05 && dir.y < 0.05) dir.y = 0.05
     dir.normalize()
     const dist = MathUtils.lerp(f.fromDist, f.toDist, ease)
     this.camera.position.copy(this.controls.target).addScaledVector(dir, dist)
@@ -171,10 +202,17 @@ export class CreatorViewport extends AssemblyEngine {
     this.isCar = doc.instances.some(part => part.partId === 'ap1-f1-front-wing')
     this.renderer.domElement.classList.toggle('car-preview', this.isCar)
     const box = new Box3().setFromObject(this.content!)
-    if (box.isEmpty()) return true
+    if (box.isEmpty()) {
+      this.ground.position.y = -0.15
+      this.ground.visible = true
+      this.renderer.shadowMap.needsUpdate = true
+      this.invalidate()
+      return true
+    }
     const center = box.getCenter(new Vector3())
     const radius = box.getSize(new Vector3()).length() * .59
     this.content!.traverse(obj => { if (obj instanceof Mesh) obj.castShadow = true })
+    this.refreshBatches()
     this.light.target.position.copy(center)
     this.light.position.set(.42, 2.5, .55).multiplyScalar(radius).add(center)
     const camera = this.light.shadow.camera
@@ -184,6 +222,7 @@ export class CreatorViewport extends AssemblyEngine {
     this.ground.visible = true
     // The model stays still while orbiting, so one shadow pass per edit suffices.
     this.renderer.shadowMap.needsUpdate = true
+    this.applySelectionColors()
     this.invalidate()
     return true
   }

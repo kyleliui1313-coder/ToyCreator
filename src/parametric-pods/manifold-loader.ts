@@ -5,7 +5,7 @@ let instance: Promise<ManifoldToplevel> | null = null;
 export function getManifoldApi(): Promise<ManifoldToplevel> {
   if (!instance) {
     instance = (async () => {
-      if (typeof window !== 'undefined') {
+      if (typeof window !== 'undefined' || typeof self !== 'undefined') {
         const { default: wasmUrl } = await import('manifold-3d/manifold.wasm?url');
         const api = await Manifold({ locateFile: () => wasmUrl });
         api.setup();

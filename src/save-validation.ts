@@ -24,16 +24,17 @@ export async function inspectAssembly(doc:AssemblyDocument,catalog?:Part[],chang
         worker.onmessage=({data:{id,issues}})=>{requests.get(id)?.(issues);requests.delete(id)};
       }
       const id=++serial;
+      const keys=doc.customParts.map(assetKey);
       const result=await new Promise<ValidationIssue[]|undefined>(resolve=>{
         // A worker receives messages in order. Reuse unchanged embedded
         // resources instead of cloning megabytes of base64 on every drag.
-        const keys=doc.customParts.map(assetKey);
-        const customParts=doc.customParts.map((p,i)=>sent.has(keys[i])?{...p,data:undefined}:p);
+        const customParts=doc.customParts.map((p,i)=>p.format!=='parametric'&&sent.has(keys[i])?{...p,data:undefined}:p);
         const timeout=window.setTimeout(stopWorker,90000);
         requests.set(id,issues=>{window.clearTimeout(timeout);resolve(issues)});
         worker!.postMessage({doc:{...doc,customParts},keys,catalog,changed,id});
-        sent=new Set(keys);
       });
+      if(result)sent=new Set(keys.filter((_,i)=>doc.customParts[i]?.format!=='parametric'));
+      else sent.clear();
       // Some loaders need DOM facilities on older WebViews.
       if(result&&!result.some(issue=>issue.kind==='geometry'))return result;
     }catch{stopWorker()}

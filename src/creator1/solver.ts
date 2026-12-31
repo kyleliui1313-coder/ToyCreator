@@ -1450,9 +1450,11 @@ function pruneRedundantLeaves(
   const byId = new Map(curI.map(x => [x.id, x]));
   const tested = new Set<string>();
 
-  for (let idx = curI.length - 1; idx >= 0; idx--) {
+  const candidateIds = curI.map(x => x.id).reverse();
+  for (const candId of candidateIds) {
     if (minParts > 0 && curI.length <= minParts) break;
-    const x = curI[idx];
+    const x = curI.find(u => u.id === candId);
+    if (!x) continue;
     if (
       seedIds.has(x.id) || tested.has(x.id) ||
       CANOPY_PARTS.has(x.partId) || INTERIOR_PARTS.has(x.partId) || SNOT_HOST_PARTS.has(x.partId) || SMOOTH_SKIN_PARTS.has(x.partId) ||
