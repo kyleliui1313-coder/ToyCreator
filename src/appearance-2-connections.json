@@ -1,0 +1,1588 @@
+{
+  "ap2-gt-front-nose": [
+    {
+      "id": "fn-l0-a",
+      "group": "fn-l0",
+      "kind": "pin-hole",
+      "position": [
+        0.0,
+        0.0,
+        -16.0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "左后挂孔 · A侧"
+    },
+    {
+      "id": "fn-l0-b",
+      "group": "fn-l0",
+      "kind": "pin-hole",
+      "position": [
+        0.0,
+        0.0,
+        -16.0
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "左后挂孔 · B侧"
+    },
+    {
+      "id": "fn-l1-a",
+      "group": "fn-l1",
+      "kind": "pin-hole",
+      "position": [
+        8.0,
+        0.0,
+        -16.0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "左前挂孔 · A侧"
+    },
+    {
+      "id": "fn-l1-b",
+      "group": "fn-l1",
+      "kind": "pin-hole",
+      "position": [
+        8.0,
+        0.0,
+        -16.0
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "左前挂孔 · B侧"
+    },
+    {
+      "id": "fn-r0-a",
+      "group": "fn-r0",
+      "kind": "pin-hole",
+      "position": [
+        0.0,
+        0.0,
+        16.0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "右后挂孔 · A侧"
+    },
+    {
+      "id": "fn-r0-b",
+      "group": "fn-r0",
+      "kind": "pin-hole",
+      "position": [
+        0.0,
+        0.0,
+        16.0
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "右后挂孔 · B侧"
+    },
+    {
+      "id": "fn-r1-a",
+      "group": "fn-r1",
+      "kind": "pin-hole",
+      "position": [
+        8.0,
+        0.0,
+        16.0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "右前挂孔 · A侧"
+    },
+    {
+      "id": "fn-r1-b",
+      "group": "fn-r1",
+      "kind": "pin-hole",
+      "position": [
+        8.0,
+        0.0,
+        16.0
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "右前挂孔 · B侧"
+    }
+  ],
+  "ap2-gt-fender-fl": [
+    {
+      "id": "ff-0-a",
+      "group": "ff-0",
+      "kind": "pin-hole",
+      "position": [
+        -24.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "后挂孔 · A侧"
+    },
+    {
+      "id": "ff-0-b",
+      "group": "ff-0",
+      "kind": "pin-hole",
+      "position": [
+        -24.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "后挂孔 · B侧"
+    },
+    {
+      "id": "ff-1-a",
+      "group": "ff-1",
+      "kind": "pin-hole",
+      "position": [
+        -16.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "前挂孔 · A侧"
+    },
+    {
+      "id": "ff-1-b",
+      "group": "ff-1",
+      "kind": "pin-hole",
+      "position": [
+        -16.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "前挂孔 · B侧"
+    }
+  ],
+  "ap2-gt-fender-fr": [
+    {
+      "id": "ff-0-a",
+      "group": "ff-0",
+      "kind": "pin-hole",
+      "position": [
+        -24.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "后挂孔 · A侧"
+    },
+    {
+      "id": "ff-0-b",
+      "group": "ff-0",
+      "kind": "pin-hole",
+      "position": [
+        -24.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "后挂孔 · B侧"
+    },
+    {
+      "id": "ff-1-a",
+      "group": "ff-1",
+      "kind": "pin-hole",
+      "position": [
+        -16.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "前挂孔 · A侧"
+    },
+    {
+      "id": "ff-1-b",
+      "group": "ff-1",
+      "kind": "pin-hole",
+      "position": [
+        -16.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "前挂孔 · B侧"
+    }
+  ],
+  "ap2-gt-fender-rl": [
+    {
+      "id": "rf-0-a",
+      "group": "rf-0",
+      "kind": "pin-hole",
+      "position": [
+        16.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "后挂孔 · A侧"
+    },
+    {
+      "id": "rf-0-b",
+      "group": "rf-0",
+      "kind": "pin-hole",
+      "position": [
+        16.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "后挂孔 · B侧"
+    },
+    {
+      "id": "rf-1-a",
+      "group": "rf-1",
+      "kind": "pin-hole",
+      "position": [
+        24.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "前挂孔 · A侧"
+    },
+    {
+      "id": "rf-1-b",
+      "group": "rf-1",
+      "kind": "pin-hole",
+      "position": [
+        24.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "前挂孔 · B侧"
+    }
+  ],
+  "ap2-gt-fender-rr": [
+    {
+      "id": "rf-0-a",
+      "group": "rf-0",
+      "kind": "pin-hole",
+      "position": [
+        16.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "后挂孔 · A侧"
+    },
+    {
+      "id": "rf-0-b",
+      "group": "rf-0",
+      "kind": "pin-hole",
+      "position": [
+        16.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "后挂孔 · B侧"
+    },
+    {
+      "id": "rf-1-a",
+      "group": "rf-1",
+      "kind": "pin-hole",
+      "position": [
+        24.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "前挂孔 · A侧"
+    },
+    {
+      "id": "rf-1-b",
+      "group": "rf-1",
+      "kind": "pin-hole",
+      "position": [
+        24.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "前挂孔 · B侧"
+    }
+  ],
+  "ap2-gt-side-skirt-l": [
+    {
+      "id": "ss-b0-a",
+      "group": "ss-b0",
+      "kind": "pin-hole",
+      "position": [
+        -16.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "下后孔 · A侧"
+    },
+    {
+      "id": "ss-b0-b",
+      "group": "ss-b0",
+      "kind": "pin-hole",
+      "position": [
+        -16.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "下后孔 · B侧"
+    },
+    {
+      "id": "ss-t0-a",
+      "group": "ss-t0",
+      "kind": "pin-hole",
+      "position": [
+        -16.0,
+        8.0,
+        0.0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "上后孔 · A侧"
+    },
+    {
+      "id": "ss-t0-b",
+      "group": "ss-t0",
+      "kind": "pin-hole",
+      "position": [
+        -16.0,
+        8.0,
+        0.0
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "上后孔 · B侧"
+    },
+    {
+      "id": "ss-b1-a",
+      "group": "ss-b1",
+      "kind": "pin-hole",
+      "position": [
+        16.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "下前孔 · A侧"
+    },
+    {
+      "id": "ss-b1-b",
+      "group": "ss-b1",
+      "kind": "pin-hole",
+      "position": [
+        16.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "下前孔 · B侧"
+    },
+    {
+      "id": "ss-t1-a",
+      "group": "ss-t1",
+      "kind": "pin-hole",
+      "position": [
+        16.0,
+        8.0,
+        0.0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "上前孔 · A侧"
+    },
+    {
+      "id": "ss-t1-b",
+      "group": "ss-t1",
+      "kind": "pin-hole",
+      "position": [
+        16.0,
+        8.0,
+        0.0
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "上前孔 · B侧"
+    }
+  ],
+  "ap2-gt-side-skirt-r": [
+    {
+      "id": "ss-b0-a",
+      "group": "ss-b0",
+      "kind": "pin-hole",
+      "position": [
+        -16.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "下后孔 · A侧"
+    },
+    {
+      "id": "ss-b0-b",
+      "group": "ss-b0",
+      "kind": "pin-hole",
+      "position": [
+        -16.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "下后孔 · B侧"
+    },
+    {
+      "id": "ss-t0-a",
+      "group": "ss-t0",
+      "kind": "pin-hole",
+      "position": [
+        -16.0,
+        8.0,
+        0.0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "上后孔 · A侧"
+    },
+    {
+      "id": "ss-t0-b",
+      "group": "ss-t0",
+      "kind": "pin-hole",
+      "position": [
+        -16.0,
+        8.0,
+        0.0
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "上后孔 · B侧"
+    },
+    {
+      "id": "ss-b1-a",
+      "group": "ss-b1",
+      "kind": "pin-hole",
+      "position": [
+        16.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "下前孔 · A侧"
+    },
+    {
+      "id": "ss-b1-b",
+      "group": "ss-b1",
+      "kind": "pin-hole",
+      "position": [
+        16.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "下前孔 · B侧"
+    },
+    {
+      "id": "ss-t1-a",
+      "group": "ss-t1",
+      "kind": "pin-hole",
+      "position": [
+        16.0,
+        8.0,
+        0.0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "上前孔 · A侧"
+    },
+    {
+      "id": "ss-t1-b",
+      "group": "ss-t1",
+      "kind": "pin-hole",
+      "position": [
+        16.0,
+        8.0,
+        0.0
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "上前孔 · B侧"
+    }
+  ],
+  "ap2-gt-canopy-roof": [
+    {
+      "id": "cr-l0-a",
+      "group": "cr-l0",
+      "kind": "pin-hole",
+      "position": [
+        -16.0,
+        0.0,
+        -24.0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "左后顶孔 · A侧"
+    },
+    {
+      "id": "cr-l0-b",
+      "group": "cr-l0",
+      "kind": "pin-hole",
+      "position": [
+        -16.0,
+        0.0,
+        -24.0
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "左后顶孔 · B侧"
+    },
+    {
+      "id": "cr-l1-a",
+      "group": "cr-l1",
+      "kind": "pin-hole",
+      "position": [
+        16.0,
+        0.0,
+        -24.0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "左前顶孔 · A侧"
+    },
+    {
+      "id": "cr-l1-b",
+      "group": "cr-l1",
+      "kind": "pin-hole",
+      "position": [
+        16.0,
+        0.0,
+        -24.0
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "左前顶孔 · B侧"
+    },
+    {
+      "id": "cr-r0-a",
+      "group": "cr-r0",
+      "kind": "pin-hole",
+      "position": [
+        -16.0,
+        0.0,
+        24.0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "右后顶孔 · A侧"
+    },
+    {
+      "id": "cr-r0-b",
+      "group": "cr-r0",
+      "kind": "pin-hole",
+      "position": [
+        -16.0,
+        0.0,
+        24.0
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "右后顶孔 · B侧"
+    },
+    {
+      "id": "cr-r1-a",
+      "group": "cr-r1",
+      "kind": "pin-hole",
+      "position": [
+        16.0,
+        0.0,
+        24.0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "右前顶孔 · A侧"
+    },
+    {
+      "id": "cr-r1-b",
+      "group": "cr-r1",
+      "kind": "pin-hole",
+      "position": [
+        16.0,
+        0.0,
+        24.0
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "右前顶孔 · B侧"
+    }
+  ],
+  "ap2-gt-engine-deck": [
+    {
+      "id": "ed-l0-a",
+      "group": "ed-l0",
+      "kind": "pin-hole",
+      "position": [
+        -8.0,
+        0.0,
+        -16.0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "左后孔 · A侧"
+    },
+    {
+      "id": "ed-l0-b",
+      "group": "ed-l0",
+      "kind": "pin-hole",
+      "position": [
+        -8.0,
+        0.0,
+        -16.0
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "左后孔 · B侧"
+    },
+    {
+      "id": "ed-l1-a",
+      "group": "ed-l1",
+      "kind": "pin-hole",
+      "position": [
+        8.0,
+        0.0,
+        -16.0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "左前孔 · A侧"
+    },
+    {
+      "id": "ed-l1-b",
+      "group": "ed-l1",
+      "kind": "pin-hole",
+      "position": [
+        8.0,
+        0.0,
+        -16.0
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "左前孔 · B侧"
+    },
+    {
+      "id": "ed-r0-a",
+      "group": "ed-r0",
+      "kind": "pin-hole",
+      "position": [
+        -8.0,
+        0.0,
+        16.0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "右后孔 · A侧"
+    },
+    {
+      "id": "ed-r0-b",
+      "group": "ed-r0",
+      "kind": "pin-hole",
+      "position": [
+        -8.0,
+        0.0,
+        16.0
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "右后孔 · B侧"
+    },
+    {
+      "id": "ed-r1-a",
+      "group": "ed-r1",
+      "kind": "pin-hole",
+      "position": [
+        8.0,
+        0.0,
+        16.0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "右前孔 · A侧"
+    },
+    {
+      "id": "ed-r1-b",
+      "group": "ed-r1",
+      "kind": "pin-hole",
+      "position": [
+        8.0,
+        0.0,
+        16.0
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "右前孔 · B侧"
+    }
+  ],
+  "ap2-gt-rear-wing": [
+    {
+      "id": "rw-l-a",
+      "group": "rw-l",
+      "kind": "pin-hole",
+      "position": [
+        0.0,
+        0.0,
+        -24.0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "左翼柱孔 · A侧"
+    },
+    {
+      "id": "rw-l-b",
+      "group": "rw-l",
+      "kind": "pin-hole",
+      "position": [
+        0.0,
+        0.0,
+        -24.0
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "左翼柱孔 · B侧"
+    },
+    {
+      "id": "rw-r-a",
+      "group": "rw-r",
+      "kind": "pin-hole",
+      "position": [
+        0.0,
+        0.0,
+        24.0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "右翼柱孔 · A侧"
+    },
+    {
+      "id": "rw-r-b",
+      "group": "rw-r",
+      "kind": "pin-hole",
+      "position": [
+        0.0,
+        0.0,
+        24.0
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "右翼柱孔 · B侧"
+    }
+  ],
+  "ap2-gt-rear-diffuser": [
+    {
+      "id": "rd-l0-a",
+      "group": "rd-l0",
+      "kind": "pin-hole",
+      "position": [
+        -8.0,
+        0.0,
+        -16.0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "左后孔 · A侧"
+    },
+    {
+      "id": "rd-l0-b",
+      "group": "rd-l0",
+      "kind": "pin-hole",
+      "position": [
+        -8.0,
+        0.0,
+        -16.0
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "左后孔 · B侧"
+    },
+    {
+      "id": "rd-l1-a",
+      "group": "rd-l1",
+      "kind": "pin-hole",
+      "position": [
+        0.0,
+        0.0,
+        -16.0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "左前孔 · A侧"
+    },
+    {
+      "id": "rd-l1-b",
+      "group": "rd-l1",
+      "kind": "pin-hole",
+      "position": [
+        0.0,
+        0.0,
+        -16.0
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "左前孔 · B侧"
+    },
+    {
+      "id": "rd-r0-a",
+      "group": "rd-r0",
+      "kind": "pin-hole",
+      "position": [
+        -8.0,
+        0.0,
+        16.0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "右后孔 · A侧"
+    },
+    {
+      "id": "rd-r0-b",
+      "group": "rd-r0",
+      "kind": "pin-hole",
+      "position": [
+        -8.0,
+        0.0,
+        16.0
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "右后孔 · B侧"
+    },
+    {
+      "id": "rd-r1-a",
+      "group": "rd-r1",
+      "kind": "pin-hole",
+      "position": [
+        0.0,
+        0.0,
+        16.0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "右前孔 · A侧"
+    },
+    {
+      "id": "rd-r1-b",
+      "group": "rd-r1",
+      "kind": "pin-hole",
+      "position": [
+        0.0,
+        0.0,
+        16.0
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "depth": 8.0,
+      "displayOffset": 4.3,
+      "label": "右前孔 · B侧"
+    }
+  ]
+}

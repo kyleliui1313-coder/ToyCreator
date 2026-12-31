@@ -59,6 +59,7 @@ export default function AssemblyPanel({
   onDelete,
 }: AssemblyPanelProps) {
   const [query, setQuery] = useState('')
+  const [library, setLibrary] = useState<'all' | 'tcx' | 'appearance' | 'vehicles' | 'technic'>('all')
   const [category, setCategory] = useState('全部')
 
   const buildableParts = useMemo(
@@ -66,18 +67,26 @@ export default function AssemblyPanel({
     [catalog],
   )
 
+  const libraryParts = useMemo(() => {
+    if (library === 'all') return buildableParts
+    if (library === 'tcx') return buildableParts.filter(p => p.sourceType === 'self' || p.library === 'tcx-std' || p.id.startsWith('tcx-std-'))
+    if (library === 'appearance') return buildableParts.filter(p => p.sourceType === 'appearance' || p.library === 'appearance-1' || p.library === 'appearance-2' || p.id.startsWith('ap1-') || p.id.startsWith('ap2-'))
+    if (library === 'vehicles') return buildableParts.filter(p => (p.model ?? '').startsWith('/ldraw-vehicles/'))
+    return buildableParts.filter(p => (p.model ?? '').startsWith('/models/parts/'))
+  }, [buildableParts, library])
+
   const categories = useMemo(() => {
     const counts = new Map<string, number>()
-    for (const p of buildableParts) {
+    for (const p of libraryParts) {
       const cat = p.category || '其他'
       counts.set(cat, (counts.get(cat) ?? 0) + 1)
     }
     return ['全部', ...[...counts.entries()].sort((a, b) => b[1] - a[1]).map(([c]) => c)]
-  }, [buildableParts])
+  }, [libraryParts])
 
   const filteredParts = useMemo(() => {
     const q = query.trim().toLowerCase()
-    return buildableParts.filter(p => {
+    return libraryParts.filter(p => {
       if (category !== '全部' && (p.category || '其他') !== category) return false
       if (!q) return true
       return (
@@ -88,7 +97,7 @@ export default function AssemblyPanel({
         (p.category?.toLowerCase().includes(q) ?? false)
       )
     })
-  }, [buildableParts, category, query])
+  }, [libraryParts, category, query])
 
   const targetId = selection[0] ?? null
   const selected: PartInstance | undefined = doc?.instances.find(i => i.id === targetId)
@@ -304,6 +313,27 @@ export default function AssemblyPanel({
             value={query}
             onChange={e => setQuery(e.target.value)}
           />
+        </div>
+
+        <div className="asm-cats" role="tablist" aria-label="零件库">
+          {([
+            ['all', '全部库'],
+            ['tcx', 'TCX 自研'],
+            ['appearance', '自研外观'],
+            ['vehicles', 'LDraw 车辆'],
+            ['technic', '科技基础'],
+          ] as const).map(([id, label]) => (
+            <button
+              key={id}
+              type="button"
+              role="tab"
+              aria-selected={library === id}
+              className={'button asm-cat-chip' + (library === id ? ' is-active' : '')}
+              onClick={() => { setLibrary(id); setCategory('全部') }}
+            >
+              {label}
+            </button>
+          ))}
         </div>
 
         <div className="asm-cats" role="tablist" aria-label="零件分类">
